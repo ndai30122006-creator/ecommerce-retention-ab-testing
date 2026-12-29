@@ -1,19 +1,24 @@
-"""Bước 2 & 3 (Khung thực hành): EDA & A/B Testing với Python.
+"""Bước 2 & 3 (Khung thực hành): EDA & A/B Testing với Python + PostgreSQL.
 
 Hãy hoàn thành các phần TODO bên dưới khi bạn chuyển sang Bước 2 & 3.
 """
 
-import sqlite3
 from pathlib import Path
 import pandas as pd
 from scipy import stats
 
-DB_PATH = Path(__file__).resolve().parent.parent / "data" / "ecommerce.db"
+from db import get_engine
+
+CLEAN_CSV = Path(__file__).resolve().parent.parent / "data" / "clean" / "fact_ab_test.csv"
 
 
 def load_ab_data() -> pd.DataFrame:
-    with sqlite3.connect(DB_PATH) as conn:
-        return pd.read_sql_query("SELECT * FROM ab_test_events", conn)
+    """Đọc dữ liệu A/B sạch từ PostgreSQL (`clean.fact_ab_test`), fallback CSV nếu chưa bật DB."""
+    try:
+        engine = get_engine()
+        return pd.read_sql_query("SELECT * FROM clean.fact_ab_test", engine)
+    except Exception:
+        return pd.read_csv(CLEAN_CSV)
 
 
 def main() -> None:

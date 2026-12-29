@@ -1,15 +1,20 @@
-"""Generate realistic e-commerce retention and A/B testing datasets."""
+"""Generate realistic e-commerce retention and A/B testing datasets and load to PostgreSQL (`raw` schema)."""
 
 from pathlib import Path
-import sqlite3
+import sys
 import numpy as np
 import pandas as pd
+from sqlalchemy.exc import OperationalError
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PROJECT_DIR / "src"))
+
+from db import ensure_schemas, get_engine  # noqa: E402
 
 
 def main() -> None:
     rng = np.random.default_rng(42)
-    project_dir = Path(__file__).resolve().parent.parent
-    data_dir = project_dir / "data"
+    data_dir = PROJECT_DIR / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Users table (5,000 users signed up between 2025-01-01 and 2026-10-31)
@@ -59,7 +64,6 @@ def main() -> None:
         lam = tier_order_rate[row.latent_tier] * (max_days / 365.0)
         n_orders = rng.poisson(lam)
         for _ in range(n_orders):
-            # Exponential decay so more orders happen closer to signup
             offset = int(min(max_days, rng.exponential(scale=120)))
             o_date = s_date + pd.Timedelta(days=offset)
             category = rng.choice(
@@ -101,13 +105,10 @@ def main() -> None:
     session_days = rng.integers(0, 55, size=n_sessions)
     session_dates = pd.Timestamp("2026-11-01") + pd.to_timedelta(session_days, unit="D")
 
-    # Control CVR ~ 11.5%, Treatment CVR ~ 13.4%
     conv_probs = np.where(groups == "control", 0.115, 0.134)
-    # Mobile slightly lower than Desktop
     conv_probs = np.where(devices == "Mobile", conv_probs * 0.92, conv_probs * 1.15)
     converted = rng.binomial(1, np.clip(conv_probs, 0, 1))
 
-    # Order value when converted (treatment slightly higher AOV due to freeship threshold)
     order_values = np.where(
         converted == 1,
         np.where(
@@ -135,20 +136,20 @@ def main() -> None:
     users_export.to_csv(data_dir / "users.csv", index=False)
     orders.to_csv(data_dir / "orders.csv", index=False)
     ab_events.to_csv(data_dir / "ab_test_events.csv", index=False)
+    print(f"Generated CSVs: {len(users_export)} users, {len(orders)} orders, {len(ab_events)} A/B sessions")
 
-    # Save SQLite DB
-    db_path = data_dir / "ecommerce.db"
-    if db_path.exists():
-        db_path.unlink()
-    with sqlite3.connect(db_path) as conn:
-        users_export.to_sql("users", conn, index=False)
-        orders.to_sql("orders", conn, index=False)
-        ab_events.to_sql("ab_test_events", conn, index=False)
-
-    print(
-        f"Generated: {len(users_export)} users, {len(orders)} orders, {len(ab_events)} A/B sessions"
-    )
-    print(f"Database saved to: {db_path}")
+    # Load raw tables into PostgreSQL (`raw` schema)
+    try:
+        engine = get_engine()
+        ensure_schemas(engine)
+        users_export.to_sql("users", engine, schema="raw", if_exists="replace", index=False, chunksize=1000)
+        orders.to_sql("orders", engine, schema="raw", if_exists="replace", index=False, chunksize=1000)
+        ab_events.to_sql("ab_test_events", engine, schema="raw", if_exists="replace", index=False, chunksize=1000)
+        print("Loaded tables into PostgreSQL schema `raw` (raw.users, raw.orders, raw.ab_test_events).")
+    except OperationalError as exc:
+        print("\n[CHÚ Ý] Chưa kết nối được PostgreSQL để nạp bảng `raw.*`.")
+        print("Hãy bật Docker Desktop rồi chạy `docker compose up -d`, hoặc cấu hình DATABASE_URL trong `.env`, sau đó chạy lại script này.")
+        print(f"Chi tiết: {exc.orig}")
 
 
 if __name__ == "__main__":

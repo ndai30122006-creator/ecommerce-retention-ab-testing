@@ -1,19 +1,21 @@
-"""Bước 1 (Thực hành): Kiểm tra và làm sạch toàn bộ dữ liệu ShopVN.
+"""Bước 1 (Thực hành): Kiểm tra và làm sạch toàn bộ dữ liệu ShopVN trên PostgreSQL.
 
 Quy trình chuẩn DA (Raw -> Clean):
-- Giữ nguyên bảng thô (`users`, `orders`, `ab_test_events`) trong `ecommerce.db`.
-- Xuất dữ liệu sạch ra `data/clean/*.csv` (cho Power BI / Python)
-  và lưu thêm các bảng `clean_*` vào `data/ecommerce.db`.
+- Đọc từ schema `raw` trên PostgreSQL (nếu chưa có DB đang chạy, có thể fallback đọc từ `data/*.csv`).
+- Xuất dữ liệu sạch ra schema `clean` trên PostgreSQL (với kiểu DATE chuẩn)
+  và lưu CSV sạch ra `data/clean/*.csv` cho Power BI.
 """
 
 from pathlib import Path
-import sqlite3
 import pandas as pd
+from sqlalchemy import Date
+from sqlalchemy.exc import OperationalError
+
+from db import ensure_schemas, get_engine
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_DIR / "data"
 CLEAN_DIR = DATA_DIR / "clean"
-DB_PATH = DATA_DIR / "ecommerce.db"
 
 
 def standardize_text(series: pd.Series) -> pd.Series:
@@ -31,8 +33,7 @@ def clean_users(users_raw: pd.DataFrame) -> pd.DataFrame:
     # Điền giá trị thiếu ở city thành 'Unknown' để không bị mất dòng khi JOIN/Group By
     df["city"] = df["city"].fillna("Unknown")
 
-    # Chuẩn hóa định dạng ngày YYYY-MM-DD
-    df["signup_date"] = pd.to_datetime(df["signup_date"], errors="coerce").dt.strftime("%Y-%m-%d")
+    df["signup_date"] = pd.to_datetime(df["signup_date"], errors="coerce")
     df = df.dropna(subset=["user_id", "signup_date"]).drop_duplicates(subset=["user_id"], keep="first")
     return df.reset_index(drop=True)
 
@@ -55,14 +56,10 @@ def clean_orders(orders_raw: pd.DataFrame, valid_users: pd.DataFrame) -> tuple[p
 
     # 3. Kiểm tra toàn vẹn khóa ngoại và logic order_date >= signup_date
     user_signup = valid_users[["user_id", "signup_date"]].copy()
-    user_signup["signup_dt"] = pd.to_datetime(user_signup["signup_date"])
-    df = df.merge(user_signup[["user_id", "signup_dt"]], on="user_id", how="inner")
+    df = df.merge(user_signup.rename(columns={"signup_date": "signup_dt"}), on="user_id", how="inner")
     df = df[df["order_date"] >= df["signup_dt"]].drop(columns=["signup_dt"])
 
-    df["order_date"] = df["order_date"].dt.strftime("%Y-%m-%d")
     df = df.reset_index(drop=True)
-
-    # Tách riêng bảng đơn hàng hoàn thành để tính GMV / Retention / RFM
     df_completed = df[df["status"] == "completed"].reset_index(drop=True)
     return df, df_completed
 
@@ -74,52 +71,82 @@ def clean_ab_events(ab_raw: pd.DataFrame, valid_users: pd.DataFrame) -> pd.DataF
     df["user_id"] = standardize_text(df["user_id"])
     df["ab_group"] = standardize_text(df["ab_group"]).str.lower()
     df["device"] = standardize_text(df["device"]).str.title()
-    df["session_date"] = pd.to_datetime(df["session_date"], errors="coerce").dt.strftime("%Y-%m-%d")
+    df["session_date"] = pd.to_datetime(df["session_date"], errors="coerce")
 
-    df = df.drop_duplicates(subset=["session_id"], keep="first")
+    df = df.dropna(subset=["session_id", "session_date"]).drop_duplicates(subset=["session_id"], keep="first")
     df = df[df["user_id"].isin(valid_users["user_id"])]
     df = df[df["ab_group"].isin(["control", "treatment"])]
     df = df[df["device"].isin(["Mobile", "Desktop"])]
     df = df[df["converted"].isin([0, 1])]
 
-    # Kiểm tra tính nhất quán giữa converted và order_value_vnd
     valid_logic = ((df["converted"] == 1) & (df["order_value_vnd"] > 0)) | (
         (df["converted"] == 0) & (df["order_value_vnd"] == 0)
     )
-    df = df[valid_logic].reset_index(drop=True)
-    return df
+    return df[valid_logic].reset_index(drop=True)
 
 
 def main() -> None:
     CLEAN_DIR.mkdir(parents=True, exist_ok=True)
+    engine = get_engine()
+    db_connected = False
 
-    with sqlite3.connect(DB_PATH) as conn:
-        users_raw = pd.read_sql_query("SELECT * FROM users", conn)
-        orders_raw = pd.read_sql_query("SELECT * FROM orders", conn)
-        ab_raw = pd.read_sql_query("SELECT * FROM ab_test_events", conn)
+    try:
+        users_raw = pd.read_sql_query("SELECT * FROM raw.users", engine)
+        orders_raw = pd.read_sql_query("SELECT * FROM raw.orders", engine)
+        ab_raw = pd.read_sql_query("SELECT * FROM raw.ab_test_events", engine)
+        db_connected = True
+        print("Đang đọc dữ liệu thô từ PostgreSQL (schema `raw`)...")
+    except Exception:
+        print("Chưa đọc được từ PostgreSQL `raw.*` -> đang đọc tạm từ file CSV trong `data/`...")
+        users_raw = pd.read_csv(DATA_DIR / "users.csv")
+        orders_raw = pd.read_csv(DATA_DIR / "orders.csv")
+        ab_raw = pd.read_csv(DATA_DIR / "ab_test_events.csv")
 
-        users_clean = clean_users(users_raw)
-        orders_clean, orders_completed = clean_orders(orders_raw, users_clean)
-        ab_clean = clean_ab_events(ab_raw, users_clean)
+    users_clean = clean_users(users_raw)
+    orders_clean, orders_completed = clean_orders(orders_raw, users_clean)
+    ab_clean = clean_ab_events(ab_raw, users_clean)
 
-        # Lưu bảng sạch vào SQLite để dùng lại trong SQL
-        users_clean.to_sql("clean_users", conn, if_exists="replace", index=False)
-        orders_clean.to_sql("clean_orders", conn, if_exists="replace", index=False)
-        orders_completed.to_sql("clean_orders_completed", conn, if_exists="replace", index=False)
-        ab_clean.to_sql("clean_ab_test_events", conn, if_exists="replace", index=False)
+    # Ghi vào PostgreSQL schema `clean` nếu kết nối được DB
+    if db_connected:
+        try:
+            ensure_schemas(engine)
+            users_clean.to_sql(
+                "dim_users", engine, schema="clean", if_exists="replace", index=False,
+                dtype={"signup_date": Date()}, chunksize=1000,
+            )
+            orders_clean.to_sql(
+                "fact_orders_all", engine, schema="clean", if_exists="replace", index=False,
+                dtype={"order_date": Date()}, chunksize=1000,
+            )
+            orders_completed.to_sql(
+                "fact_orders_completed", engine, schema="clean", if_exists="replace", index=False,
+                dtype={"order_date": Date()}, chunksize=1000,
+            )
+            ab_clean.to_sql(
+                "fact_ab_test", engine, schema="clean", if_exists="replace", index=False,
+                dtype={"session_date": Date()}, chunksize=1000,
+            )
+            print("Đã lưu 4 bảng sạch vào PostgreSQL schema `clean`.")
+        except OperationalError as exc:
+            print(f"[CHÚ Ý] Không ghi được vào PostgreSQL: {exc.orig}")
 
-    # Xuất CSV sạch ra data/clean/ cho Python & Power BI
-    users_clean.to_csv(CLEAN_DIR / "dim_users.csv", index=False)
-    orders_clean.to_csv(CLEAN_DIR / "fact_orders_all.csv", index=False)
-    orders_completed.to_csv(CLEAN_DIR / "fact_orders_completed.csv", index=False)
-    ab_clean.to_csv(CLEAN_DIR / "fact_ab_test.csv", index=False)
+    # Xuất CSV sạch ra data/clean/ cho Python & Power BI (format ngày YYYY-MM-DD)
+    for df, col, fname in [
+        (users_clean, "signup_date", "dim_users.csv"),
+        (orders_clean, "order_date", "fact_orders_all.csv"),
+        (orders_completed, "order_date", "fact_orders_completed.csv"),
+        (ab_clean, "session_date", "fact_ab_test.csv"),
+    ]:
+        out = df.copy()
+        out[col] = pd.to_datetime(out[col]).dt.strftime("%Y-%m-%d")
+        out.to_csv(CLEAN_DIR / fname, index=False)
 
-    print("=== BÁO CÁO LÀM SẠCH DỮ LIỆU (BEFORE -> AFTER) ===")
+    print("\n=== BÁO CÁO LÀM SẠCH DỮ LIỆU (BEFORE -> AFTER) ===")
     print(f"- users:          {len(users_raw):,} -> {len(users_clean):,} dòng (đã điền {(users_raw['city'].isna()).sum()} city NULL thành 'Unknown')")
     print(f"- orders (all):   {len(orders_raw):,} -> {len(orders_clean):,} dòng (đã loại {len(orders_raw) - len(orders_clean):,} dòng trùng order_id)")
     print(f"- orders (done):  {len(orders_completed):,} đơn 'completed' hợp lệ (đã tách khỏi cancelled/returned)")
     print(f"- ab_test_events: {len(ab_raw):,} -> {len(ab_clean):,} dòng (hợp lệ 100%, chú ý: random theo session)")
-    print(f"\nĐã lưu file CSV sạch tại: {CLEAN_DIR}")
+    print(f"Đã lưu file CSV sạch tại: {CLEAN_DIR}")
 
 
 if __name__ == "__main__":

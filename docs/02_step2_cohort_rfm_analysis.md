@@ -60,4 +60,4 @@ Từ điểm `R_score` và `F_score` (hoặc `M_score`), gộp thành 5–6 nhó
 - [ ] Vẽ được biểu đồ **Cohort Retention Heatmap** rõ ràng, có nhận xét ít nhất 3 insight.
 - [ ] So sánh được Retention theo ít nhất 1 chiều phân tách (`acquisition_channel` hoặc `city`).
 - [ ] Tính được bảng RFM cho toàn bộ khách hàng đã mua hàng, xử lý được vấn đề phân vị trùng biên của `Frequency`.
-- [ ] Xuất được file sạch `data/rfm_customers.csv` (hoặc lưu bảng vào SQLite) để chuẩn bị đưa vào Power BI ở Bước 4.
+- [ ] Xuất được file sạch `data/rfm_customers.csv` (hoặc lưu thành bảng `clean.rfm_customers` trong PostgreSQL) để chuẩn bị đưa vào Power BI ở Bước 4.
