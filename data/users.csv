@@ -1,0 +1,5001 @@
+user_id,signup_date,acquisition_channel,city
+U00001,2025-03-01,Organic,Ha Noi
+U00002,2026-06-02,TikTok Ads,Da Nang
+U00003,2026-03-14,Referral,Ho Chi Minh
+U00004,2025-10-21,Google Ads,Ha Noi
+U00005,2025-10-17,Organic,Ha Noi
+U00006,2026-07-29,Organic,Da Nang
+U00007,2025-02-27,Referral,Other
+U00008,2026-04-12,Referral,Can Tho
+U00009,2025-05-15,Facebook Ads,Ha Noi
+U00010,2025-03-05,TikTok Ads,Ha Noi
+U00011,2025-12-19,Facebook Ads,Ha Noi
+U00012,2026-10-15,Facebook Ads,Ha Noi
+U00013,2026-05-08,Organic,Ho Chi Minh
+U00014,2026-05-25,Organic,Ha Noi
+U00015,2026-04-25,Organic,Da Nang
+U00016,2026-06-10,Google Ads,
+U00017,2025-12-10,Organic,Can Tho
+U00018,2025-03-27,Organic,Ha Noi
+U00019,2026-07-16,Facebook Ads,Ho Chi Minh
+U00020,2025-10-29,Organic,
+U00021,2025-12-01,Organic,Ho Chi Minh
+U00022,2025-09-06,TikTok Ads,Ho Chi Minh
+U00023,2025-05-03,Facebook Ads,Ha Noi
+U00024,2026-09-13,TikTok Ads,Ho Chi Minh
+U00025,2026-06-07,Google Ads,Ho Chi Minh
+U00026,2026-03-07,Organic,Ho Chi Minh
+U00027,2025-09-27,Google Ads,Da Nang
+U00028,2026-07-05,Google Ads,Da Nang
+U00029,2025-12-31,Google Ads,Ho Chi Minh
+U00030,2025-10-24,TikTok Ads,Ho Chi Minh
+U00031,2025-10-29,TikTok Ads,Ho Chi Minh
+U00032,2025-06-02,TikTok Ads,Ho Chi Minh
+U00033,2025-03-03,TikTok Ads,Ho Chi Minh
+U00034,2026-01-07,Organic,Ho Chi Minh
+U00035,2026-08-17,Referral,Ho Chi Minh
+U00036,2025-02-12,TikTok Ads,Other
+U00037,2026-07-29,Google Ads,Ha Noi
+U00038,2026-07-08,Facebook Ads,Can Tho
+U00039,2025-07-05,Organic,Ho Chi Minh
+U00040,2026-02-27,Facebook Ads,Ho Chi Minh
+U00041,2025-04-21,Facebook Ads,
+U00042,2026-05-23,Facebook Ads,Ho Chi Minh
+U00043,2026-04-14,Facebook Ads,Ha Noi
+U00044,2025-08-26,Organic,Other
+U00045,2025-02-15,Facebook Ads,Ha Noi
+U00046,2026-10-12,Facebook Ads,Ho Chi Minh
+U00047,2025-10-26,Referral,Ha Noi
+U00048,2026-08-21,Organic,Ho Chi Minh
+U00049,2026-03-30,Facebook Ads,Ho Chi Minh
+U00050,2026-06-05,Organic,Ho Chi Minh
+U00051,2026-05-24,Facebook Ads,Can Tho
+U00052,2025-05-11,Facebook Ads,Ha Noi
+U00053,2025-09-01,TikTok Ads,Ho Chi Minh
+U00054,2025-11-09,Referral,Ho Chi Minh
+U00055,2025-11-30,Organic,Ha Noi
+U00056,2025-01-30,TikTok Ads,Other
+U00057,2026-01-01,Organic,Ho Chi Minh
+U00058,2025-04-14,Organic,Ho Chi Minh
+U00059,2026-05-13,Facebook Ads,Can Tho
+U00060,2026-04-02,Organic,Can Tho
+U00061,2026-09-10,TikTok Ads,Other
+U00062,2026-05-14,TikTok Ads,Ho Chi Minh
+U00063,2025-09-03,TikTok Ads,Ho Chi Minh
+U00064,2026-10-10,Facebook Ads,Ha Noi
+U00065,2025-10-02,TikTok Ads,Ho Chi Minh
+U00066,2025-08-06,Facebook Ads,Can Tho
+U00067,2026-08-29,Organic,Ho Chi Minh
+U00068,2025-09-05,Organic,Ha Noi
+U00069,2025-02-21,TikTok Ads,Other
+U00070,2025-11-11,Referral,Other
+U00071,2026-06-17,Organic,Ha Noi
+U00072,2025-05-07,TikTok Ads,Other
+U00073,2025-11-06,TikTok Ads,Ho Chi Minh
+U00074,2025-03-28,Google Ads,Ho Chi Minh
+U00075,2026-04-05,Facebook Ads,Ho Chi Minh
+U00076,2025-11-15,TikTok Ads,Other
+U00077,2025-08-09,TikTok Ads,Other
+U00078,2025-06-01,Google Ads,Ho Chi Minh
+U00079,2026-01-13,Organic,Ho Chi Minh
+U00080,2026-03-25,Referral,Ho Chi Minh
+U00081,2026-09-22,Organic,Ho Chi Minh
+U00082,2025-10-20,Google Ads,Can Tho
+U00083,2025-04-18,Organic,Ho Chi Minh
+U00084,2026-07-12,Organic,Da Nang
+U00085,2026-02-26,Organic,Ha Noi
+U00086,2026-04-14,Facebook Ads,Ho Chi Minh
+U00087,2025-03-07,Facebook Ads,Ho Chi Minh
+U00088,2025-07-28,Organic,Other
+U00089,2026-05-29,Facebook Ads,Ha Noi
+U00090,2026-07-11,Facebook Ads,Ha Noi
+U00091,2025-10-19,TikTok Ads,Ho Chi Minh
+U00092,2026-06-23,Google Ads,Other
+U00093,2026-07-18,TikTok Ads,Can Tho
+U00094,2025-09-17,Organic,Da Nang
+U00095,2026-08-24,Organic,Ha Noi
+U00096,2025-07-12,Google Ads,Can Tho
+U00097,2025-06-10,Organic,Ho Chi Minh
+U00098,2026-04-02,Facebook Ads,Da Nang
+U00099,2026-03-02,Referral,Ho Chi Minh
+U00100,2025-04-04,Referral,Ha Noi
+U00101,2026-07-12,Facebook Ads,Other
+U00102,2025-05-14,TikTok Ads,Other
+U00103,2026-06-23,Facebook Ads,Ha Noi
+U00104,2025-01-05,TikTok Ads,Ha Noi
+U00105,2026-06-18,Organic,Can Tho
+U00106,2026-06-11,Organic,Other
+U00107,2026-06-07,TikTok Ads,Da Nang
+U00108,2026-03-21,Organic,Ho Chi Minh
+U00109,2025-11-12,TikTok Ads,Ho Chi Minh
+U00110,2026-04-17,Facebook Ads,Can Tho
+U00111,2025-07-05,Google Ads,Da Nang
+U00112,2026-06-07,Google Ads,Da Nang
+U00113,2026-01-07,Facebook Ads,Ha Noi
+U00114,2025-11-04,Google Ads,Ho Chi Minh
+U00115,2025-12-05,Organic,Ho Chi Minh
+U00116,2026-01-16,Facebook Ads,Da Nang
+U00117,2025-01-25,Organic,Ho Chi Minh
+U00118,2025-04-04,Google Ads,Ha Noi
+U00119,2025-06-14,Google Ads,Da Nang
+U00120,2025-03-18,Google Ads,Can Tho
+U00121,2025-10-22,Google Ads,Ho Chi Minh
+U00122,2026-03-24,Referral,Da Nang
+U00123,2026-03-14,Organic,Ho Chi Minh
+U00124,2025-11-12,Referral,Ho Chi Minh
+U00125,2026-07-27,TikTok Ads,Ho Chi Minh
+U00126,2026-01-14,Facebook Ads,Ho Chi Minh
+U00127,2025-02-22,TikTok Ads,Other
+U00128,2026-05-27,Facebook Ads,Other
+U00129,2026-01-20,Organic,Ho Chi Minh
+U00130,2026-03-01,Organic,Can Tho
+U00131,2026-01-14,Organic,Ha Noi
+U00132,2026-01-06,Facebook Ads,Da Nang
+U00133,2025-03-02,Google Ads,Can Tho
+U00134,2026-01-10,TikTok Ads,Ha Noi
+U00135,2026-06-16,Facebook Ads,Ho Chi Minh
+U00136,2025-07-23,Facebook Ads,Ho Chi Minh
+U00137,2026-02-08,Facebook Ads,Ha Noi
+U00138,2025-01-21,Organic,Other
+U00139,2025-08-21,Google Ads,Ha Noi
+U00140,2025-10-20,Organic,Ho Chi Minh
+U00141,2026-10-20,TikTok Ads,Ho Chi Minh
+U00142,2025-05-24,TikTok Ads,Other
+U00143,2025-07-05,TikTok Ads,Ho Chi Minh
+U00144,2025-10-01,Google Ads,Da Nang
+U00145,2026-10-27,Organic,Ha Noi
+U00146,2026-07-25,Google Ads,Ho Chi Minh
+U00147,2025-01-24,TikTok Ads,Ho Chi Minh
+U00148,2025-06-06,Google Ads,Ho Chi Minh
+U00149,2026-07-04,TikTok Ads,Ho Chi Minh
+U00150,2025-02-09,Google Ads,Da Nang
+U00151,2026-07-27,Referral,Da Nang
+U00152,2025-07-08,Facebook Ads,Ho Chi Minh
+U00153,2026-09-06,Google Ads,Ha Noi
+U00154,2025-07-16,TikTok Ads,Ho Chi Minh
+U00155,2025-10-18,Facebook Ads,Ho Chi Minh
+U00156,2026-03-19,Referral,Da Nang
+U00157,2025-03-26,Facebook Ads,Da Nang
+U00158,2026-01-08,TikTok Ads,Da Nang
+U00159,2025-12-04,Organic,Ho Chi Minh
+U00160,2026-06-09,Organic,Ha Noi
+U00161,2026-10-29,Google Ads,Ha Noi
+U00162,2026-03-21,Facebook Ads,Other
+U00163,2025-10-01,Facebook Ads,Ha Noi
+U00164,2025-09-29,Organic,Other
+U00165,2025-10-07,Facebook Ads,Ho Chi Minh
+U00166,2026-06-29,Google Ads,Ha Noi
+U00167,2025-08-03,Google Ads,Da Nang
+U00168,2025-04-22,Organic,Ho Chi Minh
+U00169,2025-08-12,TikTok Ads,Ha Noi
+U00170,2025-01-16,Facebook Ads,Ha Noi
+U00171,2025-03-13,TikTok Ads,Other
+U00172,2025-03-02,Facebook Ads,Ho Chi Minh
+U00173,2026-06-01,Facebook Ads,Other
+U00174,2026-04-29,Facebook Ads,Ho Chi Minh
+U00175,2026-04-12,TikTok Ads,Ha Noi
+U00176,2025-11-05,Facebook Ads,Ha Noi
+U00177,2026-04-25,Facebook Ads,Ho Chi Minh
+U00178,2025-04-18,Google Ads,Other
+U00179,2026-08-26,TikTok Ads,Other
+U00180,2025-12-02,Facebook Ads,Other
+U00181,2026-09-20,Google Ads,Other
+U00182,2025-04-12,Google Ads,Ha Noi
+U00183,2025-11-29,Organic,Ha Noi
+U00184,2026-04-11,TikTok Ads,Can Tho
+U00185,2025-11-28,Organic,Ho Chi Minh
+U00186,2025-10-26,TikTok Ads,Can Tho
+U00187,2025-04-22,Organic,Ha Noi
+U00188,2025-09-12,TikTok Ads,Ha Noi
+U00189,2025-06-09,Organic,Ho Chi Minh
+U00190,2025-07-21,Facebook Ads,Ho Chi Minh
+U00191,2026-04-03,Referral,Ho Chi Minh
+U00192,2026-02-26,Facebook Ads,Ha Noi
+U00193,2026-02-11,Google Ads,Ho Chi Minh
+U00194,2025-08-31,Referral,Ho Chi Minh
+U00195,2026-10-05,Google Ads,Ho Chi Minh
+U00196,2025-02-28,Organic,Ha Noi
+U00197,2025-08-18,Google Ads,Ho Chi Minh
+U00198,2025-03-20,Organic,Can Tho
+U00199,2025-08-15,Facebook Ads,Ho Chi Minh
+U00200,2026-10-06,Google Ads,Ha Noi
+U00201,2025-09-03,TikTok Ads,Ho Chi Minh
+U00202,2026-08-31,Facebook Ads,Ha Noi
+U00203,2025-11-28,Facebook Ads,Ha Noi
+U00204,2026-04-14,Google Ads,Ha Noi
+U00205,2025-11-03,TikTok Ads,Ha Noi
+U00206,2025-06-27,Facebook Ads,Ha Noi
+U00207,2026-05-27,Google Ads,Ho Chi Minh
+U00208,2026-10-11,Organic,Ha Noi
+U00209,2025-06-26,Organic,Ho Chi Minh
+U00210,2026-06-05,TikTok Ads,Ha Noi
+U00211,2025-06-24,Referral,Ha Noi
+U00212,2026-04-25,Organic,Da Nang
+U00213,2026-06-12,Organic,Ha Noi
+U00214,2025-10-28,Organic,Ho Chi Minh
+U00215,2026-05-08,Google Ads,Ho Chi Minh
+U00216,2025-07-02,Organic,Ho Chi Minh
+U00217,2025-02-23,Facebook Ads,Ha Noi
+U00218,2025-03-06,Referral,Can Tho
+U00219,2025-10-27,Organic,Da Nang
+U00220,2026-08-27,TikTok Ads,Ha Noi
+U00221,2025-03-27,Facebook Ads,Ho Chi Minh
+U00222,2025-11-01,Google Ads,Can Tho
+U00223,2026-04-16,Facebook Ads,Ho Chi Minh
+U00224,2025-05-16,Facebook Ads,Ho Chi Minh
+U00225,2026-04-28,Organic,Can Tho
+U00226,2025-07-24,TikTok Ads,Ho Chi Minh
+U00227,2026-06-25,Google Ads,Ho Chi Minh
+U00228,2026-01-23,Organic,Ho Chi Minh
+U00229,2026-01-01,Facebook Ads,Ha Noi
+U00230,2025-04-29,Google Ads,Ho Chi Minh
+U00231,2025-11-06,Organic,Ha Noi
+U00232,2026-07-28,Organic,Ha Noi
+U00233,2025-01-14,TikTok Ads,Ho Chi Minh
+U00234,2026-05-23,Facebook Ads,Ho Chi Minh
+U00235,2025-11-26,Organic,Can Tho
+U00236,2026-04-27,Facebook Ads,Ho Chi Minh
+U00237,2026-03-20,Organic,Da Nang
+U00238,2025-10-17,Facebook Ads,
+U00239,2025-07-26,TikTok Ads,Ho Chi Minh
+U00240,2026-02-24,TikTok Ads,Ha Noi
+U00241,2025-04-04,Organic,Ha Noi
+U00242,2026-01-26,Google Ads,Ha Noi
+U00243,2025-03-05,Organic,Da Nang
+U00244,2026-03-11,TikTok Ads,Other
+U00245,2026-02-25,Facebook Ads,Da Nang
+U00246,2025-02-26,Google Ads,Ha Noi
+U00247,2026-05-22,Organic,Ha Noi
+U00248,2025-10-06,Organic,Ha Noi
+U00249,2026-06-11,Facebook Ads,Ho Chi Minh
+U00250,2025-01-28,Organic,Da Nang
+U00251,2025-05-01,Organic,Can Tho
+U00252,2025-11-27,TikTok Ads,Ho Chi Minh
+U00253,2025-05-06,Google Ads,Other
+U00254,2025-08-09,Organic,Can Tho
+U00255,2026-03-18,Google Ads,Ha Noi
+U00256,2025-04-07,Google Ads,Other
+U00257,2026-03-30,Google Ads,Ho Chi Minh
+U00258,2025-03-11,TikTok Ads,Ho Chi Minh
+U00259,2025-04-28,TikTok Ads,Ho Chi Minh
+U00260,2026-01-29,Facebook Ads,Ha Noi
+U00261,2026-06-15,TikTok Ads,Ho Chi Minh
+U00262,2025-04-25,Google Ads,Other
+U00263,2025-07-20,Organic,Ho Chi Minh
+U00264,2026-09-11,Facebook Ads,Ho Chi Minh
+U00265,2026-10-25,Organic,Ha Noi
+U00266,2026-01-24,Referral,Ho Chi Minh
+U00267,2025-10-27,Facebook Ads,Da Nang
+U00268,2025-08-21,TikTok Ads,Ho Chi Minh
+U00269,2026-02-14,Google Ads,Other
+U00270,2026-01-31,Referral,Ha Noi
+U00271,2025-07-17,Organic,Ho Chi Minh
+U00272,2025-01-16,Google Ads,Ho Chi Minh
+U00273,2025-04-12,Google Ads,Ho Chi Minh
+U00274,2026-10-04,Organic,Other
+U00275,2025-10-07,TikTok Ads,Ha Noi
+U00276,2025-11-19,Facebook Ads,Ha Noi
+U00277,2025-11-09,TikTok Ads,Ho Chi Minh
+U00278,2026-06-08,Facebook Ads,Can Tho
+U00279,2025-02-13,Organic,Ho Chi Minh
+U00280,2025-02-25,Organic,Da Nang
+U00281,2025-07-04,Organic,Da Nang
+U00282,2025-11-22,Organic,Ho Chi Minh
+U00283,2026-03-25,TikTok Ads,Ha Noi
+U00284,2025-11-25,Facebook Ads,Ho Chi Minh
+U00285,2025-10-23,Organic,Ho Chi Minh
+U00286,2026-09-20,TikTok Ads,Other
+U00287,2025-04-18,TikTok Ads,Ha Noi
+U00288,2026-01-18,Facebook Ads,Can Tho
+U00289,2025-12-29,Referral,Ha Noi
+U00290,2025-11-13,Facebook Ads,Ho Chi Minh
+U00291,2026-06-25,Google Ads,Da Nang
+U00292,2025-06-28,Organic,Ha Noi
+U00293,2026-10-01,TikTok Ads,Ho Chi Minh
+U00294,2025-08-10,Referral,Ho Chi Minh
+U00295,2025-12-31,Google Ads,Ha Noi
+U00296,2025-12-15,TikTok Ads,Da Nang
+U00297,2026-07-23,TikTok Ads,Ho Chi Minh
+U00298,2025-10-21,Facebook Ads,Can Tho
+U00299,2025-07-10,TikTok Ads,Ho Chi Minh
+U00300,2025-01-15,Google Ads,Ho Chi Minh
+U00301,2025-09-01,Referral,Ho Chi Minh
+U00302,2026-07-07,Facebook Ads,Da Nang
+U00303,2025-01-07,Organic,Ho Chi Minh
+U00304,2026-08-23,TikTok Ads,Ha Noi
+U00305,2025-12-30,Organic,Ho Chi Minh
+U00306,2025-04-04,Organic,Ha Noi
+U00307,2025-07-22,Facebook Ads,Da Nang
+U00308,2026-01-06,TikTok Ads,Ho Chi Minh
+U00309,2025-07-31,Organic,Other
+U00310,2025-03-14,Organic,Ho Chi Minh
+U00311,2026-03-22,Organic,Ho Chi Minh
+U00312,2026-03-26,Google Ads,Ha Noi
+U00313,2025-03-21,TikTok Ads,Da Nang
+U00314,2025-07-08,Organic,Ho Chi Minh
+U00315,2025-06-13,Organic,Ha Noi
+U00316,2026-03-18,TikTok Ads,Ho Chi Minh
+U00317,2026-05-04,Organic,Ha Noi
+U00318,2026-05-02,TikTok Ads,Ha Noi
+U00319,2026-09-21,Facebook Ads,Other
+U00320,2026-05-30,Referral,Ha Noi
+U00321,2025-08-03,Organic,Ha Noi
+U00322,2025-03-14,TikTok Ads,Ha Noi
+U00323,2026-02-16,Organic,Ho Chi Minh
+U00324,2026-09-05,Referral,Ho Chi Minh
+U00325,2026-10-15,Referral,Other
+U00326,2025-06-04,TikTok Ads,Ho Chi Minh
+U00327,2025-06-08,Facebook Ads,Da Nang
+U00328,2025-01-26,Organic,Ho Chi Minh
+U00329,2025-04-05,Google Ads,Da Nang
+U00330,2026-01-07,TikTok Ads,Ho Chi Minh
+U00331,2026-01-01,Organic,Other
+U00332,2025-09-06,Facebook Ads,Ha Noi
+U00333,2025-07-27,Facebook Ads,Ho Chi Minh
+U00334,2026-07-10,Google Ads,Ha Noi
+U00335,2025-11-04,TikTok Ads,Ha Noi
+U00336,2026-06-25,TikTok Ads,Ho Chi Minh
+U00337,2026-10-07,TikTok Ads,Ho Chi Minh
+U00338,2025-08-01,Organic,Da Nang
+U00339,2025-05-16,Facebook Ads,Da Nang
+U00340,2026-09-30,Organic,Ho Chi Minh
+U00341,2026-03-01,Google Ads,Can Tho
+U00342,2025-07-14,Facebook Ads,Ho Chi Minh
+U00343,2026-02-21,Facebook Ads,Ho Chi Minh
+U00344,2025-12-11,Organic,Ha Noi
+U00345,2026-08-29,Organic,Ho Chi Minh
+U00346,2025-06-21,TikTok Ads,Ho Chi Minh
+U00347,2026-10-26,Organic,Ha Noi
+U00348,2026-09-19,Organic,Ho Chi Minh
+U00349,2025-05-01,TikTok Ads,Ho Chi Minh
+U00350,2025-04-21,Facebook Ads,Da Nang
+U00351,2025-12-23,Facebook Ads,Ha Noi
+U00352,2025-01-31,Facebook Ads,Can Tho
+U00353,2025-07-19,Google Ads,Ha Noi
+U00354,2025-10-19,Facebook Ads,Ha Noi
+U00355,2026-10-11,TikTok Ads,Ho Chi Minh
+U00356,2026-10-26,Referral,Da Nang
+U00357,2025-04-12,TikTok Ads,Ho Chi Minh
+U00358,2026-08-20,Facebook Ads,Ho Chi Minh
+U00359,2025-03-02,TikTok Ads,Can Tho
+U00360,2026-05-16,Facebook Ads,Da Nang
+U00361,2026-07-20,Facebook Ads,Ha Noi
+U00362,2026-08-19,Facebook Ads,Ho Chi Minh
+U00363,2025-05-30,Facebook Ads,Ho Chi Minh
+U00364,2026-08-21,Organic,Ha Noi
+U00365,2025-03-19,Facebook Ads,Da Nang
+U00366,2025-12-14,Organic,Ha Noi
+U00367,2025-11-11,Facebook Ads,Ho Chi Minh
+U00368,2025-07-31,TikTok Ads,Ho Chi Minh
+U00369,2025-01-15,Referral,Ha Noi
+U00370,2026-06-01,Organic,Ha Noi
+U00371,2025-08-13,TikTok Ads,Ho Chi Minh
+U00372,2026-03-19,Facebook Ads,Ho Chi Minh
+U00373,2025-10-02,Organic,Ho Chi Minh
+U00374,2025-09-07,Organic,Ho Chi Minh
+U00375,2026-08-16,Organic,Ha Noi
+U00376,2025-03-05,Organic,Ho Chi Minh
+U00377,2026-05-08,Organic,Ha Noi
+U00378,2026-05-15,Facebook Ads,Da Nang
+U00379,2025-09-12,Facebook Ads,Other
+U00380,2025-06-25,Organic,Other
+U00381,2025-01-04,Organic,Ho Chi Minh
+U00382,2026-09-19,Organic,Ho Chi Minh
+U00383,2026-09-27,Facebook Ads,Ho Chi Minh
+U00384,2025-06-11,Facebook Ads,Da Nang
+U00385,2025-01-22,Facebook Ads,Ho Chi Minh
+U00386,2025-03-24,Organic,Ho Chi Minh
+U00387,2025-02-15,Organic,Ho Chi Minh
+U00388,2026-07-11,Referral,Ho Chi Minh
+U00389,2026-08-20,Organic,Da Nang
+U00390,2025-04-13,Organic,Ha Noi
+U00391,2026-05-15,Organic,Ha Noi
+U00392,2025-04-30,Referral,Other
+U00393,2025-09-03,TikTok Ads,Ho Chi Minh
+U00394,2026-02-05,TikTok Ads,Ho Chi Minh
+U00395,2026-04-27,Referral,Ho Chi Minh
+U00396,2026-08-09,Organic,Ha Noi
+U00397,2025-01-30,Referral,Ha Noi
+U00398,2025-05-12,Organic,Ho Chi Minh
+U00399,2025-07-07,TikTok Ads,Other
+U00400,2025-07-27,Facebook Ads,Ho Chi Minh
+U00401,2026-10-30,Facebook Ads,Ho Chi Minh
+U00402,2026-06-05,Referral,Ha Noi
+U00403,2025-08-03,Organic,Other
+U00404,2026-10-13,Referral,Ha Noi
+U00405,2025-12-01,Facebook Ads,Other
+U00406,2025-12-01,TikTok Ads,Ho Chi Minh
+U00407,2025-10-18,Referral,Ha Noi
+U00408,2025-04-07,Organic,Can Tho
+U00409,2026-09-18,Referral,Ha Noi
+U00410,2025-01-10,TikTok Ads,Ho Chi Minh
+U00411,2025-04-27,TikTok Ads,Other
+U00412,2025-06-03,Organic,Ho Chi Minh
+U00413,2025-07-06,Facebook Ads,Ho Chi Minh
+U00414,2025-03-30,TikTok Ads,Can Tho
+U00415,2025-01-13,Facebook Ads,Other
+U00416,2026-03-30,Organic,Other
+U00417,2026-10-11,Organic,Can Tho
+U00418,2025-03-23,Google Ads,Ho Chi Minh
+U00419,2025-07-18,Organic,Other
+U00420,2025-12-05,TikTok Ads,Ha Noi
+U00421,2026-09-13,Referral,Ha Noi
+U00422,2026-04-10,Organic,Ho Chi Minh
+U00423,2026-05-28,Organic,Da Nang
+U00424,2026-01-24,TikTok Ads,Ha Noi
+U00425,2025-10-06,Organic,Can Tho
+U00426,2025-05-14,TikTok Ads,Ho Chi Minh
+U00427,2026-08-02,TikTok Ads,Ho Chi Minh
+U00428,2026-06-22,TikTok Ads,Ha Noi
+U00429,2025-01-17,Facebook Ads,Ho Chi Minh
+U00430,2026-04-24,TikTok Ads,Ha Noi
+U00431,2025-02-26,TikTok Ads,Ho Chi Minh
+U00432,2026-05-10,Organic,Ha Noi
+U00433,2026-07-07,TikTok Ads,Ho Chi Minh
+U00434,2025-03-29,Google Ads,Ho Chi Minh
+U00435,2025-10-18,TikTok Ads,Ha Noi
+U00436,2025-03-24,Facebook Ads,Ho Chi Minh
+U00437,2026-01-15,Facebook Ads,Ho Chi Minh
+U00438,2026-09-13,Organic,Ho Chi Minh
+U00439,2025-02-24,Organic,Ho Chi Minh
+U00440,2025-09-23,Organic,Ha Noi
+U00441,2026-10-14,Referral,Ho Chi Minh
+U00442,2025-07-21,Organic,Ho Chi Minh
+U00443,2025-03-30,Google Ads,Ha Noi
+U00444,2025-11-23,Organic,Ha Noi
+U00445,2025-12-07,Organic,Ha Noi
+U00446,2026-03-20,Facebook Ads,Ho Chi Minh
+U00447,2025-07-29,Facebook Ads,Other
+U00448,2026-10-02,Google Ads,Ho Chi Minh
+U00449,2025-12-15,Referral,Ho Chi Minh
+U00450,2025-07-11,Google Ads,Other
+U00451,2026-10-05,Organic,Ha Noi
+U00452,2026-09-11,Google Ads,
+U00453,2025-11-30,Organic,Can Tho
+U00454,2025-01-17,Google Ads,Ho Chi Minh
+U00455,2026-02-04,Facebook Ads,Can Tho
+U00456,2026-01-07,Facebook Ads,Ha Noi
+U00457,2025-04-10,Organic,Ho Chi Minh
+U00458,2026-03-01,Organic,Ho Chi Minh
+U00459,2026-07-17,Organic,Ho Chi Minh
+U00460,2025-03-12,Google Ads,Other
+U00461,2026-04-29,Google Ads,Ho Chi Minh
+U00462,2025-04-04,Referral,Ho Chi Minh
+U00463,2026-05-16,Organic,Ha Noi
+U00464,2025-10-08,TikTok Ads,Da Nang
+U00465,2025-01-05,Organic,Ho Chi Minh
+U00466,2026-10-09,Facebook Ads,Da Nang
+U00467,2025-04-22,Facebook Ads,Ha Noi
+U00468,2026-02-03,Organic,Can Tho
+U00469,2025-05-02,TikTok Ads,Ho Chi Minh
+U00470,2026-09-17,Organic,Ho Chi Minh
+U00471,2026-05-09,Facebook Ads,Ha Noi
+U00472,2026-06-23,TikTok Ads,Ho Chi Minh
+U00473,2025-10-17,Organic,Ha Noi
+U00474,2025-11-09,Referral,Ho Chi Minh
+U00475,2026-03-01,Facebook Ads,Da Nang
+U00476,2026-06-10,Google Ads,Can Tho
+U00477,2026-07-21,TikTok Ads,Can Tho
+U00478,2025-01-12,TikTok Ads,Other
+U00479,2026-03-20,TikTok Ads,Other
+U00480,2025-03-15,Google Ads,Ha Noi
+U00481,2025-07-12,TikTok Ads,Ho Chi Minh
+U00482,2026-07-09,Organic,Can Tho
+U00483,2025-06-17,Organic,Other
+U00484,2026-06-18,TikTok Ads,Other
+U00485,2025-11-06,Organic,Da Nang
+U00486,2025-06-05,Organic,Ho Chi Minh
+U00487,2025-08-12,Organic,Other
+U00488,2025-12-22,Facebook Ads,Other
+U00489,2026-05-27,Organic,Ha Noi
+U00490,2026-02-10,TikTok Ads,Can Tho
+U00491,2026-09-17,Google Ads,Ha Noi
+U00492,2026-08-04,Google Ads,Other
+U00493,2026-05-19,Facebook Ads,Ho Chi Minh
+U00494,2026-02-08,Facebook Ads,Can Tho
+U00495,2025-07-13,TikTok Ads,Ho Chi Minh
+U00496,2025-10-04,Facebook Ads,Ho Chi Minh
+U00497,2025-03-21,TikTok Ads,Ho Chi Minh
+U00498,2025-09-08,Organic,Ha Noi
+U00499,2026-09-12,Referral,Ho Chi Minh
+U00500,2025-10-12,Organic,Other
+U00501,2025-03-18,Google Ads,Ha Noi
+U00502,2026-03-13,TikTok Ads,Can Tho
+U00503,2026-10-06,Organic,Ho Chi Minh
+U00504,2026-08-04,TikTok Ads,
+U00505,2025-07-03,Organic,Da Nang
+U00506,2025-10-31,Google Ads,Da Nang
+U00507,2025-12-22,TikTok Ads,Ha Noi
+U00508,2025-06-15,Organic,Da Nang
+U00509,2025-06-29,Organic,Can Tho
+U00510,2025-06-08,TikTok Ads,Ha Noi
+U00511,2026-10-28,Organic,Other
+U00512,2026-05-15,Google Ads,Da Nang
+U00513,2026-07-17,TikTok Ads,Ha Noi
+U00514,2026-07-01,TikTok Ads,Ho Chi Minh
+U00515,2026-10-04,Organic,Ho Chi Minh
+U00516,2025-03-12,TikTok Ads,Ho Chi Minh
+U00517,2026-08-13,Referral,Da Nang
+U00518,2025-02-14,Organic,Da Nang
+U00519,2025-11-15,Facebook Ads,Ho Chi Minh
+U00520,2026-02-02,Organic,Ha Noi
+U00521,2025-08-28,Facebook Ads,Ho Chi Minh
+U00522,2025-04-08,TikTok Ads,Ho Chi Minh
+U00523,2025-05-09,Facebook Ads,Other
+U00524,2026-07-06,TikTok Ads,Ho Chi Minh
+U00525,2025-08-02,Facebook Ads,Ho Chi Minh
+U00526,2025-07-27,Organic,Ha Noi
+U00527,2026-09-10,Organic,Ho Chi Minh
+U00528,2025-04-07,Google Ads,Da Nang
+U00529,2026-09-05,TikTok Ads,Other
+U00530,2026-09-09,Facebook Ads,Ha Noi
+U00531,2026-02-05,Google Ads,Ha Noi
+U00532,2025-04-21,Organic,Ho Chi Minh
+U00533,2025-04-15,Organic,Ha Noi
+U00534,2025-07-10,Organic,Ho Chi Minh
+U00535,2026-01-22,Referral,Ho Chi Minh
+U00536,2025-04-13,TikTok Ads,Can Tho
+U00537,2025-11-01,TikTok Ads,Ha Noi
+U00538,2025-03-19,Organic,Ha Noi
+U00539,2025-12-28,Organic,Ho Chi Minh
+U00540,2025-01-15,TikTok Ads,Can Tho
+U00541,2026-04-20,Facebook Ads,
+U00542,2025-02-07,Referral,Ho Chi Minh
+U00543,2025-05-11,TikTok Ads,Can Tho
+U00544,2025-04-27,Facebook Ads,Ha Noi
+U00545,2026-07-10,TikTok Ads,Other
+U00546,2025-02-05,Referral,Ho Chi Minh
+U00547,2025-10-15,Facebook Ads,Da Nang
+U00548,2026-01-31,TikTok Ads,Other
+U00549,2025-12-12,Google Ads,Ha Noi
+U00550,2026-04-01,Organic,Ha Noi
+U00551,2026-06-22,Google Ads,Ho Chi Minh
+U00552,2025-09-21,Organic,Da Nang
+U00553,2026-07-09,TikTok Ads,Other
+U00554,2025-08-01,Google Ads,Da Nang
+U00555,2026-10-21,TikTok Ads,Other
+U00556,2025-12-04,Facebook Ads,Ha Noi
+U00557,2026-05-08,TikTok Ads,Ha Noi
+U00558,2026-08-09,Organic,Ho Chi Minh
+U00559,2026-06-15,Organic,Da Nang
+U00560,2026-07-24,Organic,Can Tho
+U00561,2025-12-25,TikTok Ads,Ha Noi
+U00562,2025-01-30,Facebook Ads,Ho Chi Minh
+U00563,2025-11-26,Organic,Ha Noi
+U00564,2025-05-02,Google Ads,Da Nang
+U00565,2026-08-18,Facebook Ads,Other
+U00566,2025-06-08,Facebook Ads,Ho Chi Minh
+U00567,2025-06-02,Facebook Ads,Ho Chi Minh
+U00568,2025-06-16,Organic,Ho Chi Minh
+U00569,2026-03-06,TikTok Ads,Ho Chi Minh
+U00570,2026-01-18,Facebook Ads,Other
+U00571,2026-09-27,Organic,Ha Noi
+U00572,2025-10-06,Referral,Ha Noi
+U00573,2025-07-08,Google Ads,Ho Chi Minh
+U00574,2025-02-02,TikTok Ads,Ha Noi
+U00575,2025-01-05,Google Ads,Other
+U00576,2025-09-07,Google Ads,Ha Noi
+U00577,2026-09-12,Facebook Ads,Ho Chi Minh
+U00578,2025-12-17,TikTok Ads,Ho Chi Minh
+U00579,2026-08-21,TikTok Ads,Other
+U00580,2025-03-10,Organic,Other
+U00581,2025-03-04,Organic,Ho Chi Minh
+U00582,2026-07-12,Organic,Ha Noi
+U00583,2025-03-13,TikTok Ads,Ho Chi Minh
+U00584,2025-02-04,Google Ads,Ha Noi
+U00585,2025-09-28,TikTok Ads,Ho Chi Minh
+U00586,2026-09-11,Facebook Ads,Da Nang
+U00587,2026-04-07,Organic,Other
+U00588,2025-03-08,Facebook Ads,Ho Chi Minh
+U00589,2026-07-15,Facebook Ads,Ha Noi
+U00590,2026-07-19,Google Ads,Ho Chi Minh
+U00591,2026-06-20,Google Ads,Ho Chi Minh
+U00592,2026-08-27,Google Ads,Ho Chi Minh
+U00593,2025-06-10,Google Ads,Ho Chi Minh
+U00594,2026-10-18,Referral,Other
+U00595,2025-08-03,Facebook Ads,Ho Chi Minh
+U00596,2026-06-21,Organic,Can Tho
+U00597,2026-01-23,Organic,Ho Chi Minh
+U00598,2026-06-06,Facebook Ads,Ha Noi
+U00599,2026-02-25,Organic,Ha Noi
+U00600,2026-03-06,Organic,Other
+U00601,2026-02-17,Referral,Ho Chi Minh
+U00602,2026-06-06,Organic,Ho Chi Minh
+U00603,2026-05-10,Referral,Da Nang
+U00604,2025-04-01,TikTok Ads,Da Nang
+U00605,2026-07-07,TikTok Ads,Ha Noi
+U00606,2025-12-25,TikTok Ads,Ho Chi Minh
+U00607,2025-08-05,Facebook Ads,Ho Chi Minh
+U00608,2025-12-11,TikTok Ads,Can Tho
+U00609,2026-10-09,Organic,Ha Noi
+U00610,2026-07-28,Referral,Ha Noi
+U00611,2026-07-12,Facebook Ads,Ho Chi Minh
+U00612,2025-11-06,Organic,Ho Chi Minh
+U00613,2026-06-09,TikTok Ads,Other
+U00614,2025-09-15,TikTok Ads,Da Nang
+U00615,2026-04-05,Facebook Ads,Ho Chi Minh
+U00616,2026-03-04,TikTok Ads,Other
+U00617,2025-06-17,Organic,Ha Noi
+U00618,2025-06-28,TikTok Ads,Ho Chi Minh
+U00619,2025-02-10,Organic,Ho Chi Minh
+U00620,2025-04-04,Organic,Da Nang
+U00621,2025-10-18,Organic,Ho Chi Minh
+U00622,2025-11-16,Facebook Ads,Ha Noi
+U00623,2025-04-21,Facebook Ads,Da Nang
+U00624,2025-10-06,Facebook Ads,Ho Chi Minh
+U00625,2026-02-09,Organic,Other
+U00626,2025-06-05,Organic,Ho Chi Minh
+U00627,2025-08-15,Facebook Ads,Ho Chi Minh
+U00628,2025-09-03,Organic,Ha Noi
+U00629,2025-12-04,TikTok Ads,Ha Noi
+U00630,2025-09-03,Referral,Ha Noi
+U00631,2026-05-09,Facebook Ads,Ha Noi
+U00632,2025-08-08,Google Ads,Other
+U00633,2025-10-18,Organic,Da Nang
+U00634,2025-09-11,Organic,Can Tho
+U00635,2025-05-03,TikTok Ads,Ho Chi Minh
+U00636,2026-04-04,TikTok Ads,Ho Chi Minh
+U00637,2025-06-07,Google Ads,Ha Noi
+U00638,2025-07-18,Organic,Ho Chi Minh
+U00639,2026-06-15,Google Ads,Da Nang
+U00640,2026-09-27,Facebook Ads,Ho Chi Minh
+U00641,2026-03-25,Facebook Ads,Ho Chi Minh
+U00642,2026-09-06,Organic,Ho Chi Minh
+U00643,2026-07-26,Referral,Ho Chi Minh
+U00644,2025-11-18,Organic,Ho Chi Minh
+U00645,2026-05-31,Google Ads,Ha Noi
+U00646,2025-08-08,TikTok Ads,Ha Noi
+U00647,2025-11-05,TikTok Ads,Ho Chi Minh
+U00648,2025-12-25,TikTok Ads,Ho Chi Minh
+U00649,2026-10-05,Google Ads,Can Tho
+U00650,2026-07-22,Organic,Ho Chi Minh
+U00651,2025-11-24,Organic,Ha Noi
+U00652,2026-03-13,TikTok Ads,Ha Noi
+U00653,2025-05-16,Facebook Ads,Ha Noi
+U00654,2026-06-23,Organic,Can Tho
+U00655,2026-01-05,Organic,Ha Noi
+U00656,2025-12-23,Facebook Ads,Other
+U00657,2026-05-28,Organic,Can Tho
+U00658,2026-02-28,Organic,Ho Chi Minh
+U00659,2025-02-18,Google Ads,Ho Chi Minh
+U00660,2025-07-12,Facebook Ads,Ho Chi Minh
+U00661,2025-04-29,Referral,Ho Chi Minh
+U00662,2026-05-07,Referral,Ha Noi
+U00663,2025-01-24,Organic,Ho Chi Minh
+U00664,2025-05-16,TikTok Ads,Ho Chi Minh
+U00665,2026-02-04,TikTok Ads,Ho Chi Minh
+U00666,2026-04-10,TikTok Ads,Ha Noi
+U00667,2025-12-03,Organic,Ha Noi
+U00668,2026-07-30,Organic,Other
+U00669,2026-09-07,Organic,Ho Chi Minh
+U00670,2025-03-30,TikTok Ads,Ho Chi Minh
+U00671,2026-09-30,Referral,Other
+U00672,2026-02-16,TikTok Ads,Ha Noi
+U00673,2026-03-02,TikTok Ads,Ha Noi
+U00674,2025-03-05,Referral,Ha Noi
+U00675,2026-02-21,TikTok Ads,Ho Chi Minh
+U00676,2026-05-01,Organic,Can Tho
+U00677,2026-01-24,Google Ads,Ha Noi
+U00678,2025-02-26,Facebook Ads,Ha Noi
+U00679,2025-12-17,Organic,Ha Noi
+U00680,2026-09-19,Facebook Ads,Ho Chi Minh
+U00681,2026-04-29,Referral,Ho Chi Minh
+U00682,2025-04-02,Organic,Da Nang
+U00683,2026-10-05,Facebook Ads,Ha Noi
+U00684,2026-10-04,Organic,Ho Chi Minh
+U00685,2025-04-24,Organic,Ho Chi Minh
+U00686,2026-06-20,Organic,Other
+U00687,2025-09-30,TikTok Ads,Ho Chi Minh
+U00688,2026-02-02,Google Ads,Ho Chi Minh
+U00689,2025-10-25,Organic,Ha Noi
+U00690,2026-06-08,Organic,Da Nang
+U00691,2026-10-29,Organic,Ha Noi
+U00692,2026-06-16,Organic,Can Tho
+U00693,2026-09-16,TikTok Ads,Ho Chi Minh
+U00694,2026-09-25,TikTok Ads,Other
+U00695,2025-03-02,TikTok Ads,Other
+U00696,2025-06-19,Facebook Ads,Ha Noi
+U00697,2026-04-28,TikTok Ads,Ha Noi
+U00698,2026-01-30,Organic,Ho Chi Minh
+U00699,2025-02-03,Organic,Ha Noi
+U00700,2025-03-05,Referral,Ho Chi Minh
+U00701,2025-12-15,TikTok Ads,Ho Chi Minh
+U00702,2026-02-17,Referral,Other
+U00703,2025-04-23,Google Ads,Ho Chi Minh
+U00704,2025-04-25,TikTok Ads,Ha Noi
+U00705,2025-03-28,Referral,Ho Chi Minh
+U00706,2026-01-13,Facebook Ads,Ho Chi Minh
+U00707,2025-01-06,Organic,Ho Chi Minh
+U00708,2026-01-18,Organic,Ho Chi Minh
+U00709,2025-11-15,Organic,Ha Noi
+U00710,2025-11-08,Organic,Other
+U00711,2026-03-31,Facebook Ads,Ha Noi
+U00712,2025-12-16,TikTok Ads,Other
+U00713,2026-05-02,Google Ads,Ha Noi
+U00714,2026-05-27,TikTok Ads,Ha Noi
+U00715,2026-09-08,Organic,Ho Chi Minh
+U00716,2026-06-19,TikTok Ads,Ho Chi Minh
+U00717,2025-12-13,Facebook Ads,Can Tho
+U00718,2025-11-26,Organic,Ha Noi
+U00719,2025-06-07,Organic,Ho Chi Minh
+U00720,2026-02-06,Facebook Ads,Da Nang
+U00721,2025-04-04,Organic,Ho Chi Minh
+U00722,2026-09-15,Google Ads,Da Nang
+U00723,2026-07-20,TikTok Ads,Ho Chi Minh
+U00724,2025-03-22,TikTok Ads,Other
+U00725,2026-06-10,Organic,Ho Chi Minh
+U00726,2025-03-20,Google Ads,Ho Chi Minh
+U00727,2026-04-28,TikTok Ads,Ha Noi
+U00728,2025-02-28,Organic,Ho Chi Minh
+U00729,2025-11-23,TikTok Ads,Other
+U00730,2026-03-17,Facebook Ads,Ha Noi
+U00731,2026-05-03,Facebook Ads,
+U00732,2025-10-08,Organic,Ho Chi Minh
+U00733,2026-09-09,Facebook Ads,Other
+U00734,2026-06-03,Organic,Ha Noi
+U00735,2025-05-20,Organic,Can Tho
+U00736,2026-03-26,Organic,Ho Chi Minh
+U00737,2026-05-04,Referral,Other
+U00738,2025-08-12,Organic,Ha Noi
+U00739,2026-05-09,Facebook Ads,Ha Noi
+U00740,2026-08-25,Facebook Ads,Ho Chi Minh
+U00741,2026-07-01,Google Ads,Ho Chi Minh
+U00742,2026-05-26,TikTok Ads,Other
+U00743,2026-03-01,Google Ads,Other
+U00744,2025-06-30,Organic,Ho Chi Minh
+U00745,2026-06-17,Organic,Other
+U00746,2025-09-01,TikTok Ads,Ho Chi Minh
+U00747,2025-12-23,Facebook Ads,Ho Chi Minh
+U00748,2025-07-30,Google Ads,Ho Chi Minh
+U00749,2025-07-29,Google Ads,Ho Chi Minh
+U00750,2025-04-16,Facebook Ads,Ho Chi Minh
+U00751,2026-10-06,Referral,Ho Chi Minh
+U00752,2025-04-09,TikTok Ads,Ho Chi Minh
+U00753,2025-02-27,Organic,Da Nang
+U00754,2026-09-19,Facebook Ads,Can Tho
+U00755,2026-01-07,Organic,Ha Noi
+U00756,2025-10-20,Google Ads,Ho Chi Minh
+U00757,2026-05-09,Organic,Da Nang
+U00758,2025-09-14,Facebook Ads,
+U00759,2025-03-27,TikTok Ads,Da Nang
+U00760,2026-05-04,Organic,Ha Noi
+U00761,2025-04-28,Organic,Ho Chi Minh
+U00762,2026-01-05,TikTok Ads,Ho Chi Minh
+U00763,2026-09-27,Organic,Can Tho
+U00764,2026-09-19,Facebook Ads,Other
+U00765,2025-08-30,Facebook Ads,Ha Noi
+U00766,2026-06-07,Organic,Other
+U00767,2026-02-14,Organic,Other
+U00768,2025-11-17,TikTok Ads,Ho Chi Minh
+U00769,2025-04-04,Referral,Da Nang
+U00770,2025-09-09,Organic,Ho Chi Minh
+U00771,2026-03-13,Referral,Ha Noi
+U00772,2026-10-23,TikTok Ads,Ho Chi Minh
+U00773,2025-01-04,TikTok Ads,Other
+U00774,2026-04-26,TikTok Ads,Da Nang
+U00775,2026-07-21,TikTok Ads,Ho Chi Minh
+U00776,2026-09-29,Google Ads,Ho Chi Minh
+U00777,2025-10-11,Facebook Ads,Ha Noi
+U00778,2025-03-21,Facebook Ads,Da Nang
+U00779,2025-07-01,Facebook Ads,Other
+U00780,2026-07-24,Organic,Ho Chi Minh
+U00781,2026-08-11,TikTok Ads,Ha Noi
+U00782,2026-03-03,Organic,Ha Noi
+U00783,2025-03-24,Organic,Ho Chi Minh
+U00784,2025-03-23,Organic,Ha Noi
+U00785,2025-11-16,Organic,Ho Chi Minh
+U00786,2026-01-29,TikTok Ads,Ho Chi Minh
+U00787,2025-01-22,TikTok Ads,Ho Chi Minh
+U00788,2026-04-04,Facebook Ads,Other
+U00789,2025-12-31,Organic,Ho Chi Minh
+U00790,2025-01-09,Facebook Ads,Ho Chi Minh
+U00791,2025-03-06,Facebook Ads,Da Nang
+U00792,2025-10-31,TikTok Ads,Other
+U00793,2026-04-29,TikTok Ads,Ha Noi
+U00794,2026-07-07,Facebook Ads,Ho Chi Minh
+U00795,2025-10-16,Facebook Ads,Ha Noi
+U00796,2025-07-17,Referral,Ho Chi Minh
+U00797,2026-10-10,TikTok Ads,Ha Noi
+U00798,2025-11-03,Facebook Ads,Ho Chi Minh
+U00799,2025-07-30,Facebook Ads,Ho Chi Minh
+U00800,2025-10-23,Organic,Ho Chi Minh
+U00801,2025-01-09,Referral,Da Nang
+U00802,2025-07-21,Facebook Ads,Ho Chi Minh
+U00803,2025-12-11,Organic,Ho Chi Minh
+U00804,2026-09-07,Referral,Ha Noi
+U00805,2026-05-09,TikTok Ads,Da Nang
+U00806,2026-06-07,Organic,Ho Chi Minh
+U00807,2025-12-31,Organic,Ha Noi
+U00808,2025-03-15,Organic,Ha Noi
+U00809,2025-09-19,TikTok Ads,Ho Chi Minh
+U00810,2026-10-30,Organic,Other
+U00811,2025-01-30,Referral,Can Tho
+U00812,2026-08-12,Referral,Ho Chi Minh
+U00813,2026-04-03,Facebook Ads,Ho Chi Minh
+U00814,2025-07-09,TikTok Ads,Ho Chi Minh
+U00815,2026-06-05,Organic,Ho Chi Minh
+U00816,2026-07-14,Organic,Ha Noi
+U00817,2025-01-29,TikTok Ads,Other
+U00818,2025-03-13,Organic,Can Tho
+U00819,2026-03-22,Organic,Ho Chi Minh
+U00820,2026-10-31,Facebook Ads,Ha Noi
+U00821,2025-01-17,Organic,Ho Chi Minh
+U00822,2026-03-22,Facebook Ads,Ha Noi
+U00823,2025-04-02,TikTok Ads,Ho Chi Minh
+U00824,2026-03-11,Google Ads,Other
+U00825,2026-02-21,TikTok Ads,Can Tho
+U00826,2025-03-02,Google Ads,Ho Chi Minh
+U00827,2026-04-01,Facebook Ads,Ha Noi
+U00828,2026-08-24,Google Ads,Ha Noi
+U00829,2026-08-01,Facebook Ads,Da Nang
+U00830,2025-01-20,Organic,Ha Noi
+U00831,2025-06-14,Referral,Ho Chi Minh
+U00832,2025-06-11,Organic,Ha Noi
+U00833,2025-10-31,Organic,Ho Chi Minh
+U00834,2025-04-06,Organic,Ha Noi
+U00835,2026-07-26,Facebook Ads,Ho Chi Minh
+U00836,2026-06-04,Facebook Ads,Ha Noi
+U00837,2026-06-25,Facebook Ads,Can Tho
+U00838,2025-05-13,Google Ads,Ho Chi Minh
+U00839,2025-01-10,Organic,Ho Chi Minh
+U00840,2026-09-02,Facebook Ads,Da Nang
+U00841,2025-07-13,Facebook Ads,Ho Chi Minh
+U00842,2026-03-16,Google Ads,Ha Noi
+U00843,2026-09-01,Organic,Ha Noi
+U00844,2025-01-25,Organic,Ho Chi Minh
+U00845,2025-01-04,Facebook Ads,Can Tho
+U00846,2025-01-04,TikTok Ads,Ha Noi
+U00847,2025-04-15,Google Ads,Ha Noi
+U00848,2025-02-04,TikTok Ads,Ho Chi Minh
+U00849,2026-07-03,Google Ads,Ho Chi Minh
+U00850,2026-02-10,Facebook Ads,Ho Chi Minh
+U00851,2026-10-18,Organic,Other
+U00852,2026-06-21,Organic,Can Tho
+U00853,2026-10-07,Organic,Da Nang
+U00854,2025-06-09,Facebook Ads,Ho Chi Minh
+U00855,2025-07-12,Facebook Ads,Ha Noi
+U00856,2026-07-23,Facebook Ads,Da Nang
+U00857,2025-06-13,TikTok Ads,Ha Noi
+U00858,2025-02-08,Facebook Ads,Ho Chi Minh
+U00859,2026-03-24,TikTok Ads,Can Tho
+U00860,2026-06-20,TikTok Ads,Ho Chi Minh
+U00861,2026-10-10,Facebook Ads,Ho Chi Minh
+U00862,2026-09-13,Facebook Ads,Other
+U00863,2025-03-22,TikTok Ads,Ha Noi
+U00864,2026-06-01,TikTok Ads,Ho Chi Minh
+U00865,2026-07-21,Facebook Ads,Ha Noi
+U00866,2026-04-13,Facebook Ads,Other
+U00867,2026-07-03,TikTok Ads,Ho Chi Minh
+U00868,2026-07-15,TikTok Ads,Da Nang
+U00869,2025-10-26,Organic,Ho Chi Minh
+U00870,2025-01-27,Facebook Ads,Ho Chi Minh
+U00871,2025-11-02,Google Ads,Ha Noi
+U00872,2025-05-15,Organic,Ha Noi
+U00873,2025-03-18,Google Ads,Ho Chi Minh
+U00874,2025-03-25,Organic,Ho Chi Minh
+U00875,2026-04-12,Facebook Ads,Ha Noi
+U00876,2025-12-04,Facebook Ads,Ha Noi
+U00877,2025-12-28,Organic,Da Nang
+U00878,2026-05-14,Google Ads,Can Tho
+U00879,2026-01-02,Facebook Ads,Ho Chi Minh
+U00880,2026-02-26,Referral,Ha Noi
+U00881,2025-02-27,Organic,Ha Noi
+U00882,2026-07-24,Google Ads,Ha Noi
+U00883,2025-10-28,Referral,Ho Chi Minh
+U00884,2025-04-14,TikTok Ads,Ho Chi Minh
+U00885,2026-06-29,Organic,Ho Chi Minh
+U00886,2026-05-07,TikTok Ads,Ho Chi Minh
+U00887,2025-02-05,Facebook Ads,Other
+U00888,2025-05-10,Referral,Ha Noi
+U00889,2025-01-11,Facebook Ads,Ha Noi
+U00890,2025-07-01,Organic,Ha Noi
+U00891,2025-03-08,Organic,Ha Noi
+U00892,2026-04-20,TikTok Ads,Ha Noi
+U00893,2025-12-16,Referral,Ha Noi
+U00894,2026-10-18,Organic,Da Nang
+U00895,2026-05-17,TikTok Ads,Ho Chi Minh
+U00896,2026-02-14,Referral,Ha Noi
+U00897,2025-12-07,Organic,Ha Noi
+U00898,2025-02-06,Organic,Da Nang
+U00899,2025-02-16,TikTok Ads,Other
+U00900,2026-02-17,TikTok Ads,Da Nang
+U00901,2025-01-03,Organic,Ha Noi
+U00902,2025-01-29,Google Ads,Ho Chi Minh
+U00903,2025-05-27,Facebook Ads,Ha Noi
+U00904,2026-08-15,Google Ads,Can Tho
+U00905,2025-11-04,Google Ads,Other
+U00906,2026-04-20,Google Ads,Can Tho
+U00907,2025-10-03,Facebook Ads,Ho Chi Minh
+U00908,2025-04-26,Organic,Da Nang
+U00909,2025-09-06,Facebook Ads,Can Tho
+U00910,2025-03-03,Organic,Ha Noi
+U00911,2026-05-31,TikTok Ads,Ha Noi
+U00912,2025-05-03,Organic,Ha Noi
+U00913,2025-09-09,Facebook Ads,Ha Noi
+U00914,2026-10-18,Organic,Ho Chi Minh
+U00915,2026-02-01,Organic,Ho Chi Minh
+U00916,2025-11-03,Organic,Can Tho
+U00917,2025-12-30,TikTok Ads,Other
+U00918,2026-06-09,Google Ads,Can Tho
+U00919,2025-06-20,Organic,Ho Chi Minh
+U00920,2026-03-02,Google Ads,Ho Chi Minh
+U00921,2026-08-07,Google Ads,Ho Chi Minh
+U00922,2026-01-18,Facebook Ads,Can Tho
+U00923,2025-10-26,TikTok Ads,Ha Noi
+U00924,2025-04-08,Facebook Ads,Other
+U00925,2025-06-16,Organic,Ho Chi Minh
+U00926,2026-09-25,Facebook Ads,Ha Noi
+U00927,2025-12-29,Organic,Da Nang
+U00928,2025-07-21,Google Ads,
+U00929,2025-10-07,Referral,Other
+U00930,2026-01-22,Google Ads,Ha Noi
+U00931,2025-12-26,TikTok Ads,Ho Chi Minh
+U00932,2026-04-14,TikTok Ads,Ho Chi Minh
+U00933,2025-06-22,Referral,Can Tho
+U00934,2026-03-11,Organic,Ha Noi
+U00935,2025-10-24,Organic,Da Nang
+U00936,2026-09-22,TikTok Ads,Da Nang
+U00937,2025-04-16,Facebook Ads,Ha Noi
+U00938,2025-04-10,Facebook Ads,Da Nang
+U00939,2025-11-05,Organic,Other
+U00940,2025-12-07,TikTok Ads,Ho Chi Minh
+U00941,2026-04-08,Organic,Da Nang
+U00942,2025-09-28,Organic,Ho Chi Minh
+U00943,2026-09-04,Organic,Ho Chi Minh
+U00944,2025-11-14,Facebook Ads,Ho Chi Minh
+U00945,2025-03-28,Google Ads,Can Tho
+U00946,2025-03-21,Facebook Ads,Ho Chi Minh
+U00947,2026-10-14,TikTok Ads,Ha Noi
+U00948,2025-03-31,TikTok Ads,Ha Noi
+U00949,2026-09-27,Facebook Ads,Ho Chi Minh
+U00950,2025-07-06,Google Ads,Da Nang
+U00951,2025-03-04,TikTok Ads,Other
+U00952,2025-07-23,TikTok Ads,Ho Chi Minh
+U00953,2026-02-16,Organic,Ho Chi Minh
+U00954,2025-10-14,Organic,Other
+U00955,2026-06-10,Referral,Ho Chi Minh
+U00956,2026-02-13,Google Ads,Ho Chi Minh
+U00957,2025-09-26,Referral,Other
+U00958,2026-03-01,Google Ads,Can Tho
+U00959,2026-10-12,Organic,
+U00960,2025-10-03,Google Ads,Ha Noi
+U00961,2025-04-13,Facebook Ads,Other
+U00962,2025-10-01,Google Ads,Ha Noi
+U00963,2026-07-17,Organic,Ha Noi
+U00964,2025-05-26,Organic,Can Tho
+U00965,2026-09-27,TikTok Ads,Ha Noi
+U00966,2026-01-29,Google Ads,Ha Noi
+U00967,2026-02-07,TikTok Ads,Ho Chi Minh
+U00968,2025-08-01,Facebook Ads,Ha Noi
+U00969,2026-09-08,Facebook Ads,Ha Noi
+U00970,2025-01-25,Referral,Ho Chi Minh
+U00971,2025-07-19,Facebook Ads,Ha Noi
+U00972,2025-10-07,Facebook Ads,Da Nang
+U00973,2025-11-16,TikTok Ads,Ho Chi Minh
+U00974,2025-11-14,Facebook Ads,Ho Chi Minh
+U00975,2025-04-09,TikTok Ads,Ho Chi Minh
+U00976,2025-05-31,Facebook Ads,Ho Chi Minh
+U00977,2025-03-05,Google Ads,Da Nang
+U00978,2026-01-18,Google Ads,Ha Noi
+U00979,2025-08-23,Referral,Ho Chi Minh
+U00980,2026-01-14,TikTok Ads,Da Nang
+U00981,2026-01-30,Facebook Ads,Ho Chi Minh
+U00982,2026-04-15,TikTok Ads,Ho Chi Minh
+U00983,2026-01-01,Google Ads,Can Tho
+U00984,2026-03-10,TikTok Ads,Ha Noi
+U00985,2026-01-28,TikTok Ads,Da Nang
+U00986,2026-03-13,TikTok Ads,Can Tho
+U00987,2026-02-17,TikTok Ads,Other
+U00988,2025-07-31,TikTok Ads,Ho Chi Minh
+U00989,2025-06-14,Organic,Da Nang
+U00990,2026-06-11,Facebook Ads,Da Nang
+U00991,2025-08-18,TikTok Ads,Ho Chi Minh
+U00992,2026-01-03,Organic,Other
+U00993,2025-05-12,Google Ads,Ho Chi Minh
+U00994,2025-10-16,TikTok Ads,Can Tho
+U00995,2025-12-21,Organic,Ha Noi
+U00996,2026-02-23,Google Ads,Ha Noi
+U00997,2025-12-19,TikTok Ads,Ho Chi Minh
+U00998,2025-08-30,TikTok Ads,Other
+U00999,2026-10-06,Facebook Ads,Ha Noi
+U01000,2025-12-10,Google Ads,Ho Chi Minh
+U01001,2026-06-25,Facebook Ads,Ho Chi Minh
+U01002,2026-05-08,TikTok Ads,Da Nang
+U01003,2026-01-09,Organic,Ho Chi Minh
+U01004,2026-08-17,TikTok Ads,Ha Noi
+U01005,2025-03-27,TikTok Ads,Ha Noi
+U01006,2026-09-09,TikTok Ads,Ho Chi Minh
+U01007,2026-07-23,Facebook Ads,Ha Noi
+U01008,2025-12-03,Google Ads,
+U01009,2026-05-06,TikTok Ads,Other
+U01010,2025-12-15,Organic,Can Tho
+U01011,2025-06-29,Referral,Ho Chi Minh
+U01012,2026-06-20,TikTok Ads,Ha Noi
+U01013,2025-06-14,Referral,Ha Noi
+U01014,2025-07-30,Referral,Other
+U01015,2025-12-14,Google Ads,Ho Chi Minh
+U01016,2026-07-15,TikTok Ads,Ha Noi
+U01017,2025-09-14,TikTok Ads,Other
+U01018,2025-11-27,Organic,Ho Chi Minh
+U01019,2025-01-28,Facebook Ads,Ha Noi
+U01020,2025-03-19,TikTok Ads,Ho Chi Minh
+U01021,2025-02-07,Facebook Ads,Ha Noi
+U01022,2025-02-18,Google Ads,Ho Chi Minh
+U01023,2026-08-05,Organic,Other
+U01024,2026-07-18,Facebook Ads,Ho Chi Minh
+U01025,2026-07-04,Facebook Ads,Ho Chi Minh
+U01026,2025-02-07,Facebook Ads,Can Tho
+U01027,2025-02-21,Organic,Can Tho
+U01028,2025-07-07,Organic,Ha Noi
+U01029,2026-01-14,Google Ads,Da Nang
+U01030,2025-08-12,Facebook Ads,Ho Chi Minh
+U01031,2025-11-23,Organic,Ha Noi
+U01032,2025-04-26,Organic,Ho Chi Minh
+U01033,2026-05-04,Facebook Ads,Ho Chi Minh
+U01034,2025-07-29,Organic,Other
+U01035,2025-02-14,TikTok Ads,Da Nang
+U01036,2026-05-12,Google Ads,Ho Chi Minh
+U01037,2026-08-27,Organic,Ho Chi Minh
+U01038,2025-01-10,TikTok Ads,Other
+U01039,2025-10-20,Organic,Ho Chi Minh
+U01040,2026-07-08,Facebook Ads,Ho Chi Minh
+U01041,2026-04-18,Google Ads,Ho Chi Minh
+U01042,2026-07-28,Facebook Ads,Ho Chi Minh
+U01043,2025-10-05,Google Ads,Ho Chi Minh
+U01044,2025-09-07,Organic,Other
+U01045,2026-04-20,Facebook Ads,Ho Chi Minh
+U01046,2025-04-13,Facebook Ads,Ha Noi
+U01047,2025-06-10,Facebook Ads,Da Nang
+U01048,2026-02-06,Referral,Ha Noi
+U01049,2026-03-24,Organic,Da Nang
+U01050,2025-03-22,Google Ads,
+U01051,2025-12-07,Google Ads,Ha Noi
+U01052,2025-09-02,TikTok Ads,Ha Noi
+U01053,2025-12-02,Facebook Ads,Da Nang
+U01054,2026-10-04,Facebook Ads,Da Nang
+U01055,2025-02-21,Organic,Da Nang
+U01056,2026-10-28,Google Ads,Ho Chi Minh
+U01057,2025-10-28,Facebook Ads,Ha Noi
+U01058,2026-06-01,Referral,Da Nang
+U01059,2025-10-11,TikTok Ads,Ho Chi Minh
+U01060,2025-07-28,Facebook Ads,Can Tho
+U01061,2026-05-31,TikTok Ads,Ho Chi Minh
+U01062,2026-04-06,Facebook Ads,Ho Chi Minh
+U01063,2025-04-07,Google Ads,Can Tho
+U01064,2026-04-17,Organic,Ho Chi Minh
+U01065,2026-05-19,Referral,Ho Chi Minh
+U01066,2025-09-17,Google Ads,Ho Chi Minh
+U01067,2026-09-12,Google Ads,Can Tho
+U01068,2026-03-05,Facebook Ads,Ha Noi
+U01069,2025-08-12,Google Ads,Ha Noi
+U01070,2025-01-08,Facebook Ads,Da Nang
+U01071,2026-03-28,TikTok Ads,Ha Noi
+U01072,2025-05-20,Organic,Other
+U01073,2026-05-22,Facebook Ads,Da Nang
+U01074,2025-12-18,Facebook Ads,Ho Chi Minh
+U01075,2025-11-09,Facebook Ads,Other
+U01076,2025-04-20,Facebook Ads,Ha Noi
+U01077,2026-04-21,Google Ads,Ho Chi Minh
+U01078,2025-04-21,Organic,Ho Chi Minh
+U01079,2025-10-07,TikTok Ads,Ha Noi
+U01080,2026-07-14,Organic,Ho Chi Minh
+U01081,2026-09-08,TikTok Ads,Ha Noi
+U01082,2026-10-24,Google Ads,Ho Chi Minh
+U01083,2026-10-03,Facebook Ads,Ha Noi
+U01084,2026-01-07,TikTok Ads,Ho Chi Minh
+U01085,2025-05-15,Google Ads,Can Tho
+U01086,2026-07-16,Google Ads,Ho Chi Minh
+U01087,2026-06-21,Facebook Ads,Ho Chi Minh
+U01088,2026-10-25,Facebook Ads,Ha Noi
+U01089,2026-03-12,Google Ads,Ha Noi
+U01090,2025-04-05,Organic,Ha Noi
+U01091,2025-12-03,Google Ads,Ha Noi
+U01092,2025-10-27,Facebook Ads,Ho Chi Minh
+U01093,2026-07-18,Google Ads,Can Tho
+U01094,2025-09-20,Organic,Ha Noi
+U01095,2025-08-08,Organic,Ho Chi Minh
+U01096,2025-02-23,Referral,Da Nang
+U01097,2026-07-13,Google Ads,Ha Noi
+U01098,2026-05-21,Google Ads,Ha Noi
+U01099,2025-01-28,Referral,Ha Noi
+U01100,2025-10-18,Facebook Ads,Ho Chi Minh
+U01101,2025-11-17,Organic,Ha Noi
+U01102,2025-11-10,Organic,Ho Chi Minh
+U01103,2026-09-07,Facebook Ads,Ho Chi Minh
+U01104,2025-04-11,Organic,Other
+U01105,2025-07-24,Referral,Ha Noi
+U01106,2025-05-02,Organic,Ho Chi Minh
+U01107,2025-06-13,Organic,Ho Chi Minh
+U01108,2026-08-30,Organic,Da Nang
+U01109,2026-09-22,Organic,Ho Chi Minh
+U01110,2025-01-30,Organic,Ho Chi Minh
+U01111,2026-02-27,TikTok Ads,Ho Chi Minh
+U01112,2025-06-05,Facebook Ads,Da Nang
+U01113,2025-05-09,TikTok Ads,Ha Noi
+U01114,2025-07-15,Google Ads,Ho Chi Minh
+U01115,2025-05-11,TikTok Ads,Ho Chi Minh
+U01116,2025-11-24,TikTok Ads,Ha Noi
+U01117,2026-10-29,Facebook Ads,Ha Noi
+U01118,2026-01-28,Organic,Ha Noi
+U01119,2026-04-29,Facebook Ads,Ho Chi Minh
+U01120,2025-11-27,Referral,Da Nang
+U01121,2025-01-10,TikTok Ads,Other
+U01122,2025-02-26,Organic,Ha Noi
+U01123,2025-06-29,Facebook Ads,Ho Chi Minh
+U01124,2025-06-13,Google Ads,Ha Noi
+U01125,2026-07-17,TikTok Ads,Ho Chi Minh
+U01126,2026-07-19,TikTok Ads,Ho Chi Minh
+U01127,2026-07-26,Google Ads,Ho Chi Minh
+U01128,2026-03-03,TikTok Ads,Other
+U01129,2026-01-08,TikTok Ads,Ho Chi Minh
+U01130,2026-03-11,Organic,Can Tho
+U01131,2025-09-30,Organic,Ha Noi
+U01132,2026-03-25,Referral,Ha Noi
+U01133,2026-06-16,TikTok Ads,Ho Chi Minh
+U01134,2026-05-26,Facebook Ads,Ha Noi
+U01135,2026-02-15,TikTok Ads,Ho Chi Minh
+U01136,2025-02-08,Organic,Ha Noi
+U01137,2026-04-30,Google Ads,Ho Chi Minh
+U01138,2025-09-03,Organic,Ho Chi Minh
+U01139,2026-05-13,Google Ads,Ha Noi
+U01140,2025-12-27,Facebook Ads,Ho Chi Minh
+U01141,2026-08-13,Organic,Ho Chi Minh
+U01142,2025-08-15,Organic,Other
+U01143,2026-09-16,Google Ads,Ho Chi Minh
+U01144,2026-07-19,Organic,Ho Chi Minh
+U01145,2025-08-10,Organic,Ho Chi Minh
+U01146,2025-11-19,TikTok Ads,Ho Chi Minh
+U01147,2025-12-22,Facebook Ads,Ha Noi
+U01148,2026-05-30,Facebook Ads,Ho Chi Minh
+U01149,2026-04-07,Organic,Ha Noi
+U01150,2026-07-24,Google Ads,Ha Noi
+U01151,2025-09-05,Organic,Ho Chi Minh
+U01152,2025-12-04,Organic,Other
+U01153,2025-10-16,Facebook Ads,Other
+U01154,2026-09-01,Organic,Ho Chi Minh
+U01155,2025-07-24,Facebook Ads,Ho Chi Minh
+U01156,2026-01-28,Organic,Ho Chi Minh
+U01157,2025-03-22,Organic,Ho Chi Minh
+U01158,2026-07-23,Facebook Ads,Ha Noi
+U01159,2025-09-15,Google Ads,Ha Noi
+U01160,2025-08-16,Organic,Ha Noi
+U01161,2026-01-25,Organic,Ho Chi Minh
+U01162,2025-11-30,Google Ads,Ho Chi Minh
+U01163,2026-07-22,Google Ads,Other
+U01164,2025-12-22,TikTok Ads,Other
+U01165,2025-12-12,Organic,Ho Chi Minh
+U01166,2025-03-12,Facebook Ads,Ha Noi
+U01167,2025-01-15,Organic,Ha Noi
+U01168,2025-09-24,Organic,Ha Noi
+U01169,2026-10-30,Facebook Ads,Ha Noi
+U01170,2026-09-06,TikTok Ads,Can Tho
+U01171,2026-02-25,Facebook Ads,Ho Chi Minh
+U01172,2026-02-27,TikTok Ads,Ho Chi Minh
+U01173,2025-09-19,Organic,Other
+U01174,2025-04-29,Facebook Ads,Ho Chi Minh
+U01175,2025-01-06,Google Ads,Ho Chi Minh
+U01176,2025-08-15,Google Ads,Da Nang
+U01177,2025-07-31,Facebook Ads,Da Nang
+U01178,2025-05-09,TikTok Ads,Ha Noi
+U01179,2025-06-23,Organic,Da Nang
+U01180,2025-01-17,Organic,Ha Noi
+U01181,2026-02-11,TikTok Ads,Ho Chi Minh
+U01182,2026-09-13,Organic,Ha Noi
+U01183,2026-04-08,Facebook Ads,Da Nang
+U01184,2025-10-27,Facebook Ads,Can Tho
+U01185,2025-10-09,Organic,Ho Chi Minh
+U01186,2025-07-25,Organic,Ho Chi Minh
+U01187,2025-04-06,Facebook Ads,Da Nang
+U01188,2026-02-05,Referral,Ho Chi Minh
+U01189,2026-01-15,TikTok Ads,
+U01190,2025-01-05,Facebook Ads,Can Tho
+U01191,2025-10-05,Organic,Ha Noi
+U01192,2025-07-05,TikTok Ads,Ho Chi Minh
+U01193,2025-04-24,Organic,Ho Chi Minh
+U01194,2026-04-16,Facebook Ads,Ho Chi Minh
+U01195,2025-12-18,TikTok Ads,Da Nang
+U01196,2026-02-28,Facebook Ads,Ha Noi
+U01197,2026-04-23,Organic,Ho Chi Minh
+U01198,2026-10-19,Organic,Ho Chi Minh
+U01199,2026-06-22,Organic,Ho Chi Minh
+U01200,2026-02-20,Facebook Ads,Ho Chi Minh
+U01201,2026-08-12,Google Ads,Ho Chi Minh
+U01202,2025-11-16,Organic,Ha Noi
+U01203,2026-10-21,TikTok Ads,Ho Chi Minh
+U01204,2026-05-25,TikTok Ads,
+U01205,2026-03-12,Organic,Ha Noi
+U01206,2026-08-28,Organic,Ha Noi
+U01207,2025-12-11,Facebook Ads,Ho Chi Minh
+U01208,2026-04-28,TikTok Ads,Ho Chi Minh
+U01209,2025-07-10,Facebook Ads,Ho Chi Minh
+U01210,2026-10-07,TikTok Ads,Ho Chi Minh
+U01211,2026-02-22,Google Ads,Da Nang
+U01212,2026-06-08,TikTok Ads,Ho Chi Minh
+U01213,2025-11-05,Referral,Da Nang
+U01214,2026-08-03,TikTok Ads,Da Nang
+U01215,2025-02-19,Google Ads,Ho Chi Minh
+U01216,2025-03-18,Google Ads,Ho Chi Minh
+U01217,2025-12-06,TikTok Ads,Ho Chi Minh
+U01218,2026-05-05,Google Ads,Ho Chi Minh
+U01219,2026-06-26,Referral,Ha Noi
+U01220,2025-10-22,Facebook Ads,Ho Chi Minh
+U01221,2026-03-11,TikTok Ads,Da Nang
+U01222,2026-01-06,Facebook Ads,Ha Noi
+U01223,2026-10-06,Google Ads,Da Nang
+U01224,2026-03-14,Facebook Ads,Da Nang
+U01225,2025-10-06,Google Ads,Ha Noi
+U01226,2026-10-11,Google Ads,Other
+U01227,2025-03-13,Referral,Other
+U01228,2026-10-21,Organic,Ho Chi Minh
+U01229,2025-04-14,TikTok Ads,Ho Chi Minh
+U01230,2025-07-12,TikTok Ads,Ho Chi Minh
+U01231,2026-07-04,Referral,Ho Chi Minh
+U01232,2026-05-06,Google Ads,Ha Noi
+U01233,2026-10-12,TikTok Ads,Ho Chi Minh
+U01234,2026-05-17,TikTok Ads,Ha Noi
+U01235,2026-03-03,Organic,Da Nang
+U01236,2025-08-20,Referral,Ho Chi Minh
+U01237,2025-01-04,Organic,Ha Noi
+U01238,2025-03-24,TikTok Ads,Ho Chi Minh
+U01239,2025-07-19,Google Ads,Da Nang
+U01240,2025-01-28,Facebook Ads,Ha Noi
+U01241,2025-12-06,Organic,Ho Chi Minh
+U01242,2026-06-05,Organic,Ha Noi
+U01243,2026-10-07,Google Ads,
+U01244,2025-11-24,Facebook Ads,Da Nang
+U01245,2026-08-09,Organic,Ha Noi
+U01246,2026-10-22,TikTok Ads,Ho Chi Minh
+U01247,2026-07-30,Organic,Ha Noi
+U01248,2025-11-08,Google Ads,Can Tho
+U01249,2025-08-06,Facebook Ads,Da Nang
+U01250,2026-10-17,Organic,Ha Noi
+U01251,2025-06-11,Organic,Da Nang
+U01252,2025-10-03,Facebook Ads,Ho Chi Minh
+U01253,2025-02-19,Facebook Ads,Da Nang
+U01254,2026-06-15,TikTok Ads,Can Tho
+U01255,2026-03-11,Facebook Ads,Ho Chi Minh
+U01256,2025-02-26,Facebook Ads,Ho Chi Minh
+U01257,2025-05-29,Organic,Ho Chi Minh
+U01258,2026-01-07,Organic,Ho Chi Minh
+U01259,2025-12-28,Referral,Ho Chi Minh
+U01260,2026-06-21,Organic,Ho Chi Minh
+U01261,2025-06-28,Referral,Ha Noi
+U01262,2026-09-11,Facebook Ads,Ho Chi Minh
+U01263,2025-10-25,Organic,Ho Chi Minh
+U01264,2026-07-05,Organic,Ha Noi
+U01265,2025-06-09,Organic,Ho Chi Minh
+U01266,2025-01-25,Google Ads,Ha Noi
+U01267,2025-02-06,Facebook Ads,Da Nang
+U01268,2025-09-07,Facebook Ads,Other
+U01269,2026-09-30,TikTok Ads,Ha Noi
+U01270,2025-02-02,TikTok Ads,Ho Chi Minh
+U01271,2025-09-04,Referral,Ho Chi Minh
+U01272,2025-03-15,Referral,Other
+U01273,2026-09-16,TikTok Ads,
+U01274,2026-03-28,Google Ads,Da Nang
+U01275,2026-05-26,Google Ads,Ha Noi
+U01276,2026-04-23,Facebook Ads,Ho Chi Minh
+U01277,2026-03-16,TikTok Ads,Ha Noi
+U01278,2026-06-02,Organic,Da Nang
+U01279,2025-01-06,TikTok Ads,Can Tho
+U01280,2026-08-02,Referral,Ho Chi Minh
+U01281,2026-05-10,Organic,Ha Noi
+U01282,2026-05-10,Google Ads,Ho Chi Minh
+U01283,2025-09-21,Referral,Other
+U01284,2026-06-20,Organic,Ho Chi Minh
+U01285,2025-09-13,Facebook Ads,Da Nang
+U01286,2025-02-02,Referral,Ho Chi Minh
+U01287,2026-08-31,Referral,Ha Noi
+U01288,2025-06-06,Organic,Ha Noi
+U01289,2025-03-10,Facebook Ads,Ho Chi Minh
+U01290,2026-02-21,TikTok Ads,Da Nang
+U01291,2025-06-06,Organic,Can Tho
+U01292,2026-07-29,Facebook Ads,Can Tho
+U01293,2025-10-24,Organic,Ho Chi Minh
+U01294,2025-01-04,Organic,Da Nang
+U01295,2026-09-29,TikTok Ads,Ha Noi
+U01296,2025-12-11,TikTok Ads,Ha Noi
+U01297,2025-06-25,TikTok Ads,Ha Noi
+U01298,2026-03-30,Google Ads,Ha Noi
+U01299,2025-12-21,Facebook Ads,Ho Chi Minh
+U01300,2025-01-20,Organic,Ho Chi Minh
+U01301,2026-05-24,Organic,Ho Chi Minh
+U01302,2025-09-26,Organic,Ho Chi Minh
+U01303,2026-04-14,Facebook Ads,Ho Chi Minh
+U01304,2026-08-23,Organic,Ho Chi Minh
+U01305,2026-02-13,Organic,Da Nang
+U01306,2026-03-26,Organic,Ha Noi
+U01307,2025-06-20,TikTok Ads,Ho Chi Minh
+U01308,2025-06-08,TikTok Ads,Da Nang
+U01309,2025-10-05,Referral,Other
+U01310,2026-07-25,Google Ads,Can Tho
+U01311,2025-12-17,TikTok Ads,Can Tho
+U01312,2025-08-21,Organic,Other
+U01313,2026-06-06,TikTok Ads,Ha Noi
+U01314,2026-07-25,Organic,Other
+U01315,2026-08-27,Facebook Ads,Other
+U01316,2025-07-19,Facebook Ads,Ho Chi Minh
+U01317,2026-04-20,Facebook Ads,Can Tho
+U01318,2026-01-30,Organic,Da Nang
+U01319,2025-10-28,TikTok Ads,Da Nang
+U01320,2025-09-23,Google Ads,Can Tho
+U01321,2025-03-18,TikTok Ads,Ho Chi Minh
+U01322,2025-07-03,TikTok Ads,Ho Chi Minh
+U01323,2026-01-03,Facebook Ads,
+U01324,2026-08-17,Organic,Da Nang
+U01325,2026-08-03,TikTok Ads,Can Tho
+U01326,2025-05-06,Facebook Ads,
+U01327,2026-03-31,Organic,Da Nang
+U01328,2025-02-26,Facebook Ads,Other
+U01329,2026-03-28,Referral,Ho Chi Minh
+U01330,2025-08-17,TikTok Ads,Other
+U01331,2025-10-28,Facebook Ads,Ho Chi Minh
+U01332,2026-04-26,TikTok Ads,Ha Noi
+U01333,2025-10-12,Facebook Ads,Ho Chi Minh
+U01334,2026-06-25,Facebook Ads,Ha Noi
+U01335,2025-12-23,Organic,Ho Chi Minh
+U01336,2026-10-31,Facebook Ads,Ho Chi Minh
+U01337,2026-03-03,TikTok Ads,Ha Noi
+U01338,2025-07-18,Organic,Da Nang
+U01339,2026-06-03,Google Ads,Ho Chi Minh
+U01340,2025-09-30,Organic,Ha Noi
+U01341,2025-12-24,TikTok Ads,Ho Chi Minh
+U01342,2025-04-02,TikTok Ads,Ho Chi Minh
+U01343,2025-03-21,TikTok Ads,Ho Chi Minh
+U01344,2026-01-20,TikTok Ads,Ha Noi
+U01345,2025-05-05,Referral,Da Nang
+U01346,2026-10-30,Facebook Ads,Ha Noi
+U01347,2026-07-27,TikTok Ads,Da Nang
+U01348,2026-04-14,TikTok Ads,Ha Noi
+U01349,2026-05-07,Organic,Da Nang
+U01350,2026-02-03,Organic,Other
+U01351,2025-02-10,Facebook Ads,Ho Chi Minh
+U01352,2025-09-20,Organic,Ho Chi Minh
+U01353,2025-11-28,Facebook Ads,Ho Chi Minh
+U01354,2026-09-05,Facebook Ads,Ha Noi
+U01355,2025-05-27,TikTok Ads,Ha Noi
+U01356,2025-11-29,Organic,Ho Chi Minh
+U01357,2025-08-19,Google Ads,Can Tho
+U01358,2025-03-31,Facebook Ads,Other
+U01359,2025-03-10,TikTok Ads,Ho Chi Minh
+U01360,2025-09-02,Organic,Ho Chi Minh
+U01361,2025-02-25,Facebook Ads,Ho Chi Minh
+U01362,2025-02-14,Organic,Ho Chi Minh
+U01363,2025-08-23,TikTok Ads,Can Tho
+U01364,2025-05-16,Facebook Ads,Ha Noi
+U01365,2026-01-07,Referral,Ho Chi Minh
+U01366,2025-01-12,Facebook Ads,Ha Noi
+U01367,2025-07-21,TikTok Ads,Ho Chi Minh
+U01368,2025-10-31,Organic,Ho Chi Minh
+U01369,2026-10-07,TikTok Ads,Ho Chi Minh
+U01370,2026-03-01,Facebook Ads,Ha Noi
+U01371,2026-08-13,Facebook Ads,Ha Noi
+U01372,2025-08-18,Organic,Can Tho
+U01373,2025-10-28,Organic,Ho Chi Minh
+U01374,2025-10-09,Organic,Da Nang
+U01375,2026-08-17,Referral,Ho Chi Minh
+U01376,2026-10-04,Facebook Ads,Ho Chi Minh
+U01377,2026-10-06,Organic,Can Tho
+U01378,2026-05-19,Referral,Ha Noi
+U01379,2025-12-03,Organic,Ho Chi Minh
+U01380,2025-12-28,Facebook Ads,Ha Noi
+U01381,2026-10-18,TikTok Ads,Da Nang
+U01382,2025-07-10,Google Ads,Other
+U01383,2025-08-20,TikTok Ads,Ha Noi
+U01384,2026-08-24,Facebook Ads,Ho Chi Minh
+U01385,2025-09-16,Referral,Ha Noi
+U01386,2025-06-07,Organic,Ho Chi Minh
+U01387,2026-01-10,Referral,Ho Chi Minh
+U01388,2025-08-06,Google Ads,Ha Noi
+U01389,2026-08-19,Referral,Da Nang
+U01390,2026-09-01,Organic,Ho Chi Minh
+U01391,2025-07-24,Organic,Da Nang
+U01392,2025-12-21,TikTok Ads,Da Nang
+U01393,2026-10-21,Facebook Ads,Da Nang
+U01394,2026-05-12,Facebook Ads,Ho Chi Minh
+U01395,2025-05-25,Referral,Ho Chi Minh
+U01396,2026-01-31,TikTok Ads,Ho Chi Minh
+U01397,2026-02-19,Facebook Ads,Ho Chi Minh
+U01398,2026-03-14,Facebook Ads,Ho Chi Minh
+U01399,2025-01-17,Organic,Ho Chi Minh
+U01400,2025-07-20,Organic,Ho Chi Minh
+U01401,2026-07-26,Organic,Ho Chi Minh
+U01402,2025-06-11,Google Ads,Other
+U01403,2025-07-20,TikTok Ads,Da Nang
+U01404,2025-08-04,Facebook Ads,Ho Chi Minh
+U01405,2025-04-29,Facebook Ads,Other
+U01406,2025-04-14,TikTok Ads,Ho Chi Minh
+U01407,2025-08-21,Google Ads,Ho Chi Minh
+U01408,2026-08-08,Google Ads,Da Nang
+U01409,2025-01-02,Facebook Ads,Ha Noi
+U01410,2025-07-09,Google Ads,Ho Chi Minh
+U01411,2025-02-10,Facebook Ads,Ho Chi Minh
+U01412,2026-01-11,Facebook Ads,Ha Noi
+U01413,2025-06-17,Google Ads,Ha Noi
+U01414,2026-06-14,Facebook Ads,Ho Chi Minh
+U01415,2026-01-27,Facebook Ads,Ha Noi
+U01416,2026-06-09,Facebook Ads,Ho Chi Minh
+U01417,2026-03-01,Facebook Ads,Ha Noi
+U01418,2025-10-21,Facebook Ads,Ho Chi Minh
+U01419,2026-07-30,TikTok Ads,Can Tho
+U01420,2025-11-15,Facebook Ads,Da Nang
+U01421,2026-09-28,Organic,Ho Chi Minh
+U01422,2026-10-28,Google Ads,Da Nang
+U01423,2026-01-30,Facebook Ads,Ho Chi Minh
+U01424,2026-03-28,Referral,Ho Chi Minh
+U01425,2025-06-21,Organic,Ha Noi
+U01426,2026-06-29,TikTok Ads,Ha Noi
+U01427,2026-03-26,Facebook Ads,Da Nang
+U01428,2026-08-27,Google Ads,Other
+U01429,2025-06-28,Organic,Ho Chi Minh
+U01430,2026-06-11,Google Ads,Ho Chi Minh
+U01431,2025-11-11,Facebook Ads,Ha Noi
+U01432,2025-05-04,TikTok Ads,Ho Chi Minh
+U01433,2025-04-25,Facebook Ads,
+U01434,2026-01-12,Organic,Other
+U01435,2025-08-02,Facebook Ads,Da Nang
+U01436,2025-03-10,Organic,Other
+U01437,2025-10-13,Facebook Ads,Ho Chi Minh
+U01438,2026-03-13,TikTok Ads,Ho Chi Minh
+U01439,2025-08-02,Facebook Ads,Ha Noi
+U01440,2026-10-02,Organic,Other
+U01441,2026-06-06,Organic,Ho Chi Minh
+U01442,2025-12-10,Organic,Ho Chi Minh
+U01443,2026-09-18,Organic,Ho Chi Minh
+U01444,2025-10-17,TikTok Ads,Da Nang
+U01445,2025-04-04,Organic,Da Nang
+U01446,2025-01-24,Google Ads,Ha Noi
+U01447,2026-09-20,Organic,Ho Chi Minh
+U01448,2026-10-05,Organic,Da Nang
+U01449,2026-05-10,Google Ads,Ha Noi
+U01450,2025-03-10,Organic,Ho Chi Minh
+U01451,2025-07-16,Facebook Ads,Ho Chi Minh
+U01452,2025-01-28,Referral,Ha Noi
+U01453,2025-02-04,Referral,Ho Chi Minh
+U01454,2025-06-14,TikTok Ads,Other
+U01455,2026-01-18,Organic,Ha Noi
+U01456,2025-02-13,TikTok Ads,Ho Chi Minh
+U01457,2026-10-21,Referral,Ha Noi
+U01458,2025-11-01,Referral,Ha Noi
+U01459,2025-06-26,Organic,Ho Chi Minh
+U01460,2025-12-12,Facebook Ads,Ha Noi
+U01461,2026-06-13,Facebook Ads,Ho Chi Minh
+U01462,2025-07-29,Organic,Ho Chi Minh
+U01463,2025-02-01,TikTok Ads,Da Nang
+U01464,2025-02-04,Organic,Ha Noi
+U01465,2026-07-24,Facebook Ads,Ho Chi Minh
+U01466,2025-03-16,Organic,Ho Chi Minh
+U01467,2026-03-02,Facebook Ads,Ha Noi
+U01468,2025-09-15,Organic,Ho Chi Minh
+U01469,2026-06-05,Facebook Ads,Other
+U01470,2025-02-10,Organic,Ha Noi
+U01471,2026-08-24,Referral,Can Tho
+U01472,2026-04-13,Organic,Ho Chi Minh
+U01473,2025-10-28,Facebook Ads,Can Tho
+U01474,2025-05-19,Organic,Ho Chi Minh
+U01475,2026-10-16,Organic,Ho Chi Minh
+U01476,2025-07-22,Organic,Ho Chi Minh
+U01477,2025-11-25,Organic,Ho Chi Minh
+U01478,2025-09-21,Organic,Other
+U01479,2025-06-04,Facebook Ads,Da Nang
+U01480,2025-10-06,TikTok Ads,Ha Noi
+U01481,2025-04-12,Organic,Ha Noi
+U01482,2025-01-02,Facebook Ads,Ha Noi
+U01483,2025-07-14,TikTok Ads,Ha Noi
+U01484,2025-03-16,Organic,Can Tho
+U01485,2025-10-05,Facebook Ads,Ha Noi
+U01486,2026-08-01,Organic,Da Nang
+U01487,2025-04-19,Organic,Ho Chi Minh
+U01488,2025-01-01,Facebook Ads,Other
+U01489,2025-03-16,Referral,Ho Chi Minh
+U01490,2025-12-06,Referral,Ho Chi Minh
+U01491,2025-07-03,Referral,Can Tho
+U01492,2025-11-24,Facebook Ads,Ho Chi Minh
+U01493,2025-01-20,Organic,Ho Chi Minh
+U01494,2025-08-11,Facebook Ads,Ho Chi Minh
+U01495,2025-10-02,Organic,Ha Noi
+U01496,2025-10-16,Organic,Other
+U01497,2026-01-04,Organic,Can Tho
+U01498,2026-06-07,Facebook Ads,Ha Noi
+U01499,2025-11-09,Facebook Ads,Other
+U01500,2026-07-17,Organic,Ha Noi
+U01501,2025-12-21,TikTok Ads,Can Tho
+U01502,2025-06-24,Facebook Ads,Ho Chi Minh
+U01503,2025-06-03,Google Ads,Ha Noi
+U01504,2025-08-04,Organic,Ho Chi Minh
+U01505,2026-02-04,Facebook Ads,Ho Chi Minh
+U01506,2025-06-12,Organic,Da Nang
+U01507,2026-09-04,Facebook Ads,Ho Chi Minh
+U01508,2025-11-18,Organic,Ha Noi
+U01509,2026-08-01,Organic,Ha Noi
+U01510,2026-04-03,TikTok Ads,Ho Chi Minh
+U01511,2025-08-12,Organic,Ha Noi
+U01512,2025-06-02,Organic,Ha Noi
+U01513,2026-05-13,Referral,Can Tho
+U01514,2025-08-10,Organic,Ho Chi Minh
+U01515,2025-06-15,TikTok Ads,Other
+U01516,2026-09-15,Facebook Ads,Can Tho
+U01517,2025-11-19,Organic,Ha Noi
+U01518,2025-02-02,Facebook Ads,Ho Chi Minh
+U01519,2025-11-27,Organic,Da Nang
+U01520,2025-11-05,TikTok Ads,Da Nang
+U01521,2026-08-01,Organic,Ho Chi Minh
+U01522,2026-04-22,Organic,Other
+U01523,2025-05-09,Facebook Ads,Other
+U01524,2025-04-11,Google Ads,Ha Noi
+U01525,2026-02-08,Google Ads,
+U01526,2025-02-01,Referral,Ha Noi
+U01527,2025-08-02,TikTok Ads,Da Nang
+U01528,2025-04-03,TikTok Ads,Can Tho
+U01529,2025-01-14,Facebook Ads,Ho Chi Minh
+U01530,2026-09-07,Google Ads,Ho Chi Minh
+U01531,2025-03-02,Facebook Ads,Ho Chi Minh
+U01532,2025-01-07,Facebook Ads,Other
+U01533,2026-09-17,TikTok Ads,Ho Chi Minh
+U01534,2025-05-06,Facebook Ads,Can Tho
+U01535,2026-07-01,Organic,Ha Noi
+U01536,2025-01-21,Facebook Ads,Ho Chi Minh
+U01537,2025-04-13,Facebook Ads,Other
+U01538,2025-03-16,Google Ads,Ha Noi
+U01539,2026-04-18,Facebook Ads,Ho Chi Minh
+U01540,2026-02-19,Google Ads,Ho Chi Minh
+U01541,2025-11-15,Facebook Ads,Ho Chi Minh
+U01542,2025-06-11,TikTok Ads,Ho Chi Minh
+U01543,2025-03-01,Organic,Ho Chi Minh
+U01544,2026-01-16,Referral,Ha Noi
+U01545,2025-06-04,Facebook Ads,Ho Chi Minh
+U01546,2026-01-30,Organic,Ho Chi Minh
+U01547,2026-04-05,Organic,Ho Chi Minh
+U01548,2026-07-23,Organic,Ho Chi Minh
+U01549,2025-11-27,Facebook Ads,Other
+U01550,2025-01-04,TikTok Ads,Ho Chi Minh
+U01551,2025-07-07,Referral,Ho Chi Minh
+U01552,2026-07-25,TikTok Ads,Ha Noi
+U01553,2025-12-23,Facebook Ads,Other
+U01554,2026-02-19,Facebook Ads,Da Nang
+U01555,2025-11-03,Google Ads,Can Tho
+U01556,2025-04-19,Google Ads,Other
+U01557,2026-08-23,Organic,Ha Noi
+U01558,2026-06-02,Referral,Other
+U01559,2026-10-28,Facebook Ads,Ho Chi Minh
+U01560,2026-07-27,Google Ads,Can Tho
+U01561,2025-07-14,Referral,Can Tho
+U01562,2025-06-20,TikTok Ads,Other
+U01563,2025-06-16,Organic,Ha Noi
+U01564,2026-09-07,TikTok Ads,Da Nang
+U01565,2026-01-08,Organic,Ho Chi Minh
+U01566,2025-11-01,Google Ads,Ha Noi
+U01567,2026-10-10,Organic,Ho Chi Minh
+U01568,2026-02-08,TikTok Ads,Ha Noi
+U01569,2026-09-01,Google Ads,Ha Noi
+U01570,2026-10-21,Organic,Ho Chi Minh
+U01571,2025-02-23,Facebook Ads,Ho Chi Minh
+U01572,2025-08-30,TikTok Ads,Ho Chi Minh
+U01573,2026-05-07,Facebook Ads,Ha Noi
+U01574,2026-06-29,Organic,Ha Noi
+U01575,2025-04-10,Organic,Da Nang
+U01576,2025-08-02,Facebook Ads,Ho Chi Minh
+U01577,2026-01-02,TikTok Ads,Da Nang
+U01578,2026-06-19,TikTok Ads,Ha Noi
+U01579,2025-03-17,Organic,Ho Chi Minh
+U01580,2026-02-06,Facebook Ads,Ho Chi Minh
+U01581,2025-07-18,Facebook Ads,Ha Noi
+U01582,2025-05-25,Organic,Ho Chi Minh
+U01583,2025-12-11,TikTok Ads,Ho Chi Minh
+U01584,2025-10-04,Facebook Ads,Ho Chi Minh
+U01585,2026-03-02,Facebook Ads,Ho Chi Minh
+U01586,2025-08-01,Referral,Ho Chi Minh
+U01587,2026-07-05,Facebook Ads,Ho Chi Minh
+U01588,2025-02-22,TikTok Ads,Da Nang
+U01589,2026-07-31,Organic,Ha Noi
+U01590,2025-01-20,Organic,Ha Noi
+U01591,2026-05-08,Organic,Ha Noi
+U01592,2025-08-20,TikTok Ads,Ha Noi
+U01593,2025-09-14,Google Ads,Ho Chi Minh
+U01594,2025-01-13,Organic,Ho Chi Minh
+U01595,2026-04-15,Organic,Ho Chi Minh
+U01596,2025-04-21,Facebook Ads,Ha Noi
+U01597,2026-03-17,TikTok Ads,Ha Noi
+U01598,2026-05-01,TikTok Ads,Ho Chi Minh
+U01599,2026-07-20,TikTok Ads,Ha Noi
+U01600,2026-04-19,Google Ads,Other
+U01601,2025-07-21,Organic,Ho Chi Minh
+U01602,2026-05-10,TikTok Ads,Ha Noi
+U01603,2026-07-07,TikTok Ads,Ha Noi
+U01604,2025-08-01,Facebook Ads,Da Nang
+U01605,2025-03-25,Google Ads,Da Nang
+U01606,2026-08-19,Organic,Da Nang
+U01607,2025-04-09,TikTok Ads,Ho Chi Minh
+U01608,2026-02-02,TikTok Ads,Ha Noi
+U01609,2025-06-08,Google Ads,Da Nang
+U01610,2025-03-26,Facebook Ads,Ho Chi Minh
+U01611,2026-06-04,Facebook Ads,Other
+U01612,2025-04-07,Google Ads,Ho Chi Minh
+U01613,2026-03-25,Google Ads,Ha Noi
+U01614,2026-04-09,Facebook Ads,Ha Noi
+U01615,2025-02-10,TikTok Ads,Ha Noi
+U01616,2025-04-26,Organic,Can Tho
+U01617,2026-06-16,TikTok Ads,Ho Chi Minh
+U01618,2025-12-06,Google Ads,Ha Noi
+U01619,2025-03-23,Facebook Ads,Ha Noi
+U01620,2026-10-26,Facebook Ads,Can Tho
+U01621,2025-06-27,Referral,Ha Noi
+U01622,2025-01-03,Google Ads,Other
+U01623,2026-09-11,Google Ads,Can Tho
+U01624,2025-01-12,Facebook Ads,Ho Chi Minh
+U01625,2026-01-06,Referral,
+U01626,2026-10-27,Organic,Other
+U01627,2026-01-22,Facebook Ads,Ho Chi Minh
+U01628,2026-01-27,Facebook Ads,Ha Noi
+U01629,2025-09-17,Google Ads,Ho Chi Minh
+U01630,2025-03-26,Google Ads,Ha Noi
+U01631,2026-01-19,TikTok Ads,Ho Chi Minh
+U01632,2026-08-24,TikTok Ads,Da Nang
+U01633,2025-03-02,Facebook Ads,Ho Chi Minh
+U01634,2026-08-12,Facebook Ads,Ha Noi
+U01635,2025-10-05,Facebook Ads,Ho Chi Minh
+U01636,2025-12-25,Organic,Ha Noi
+U01637,2025-04-21,Facebook Ads,Ha Noi
+U01638,2026-02-20,Google Ads,Ha Noi
+U01639,2025-05-02,TikTok Ads,Ho Chi Minh
+U01640,2025-07-02,Google Ads,Ho Chi Minh
+U01641,2026-04-28,Facebook Ads,Ha Noi
+U01642,2025-02-03,Facebook Ads,Other
+U01643,2025-10-27,Organic,Ho Chi Minh
+U01644,2026-02-02,Facebook Ads,Ha Noi
+U01645,2025-03-30,Facebook Ads,Ho Chi Minh
+U01646,2025-07-17,Organic,Da Nang
+U01647,2025-08-18,Organic,Ho Chi Minh
+U01648,2026-03-20,TikTok Ads,Ha Noi
+U01649,2026-10-16,Facebook Ads,Ho Chi Minh
+U01650,2026-07-14,Facebook Ads,Ho Chi Minh
+U01651,2025-05-07,Organic,Ho Chi Minh
+U01652,2025-01-13,Facebook Ads,Ho Chi Minh
+U01653,2025-02-04,Facebook Ads,Ha Noi
+U01654,2026-02-03,Facebook Ads,Other
+U01655,2025-04-15,TikTok Ads,Ha Noi
+U01656,2025-06-04,Organic,Other
+U01657,2026-07-21,Google Ads,Ha Noi
+U01658,2026-08-08,Organic,Ho Chi Minh
+U01659,2026-07-16,Facebook Ads,Ho Chi Minh
+U01660,2025-06-19,Organic,Ho Chi Minh
+U01661,2026-02-19,Facebook Ads,Ho Chi Minh
+U01662,2026-02-13,Organic,Can Tho
+U01663,2025-05-04,Google Ads,Ha Noi
+U01664,2026-01-06,Facebook Ads,Ha Noi
+U01665,2025-12-18,TikTok Ads,Ha Noi
+U01666,2025-09-23,Organic,Ho Chi Minh
+U01667,2026-05-18,Organic,Ha Noi
+U01668,2026-03-30,Facebook Ads,Ho Chi Minh
+U01669,2025-12-23,Facebook Ads,Ho Chi Minh
+U01670,2026-05-01,Facebook Ads,Ho Chi Minh
+U01671,2026-05-26,Referral,Ho Chi Minh
+U01672,2026-01-15,TikTok Ads,Ha Noi
+U01673,2025-06-29,Referral,Ho Chi Minh
+U01674,2026-05-23,Organic,Ho Chi Minh
+U01675,2026-04-26,Google Ads,Other
+U01676,2026-10-20,TikTok Ads,Other
+U01677,2025-04-11,TikTok Ads,Ha Noi
+U01678,2025-10-08,Referral,Ha Noi
+U01679,2026-09-11,TikTok Ads,Da Nang
+U01680,2025-12-11,Google Ads,Ho Chi Minh
+U01681,2026-09-23,TikTok Ads,Ha Noi
+U01682,2025-01-09,Organic,Ho Chi Minh
+U01683,2025-01-24,TikTok Ads,Ho Chi Minh
+U01684,2026-06-17,Facebook Ads,Other
+U01685,2025-08-28,Google Ads,
+U01686,2025-12-15,Google Ads,Other
+U01687,2025-10-14,Organic,Da Nang
+U01688,2025-09-30,Organic,Ha Noi
+U01689,2026-09-21,Organic,Da Nang
+U01690,2025-03-04,Facebook Ads,Ha Noi
+U01691,2026-06-01,Organic,Ha Noi
+U01692,2026-08-19,TikTok Ads,Ho Chi Minh
+U01693,2026-03-16,TikTok Ads,Ha Noi
+U01694,2025-09-22,Google Ads,Ho Chi Minh
+U01695,2025-04-18,Organic,Ha Noi
+U01696,2026-04-02,Facebook Ads,Ho Chi Minh
+U01697,2025-11-10,Organic,Ha Noi
+U01698,2025-04-10,Google Ads,Ho Chi Minh
+U01699,2025-08-29,Organic,Ho Chi Minh
+U01700,2026-10-06,Organic,Ha Noi
+U01701,2025-06-27,Organic,Ho Chi Minh
+U01702,2025-04-30,Google Ads,Other
+U01703,2026-04-02,Organic,Ha Noi
+U01704,2025-05-14,TikTok Ads,Ho Chi Minh
+U01705,2026-09-08,TikTok Ads,Ho Chi Minh
+U01706,2026-07-29,TikTok Ads,Can Tho
+U01707,2026-10-20,Organic,Ha Noi
+U01708,2026-09-03,Organic,Ho Chi Minh
+U01709,2025-06-13,Facebook Ads,Ho Chi Minh
+U01710,2025-05-22,Organic,Da Nang
+U01711,2025-08-18,TikTok Ads,Other
+U01712,2025-11-11,Facebook Ads,Ho Chi Minh
+U01713,2026-08-12,Facebook Ads,Ho Chi Minh
+U01714,2026-05-06,Organic,Ho Chi Minh
+U01715,2026-03-08,TikTok Ads,Ho Chi Minh
+U01716,2026-08-11,Organic,Da Nang
+U01717,2026-03-09,TikTok Ads,Other
+U01718,2025-09-11,Organic,Other
+U01719,2025-10-04,Referral,Da Nang
+U01720,2025-12-12,TikTok Ads,Ho Chi Minh
+U01721,2025-03-01,Organic,
+U01722,2026-05-12,Organic,Ho Chi Minh
+U01723,2026-03-13,Facebook Ads,Ho Chi Minh
+U01724,2026-05-05,Organic,Ha Noi
+U01725,2025-12-24,Organic,Ho Chi Minh
+U01726,2026-06-08,Google Ads,Can Tho
+U01727,2026-09-28,TikTok Ads,Other
+U01728,2026-01-17,Organic,Da Nang
+U01729,2025-10-25,TikTok Ads,Da Nang
+U01730,2025-03-11,Organic,Ho Chi Minh
+U01731,2026-06-05,Referral,Ho Chi Minh
+U01732,2026-08-28,Organic,Da Nang
+U01733,2026-04-13,TikTok Ads,Ha Noi
+U01734,2026-08-03,Google Ads,Other
+U01735,2026-07-31,Organic,Ho Chi Minh
+U01736,2026-06-18,Organic,Ho Chi Minh
+U01737,2025-12-03,Facebook Ads,Ho Chi Minh
+U01738,2025-03-08,Google Ads,Ha Noi
+U01739,2025-01-03,Facebook Ads,Da Nang
+U01740,2025-05-17,TikTok Ads,Other
+U01741,2025-10-16,Google Ads,Ho Chi Minh
+U01742,2026-05-13,Google Ads,Ha Noi
+U01743,2025-11-01,Facebook Ads,Ho Chi Minh
+U01744,2025-01-16,Facebook Ads,Ho Chi Minh
+U01745,2025-05-21,TikTok Ads,Ho Chi Minh
+U01746,2026-10-18,Organic,Ha Noi
+U01747,2026-10-23,Google Ads,Ha Noi
+U01748,2025-09-10,Organic,Ho Chi Minh
+U01749,2026-06-23,Organic,Ha Noi
+U01750,2026-04-27,Google Ads,Can Tho
+U01751,2026-09-16,Facebook Ads,Ho Chi Minh
+U01752,2026-08-17,Organic,Ho Chi Minh
+U01753,2026-02-25,Organic,Da Nang
+U01754,2025-09-22,Facebook Ads,Da Nang
+U01755,2026-02-24,Google Ads,Can Tho
+U01756,2025-08-02,Organic,Ho Chi Minh
+U01757,2025-08-21,Organic,Ha Noi
+U01758,2026-02-12,Facebook Ads,Other
+U01759,2026-01-18,Referral,Ho Chi Minh
+U01760,2026-01-24,Organic,Ha Noi
+U01761,2025-09-15,Referral,Other
+U01762,2025-10-01,Google Ads,Ho Chi Minh
+U01763,2025-01-07,Organic,Da Nang
+U01764,2026-02-07,Google Ads,Can Tho
+U01765,2026-01-21,TikTok Ads,Ho Chi Minh
+U01766,2026-09-18,Facebook Ads,Da Nang
+U01767,2025-12-04,Facebook Ads,Ha Noi
+U01768,2025-11-09,Google Ads,Can Tho
+U01769,2025-02-15,Google Ads,Other
+U01770,2025-05-12,TikTok Ads,Can Tho
+U01771,2025-08-15,Referral,Ho Chi Minh
+U01772,2025-09-10,Facebook Ads,Da Nang
+U01773,2025-08-31,Google Ads,Other
+U01774,2025-09-21,Google Ads,Ha Noi
+U01775,2026-05-30,Organic,Ha Noi
+U01776,2025-03-29,Organic,Ho Chi Minh
+U01777,2025-08-11,Facebook Ads,Can Tho
+U01778,2025-04-19,Google Ads,Ho Chi Minh
+U01779,2025-07-25,Organic,Ho Chi Minh
+U01780,2026-04-03,TikTok Ads,Other
+U01781,2025-02-01,Organic,Other
+U01782,2025-08-16,Facebook Ads,Other
+U01783,2025-01-16,TikTok Ads,Ha Noi
+U01784,2026-10-01,Organic,Ho Chi Minh
+U01785,2026-05-02,Google Ads,Ha Noi
+U01786,2025-06-12,Organic,Ho Chi Minh
+U01787,2025-05-13,Google Ads,Can Tho
+U01788,2025-03-08,Organic,Ha Noi
+U01789,2025-11-13,Referral,Ho Chi Minh
+U01790,2026-05-20,TikTok Ads,Ho Chi Minh
+U01791,2026-01-26,Organic,Ho Chi Minh
+U01792,2026-08-13,Organic,Can Tho
+U01793,2025-08-19,Organic,Da Nang
+U01794,2025-07-06,TikTok Ads,Ho Chi Minh
+U01795,2025-11-16,Google Ads,Ho Chi Minh
+U01796,2025-05-16,Facebook Ads,Ho Chi Minh
+U01797,2026-10-15,Facebook Ads,Ho Chi Minh
+U01798,2025-05-05,TikTok Ads,Other
+U01799,2025-11-17,Facebook Ads,Ha Noi
+U01800,2025-12-16,TikTok Ads,Ho Chi Minh
+U01801,2025-02-08,Facebook Ads,Da Nang
+U01802,2025-11-10,TikTok Ads,Ho Chi Minh
+U01803,2025-11-01,Referral,Ho Chi Minh
+U01804,2025-06-23,Facebook Ads,Ha Noi
+U01805,2025-03-27,Organic,Ho Chi Minh
+U01806,2025-01-31,Organic,Ha Noi
+U01807,2025-01-06,TikTok Ads,Can Tho
+U01808,2025-11-19,Facebook Ads,Other
+U01809,2025-03-02,Referral,Ho Chi Minh
+U01810,2026-10-04,TikTok Ads,Ha Noi
+U01811,2025-06-13,Facebook Ads,Ho Chi Minh
+U01812,2026-03-13,Google Ads,Ha Noi
+U01813,2026-03-27,Organic,Ho Chi Minh
+U01814,2025-11-28,Google Ads,Ha Noi
+U01815,2026-08-15,Organic,Ho Chi Minh
+U01816,2025-03-16,TikTok Ads,Other
+U01817,2025-06-06,Referral,Can Tho
+U01818,2025-06-18,Google Ads,Ho Chi Minh
+U01819,2025-04-01,Google Ads,Da Nang
+U01820,2025-07-17,Facebook Ads,Ho Chi Minh
+U01821,2025-07-29,Google Ads,Da Nang
+U01822,2026-05-27,TikTok Ads,Ho Chi Minh
+U01823,2025-07-21,TikTok Ads,Ho Chi Minh
+U01824,2026-08-10,Organic,
+U01825,2026-06-01,Organic,Ha Noi
+U01826,2026-08-27,TikTok Ads,Ha Noi
+U01827,2025-03-12,Organic,Ha Noi
+U01828,2026-10-21,TikTok Ads,Ho Chi Minh
+U01829,2026-02-15,Google Ads,Ho Chi Minh
+U01830,2026-10-20,Referral,Ha Noi
+U01831,2025-08-26,Organic,Ha Noi
+U01832,2026-09-30,Referral,Ho Chi Minh
+U01833,2026-01-29,Organic,Ho Chi Minh
+U01834,2025-02-18,Facebook Ads,Ha Noi
+U01835,2025-10-02,Google Ads,Ha Noi
+U01836,2025-04-03,Organic,Can Tho
+U01837,2026-09-22,Organic,Ha Noi
+U01838,2025-07-23,Organic,Ha Noi
+U01839,2025-05-29,Facebook Ads,Ha Noi
+U01840,2026-01-05,Google Ads,Ho Chi Minh
+U01841,2025-10-12,Organic,Ho Chi Minh
+U01842,2025-03-06,Organic,Ho Chi Minh
+U01843,2026-07-01,TikTok Ads,Can Tho
+U01844,2026-07-20,Organic,Ho Chi Minh
+U01845,2026-05-13,TikTok Ads,Ha Noi
+U01846,2026-02-17,Referral,Ha Noi
+U01847,2025-09-27,TikTok Ads,Ho Chi Minh
+U01848,2025-12-29,Google Ads,Can Tho
+U01849,2025-12-15,Facebook Ads,Ha Noi
+U01850,2025-04-21,Google Ads,Ho Chi Minh
+U01851,2025-02-24,Organic,Da Nang
+U01852,2025-06-19,Organic,Ha Noi
+U01853,2025-10-31,TikTok Ads,Ho Chi Minh
+U01854,2025-04-18,Organic,Da Nang
+U01855,2025-03-13,Google Ads,Ha Noi
+U01856,2026-07-24,TikTok Ads,Ho Chi Minh
+U01857,2025-09-08,Referral,Other
+U01858,2026-01-26,Facebook Ads,Ha Noi
+U01859,2025-12-17,Facebook Ads,
+U01860,2026-05-07,TikTok Ads,Ho Chi Minh
+U01861,2026-05-10,Organic,Ho Chi Minh
+U01862,2025-07-18,Facebook Ads,Ha Noi
+U01863,2026-07-22,TikTok Ads,Ha Noi
+U01864,2025-09-06,Referral,Ha Noi
+U01865,2026-07-13,TikTok Ads,Da Nang
+U01866,2025-09-28,Organic,Ho Chi Minh
+U01867,2025-03-16,Facebook Ads,Da Nang
+U01868,2026-05-24,TikTok Ads,Da Nang
+U01869,2025-01-21,Organic,Da Nang
+U01870,2026-06-01,Facebook Ads,Da Nang
+U01871,2025-01-29,Organic,Can Tho
+U01872,2025-05-19,Organic,Ho Chi Minh
+U01873,2026-02-08,Facebook Ads,Ha Noi
+U01874,2026-09-22,Organic,Other
+U01875,2025-10-01,TikTok Ads,Ha Noi
+U01876,2025-03-22,Organic,Ho Chi Minh
+U01877,2025-06-05,TikTok Ads,Other
+U01878,2026-08-23,Organic,Ho Chi Minh
+U01879,2026-05-02,Google Ads,Ho Chi Minh
+U01880,2025-03-09,Organic,Ho Chi Minh
+U01881,2025-09-15,Facebook Ads,Ha Noi
+U01882,2025-06-26,Facebook Ads,Ho Chi Minh
+U01883,2025-04-29,Organic,Ha Noi
+U01884,2026-07-21,Facebook Ads,Other
+U01885,2026-02-18,Google Ads,Ha Noi
+U01886,2025-05-01,Google Ads,Ha Noi
+U01887,2026-03-12,Facebook Ads,Can Tho
+U01888,2025-10-04,Organic,Da Nang
+U01889,2025-02-11,TikTok Ads,Ho Chi Minh
+U01890,2025-10-28,TikTok Ads,Ho Chi Minh
+U01891,2025-05-04,Organic,Ha Noi
+U01892,2025-06-14,TikTok Ads,Can Tho
+U01893,2026-08-12,Facebook Ads,Ha Noi
+U01894,2026-04-21,TikTok Ads,Ho Chi Minh
+U01895,2025-03-31,Facebook Ads,Da Nang
+U01896,2026-07-24,Facebook Ads,Ha Noi
+U01897,2026-01-20,Organic,Ha Noi
+U01898,2026-08-09,TikTok Ads,Can Tho
+U01899,2026-05-15,Organic,Da Nang
+U01900,2025-08-16,Google Ads,Ha Noi
+U01901,2025-12-24,Google Ads,Ha Noi
+U01902,2025-12-22,TikTok Ads,Ha Noi
+U01903,2026-04-27,Organic,Ha Noi
+U01904,2025-06-16,Organic,Ha Noi
+U01905,2025-08-11,Facebook Ads,Da Nang
+U01906,2025-06-13,TikTok Ads,Ha Noi
+U01907,2025-07-18,Google Ads,Ha Noi
+U01908,2025-04-18,Facebook Ads,Ho Chi Minh
+U01909,2025-01-25,Google Ads,Da Nang
+U01910,2026-09-21,Organic,Ha Noi
+U01911,2025-02-19,Facebook Ads,Ho Chi Minh
+U01912,2026-08-18,Organic,Ho Chi Minh
+U01913,2025-01-03,TikTok Ads,Ho Chi Minh
+U01914,2026-06-05,Organic,Other
+U01915,2025-08-08,Organic,Can Tho
+U01916,2025-12-13,Google Ads,Ha Noi
+U01917,2025-07-08,Facebook Ads,Ho Chi Minh
+U01918,2025-11-25,Organic,Da Nang
+U01919,2025-10-30,Organic,Ha Noi
+U01920,2025-12-21,Facebook Ads,Other
+U01921,2025-09-21,Facebook Ads,Ho Chi Minh
+U01922,2025-12-25,Organic,Ho Chi Minh
+U01923,2026-07-07,TikTok Ads,Ha Noi
+U01924,2025-10-18,Organic,Ho Chi Minh
+U01925,2025-08-30,TikTok Ads,Ha Noi
+U01926,2025-03-30,Facebook Ads,Da Nang
+U01927,2025-08-29,Organic,Ho Chi Minh
+U01928,2025-03-26,Organic,Ha Noi
+U01929,2025-05-03,Organic,Ha Noi
+U01930,2026-09-30,Organic,Can Tho
+U01931,2025-03-01,Facebook Ads,Ha Noi
+U01932,2025-11-19,Google Ads,Ho Chi Minh
+U01933,2026-07-13,Google Ads,Ha Noi
+U01934,2026-09-30,Facebook Ads,Ha Noi
+U01935,2025-04-09,TikTok Ads,Da Nang
+U01936,2025-04-20,TikTok Ads,Ha Noi
+U01937,2025-09-07,Google Ads,Ho Chi Minh
+U01938,2026-01-06,Organic,Da Nang
+U01939,2026-10-05,Organic,Ha Noi
+U01940,2025-05-19,Facebook Ads,Ho Chi Minh
+U01941,2025-04-20,Organic,Ha Noi
+U01942,2025-06-19,Facebook Ads,Other
+U01943,2026-08-08,Google Ads,Da Nang
+U01944,2025-01-21,Google Ads,Ho Chi Minh
+U01945,2025-09-12,Organic,Da Nang
+U01946,2025-03-21,Facebook Ads,Ho Chi Minh
+U01947,2025-04-16,Facebook Ads,Ha Noi
+U01948,2026-09-06,Facebook Ads,Ha Noi
+U01949,2025-01-02,TikTok Ads,Ho Chi Minh
+U01950,2025-08-04,Organic,Ho Chi Minh
+U01951,2026-09-05,Google Ads,Other
+U01952,2026-02-11,Referral,Ho Chi Minh
+U01953,2025-02-18,TikTok Ads,Da Nang
+U01954,2025-11-08,TikTok Ads,Ha Noi
+U01955,2026-10-12,Facebook Ads,Ha Noi
+U01956,2025-09-25,Facebook Ads,Ho Chi Minh
+U01957,2025-12-20,Organic,Ho Chi Minh
+U01958,2025-12-22,TikTok Ads,Ho Chi Minh
+U01959,2026-03-18,Organic,Ha Noi
+U01960,2025-05-06,Google Ads,Other
+U01961,2026-07-16,Facebook Ads,Can Tho
+U01962,2026-10-24,Facebook Ads,Ho Chi Minh
+U01963,2025-04-06,Facebook Ads,Ho Chi Minh
+U01964,2026-07-02,Referral,Ho Chi Minh
+U01965,2026-07-01,Organic,Other
+U01966,2026-05-12,Organic,Ho Chi Minh
+U01967,2025-09-06,Organic,Ho Chi Minh
+U01968,2025-11-10,TikTok Ads,Ha Noi
+U01969,2026-07-16,Referral,Ha Noi
+U01970,2025-04-13,Organic,Ho Chi Minh
+U01971,2026-07-09,Google Ads,Ha Noi
+U01972,2026-09-08,Organic,Ho Chi Minh
+U01973,2026-04-02,TikTok Ads,Ho Chi Minh
+U01974,2025-08-17,Organic,Ho Chi Minh
+U01975,2026-01-10,Facebook Ads,Ho Chi Minh
+U01976,2025-02-03,TikTok Ads,Other
+U01977,2026-09-16,Facebook Ads,Ha Noi
+U01978,2025-08-18,Organic,Da Nang
+U01979,2025-02-08,Google Ads,Ho Chi Minh
+U01980,2026-06-16,Referral,Da Nang
+U01981,2026-03-16,Facebook Ads,Other
+U01982,2026-02-21,TikTok Ads,Ho Chi Minh
+U01983,2025-02-06,Google Ads,Other
+U01984,2026-05-18,Organic,Ha Noi
+U01985,2026-03-03,Google Ads,Da Nang
+U01986,2026-06-15,Organic,Ho Chi Minh
+U01987,2026-07-08,Google Ads,Ha Noi
+U01988,2025-05-22,Organic,Ha Noi
+U01989,2025-05-21,Organic,Other
+U01990,2026-09-11,Facebook Ads,Other
+U01991,2025-12-22,Facebook Ads,Ho Chi Minh
+U01992,2025-10-21,Google Ads,Other
+U01993,2025-07-12,Referral,Can Tho
+U01994,2026-03-04,Organic,Ha Noi
+U01995,2026-05-20,Organic,Ho Chi Minh
+U01996,2025-01-02,Facebook Ads,Ho Chi Minh
+U01997,2026-01-05,Facebook Ads,Ho Chi Minh
+U01998,2026-10-27,Facebook Ads,Ho Chi Minh
+U01999,2025-07-07,Google Ads,Other
+U02000,2025-07-07,Google Ads,Ho Chi Minh
+U02001,2026-08-11,Organic,Ha Noi
+U02002,2025-02-11,Facebook Ads,Ha Noi
+U02003,2025-09-23,TikTok Ads,Ha Noi
+U02004,2025-11-03,Facebook Ads,Ho Chi Minh
+U02005,2026-06-18,Organic,Ha Noi
+U02006,2025-03-28,Facebook Ads,Ha Noi
+U02007,2025-10-18,Facebook Ads,Ha Noi
+U02008,2025-04-12,Organic,
+U02009,2026-06-11,TikTok Ads,Da Nang
+U02010,2026-02-27,Facebook Ads,Ho Chi Minh
+U02011,2025-11-29,TikTok Ads,Ha Noi
+U02012,2025-09-20,Facebook Ads,Ha Noi
+U02013,2025-04-13,Google Ads,Ho Chi Minh
+U02014,2026-09-09,Organic,Da Nang
+U02015,2026-03-10,Organic,Ho Chi Minh
+U02016,2025-08-02,Facebook Ads,Other
+U02017,2025-10-04,Facebook Ads,Can Tho
+U02018,2026-05-01,Organic,Ho Chi Minh
+U02019,2026-04-27,TikTok Ads,Ho Chi Minh
+U02020,2025-11-05,Organic,Ho Chi Minh
+U02021,2025-07-22,Organic,Other
+U02022,2026-03-18,Facebook Ads,Ha Noi
+U02023,2026-03-17,Google Ads,Ho Chi Minh
+U02024,2026-02-06,Google Ads,Ha Noi
+U02025,2025-02-18,TikTok Ads,Ho Chi Minh
+U02026,2025-11-13,TikTok Ads,Ha Noi
+U02027,2026-02-15,TikTok Ads,Ha Noi
+U02028,2026-09-28,TikTok Ads,Ho Chi Minh
+U02029,2025-12-18,Organic,Da Nang
+U02030,2025-08-18,TikTok Ads,Ho Chi Minh
+U02031,2026-01-07,Google Ads,Ha Noi
+U02032,2025-04-29,Facebook Ads,Ha Noi
+U02033,2025-03-02,TikTok Ads,Other
+U02034,2026-03-30,Facebook Ads,Ha Noi
+U02035,2026-10-22,Facebook Ads,Other
+U02036,2026-07-20,Organic,Ho Chi Minh
+U02037,2026-01-26,TikTok Ads,Can Tho
+U02038,2025-01-27,Google Ads,Ho Chi Minh
+U02039,2026-10-23,Organic,Da Nang
+U02040,2025-10-28,Facebook Ads,Ho Chi Minh
+U02041,2025-07-13,Organic,Other
+U02042,2026-08-21,Organic,Other
+U02043,2026-05-15,Referral,Ha Noi
+U02044,2026-05-17,Facebook Ads,Ha Noi
+U02045,2025-07-05,Facebook Ads,Ha Noi
+U02046,2026-10-26,Organic,Ho Chi Minh
+U02047,2025-10-30,Referral,Ha Noi
+U02048,2025-12-22,Organic,Ha Noi
+U02049,2026-05-18,TikTok Ads,Ha Noi
+U02050,2026-03-18,Organic,Ho Chi Minh
+U02051,2025-04-26,Organic,Other
+U02052,2025-07-22,TikTok Ads,Ho Chi Minh
+U02053,2025-08-30,Organic,Ha Noi
+U02054,2026-09-26,TikTok Ads,Ho Chi Minh
+U02055,2026-04-24,Organic,Ho Chi Minh
+U02056,2025-09-03,TikTok Ads,Ho Chi Minh
+U02057,2026-05-07,TikTok Ads,Ho Chi Minh
+U02058,2026-05-10,TikTok Ads,Ha Noi
+U02059,2025-09-21,Organic,Ha Noi
+U02060,2025-09-27,TikTok Ads,Ha Noi
+U02061,2026-08-22,Referral,Ha Noi
+U02062,2026-01-11,Organic,Ho Chi Minh
+U02063,2025-04-11,Organic,Ho Chi Minh
+U02064,2026-04-27,Google Ads,Ha Noi
+U02065,2026-01-30,Organic,Ha Noi
+U02066,2025-12-07,TikTok Ads,Ha Noi
+U02067,2026-05-01,TikTok Ads,Ho Chi Minh
+U02068,2026-08-30,Organic,Da Nang
+U02069,2025-08-10,TikTok Ads,Ho Chi Minh
+U02070,2025-10-08,TikTok Ads,Ha Noi
+U02071,2025-05-07,Facebook Ads,Ho Chi Minh
+U02072,2026-03-09,Google Ads,Ha Noi
+U02073,2025-09-27,Organic,Ho Chi Minh
+U02074,2025-08-18,Facebook Ads,Da Nang
+U02075,2026-04-11,Google Ads,Ho Chi Minh
+U02076,2025-10-01,Organic,Ha Noi
+U02077,2025-11-07,Google Ads,Ho Chi Minh
+U02078,2025-10-22,Organic,Ha Noi
+U02079,2025-06-22,Facebook Ads,Ho Chi Minh
+U02080,2025-03-26,Organic,Ho Chi Minh
+U02081,2026-07-08,TikTok Ads,
+U02082,2025-03-03,Google Ads,Ho Chi Minh
+U02083,2025-08-06,Google Ads,Ho Chi Minh
+U02084,2026-03-23,Referral,Can Tho
+U02085,2025-03-29,TikTok Ads,Da Nang
+U02086,2026-03-15,TikTok Ads,Can Tho
+U02087,2026-05-06,Facebook Ads,Ho Chi Minh
+U02088,2026-03-20,Google Ads,Ha Noi
+U02089,2025-07-24,TikTok Ads,Da Nang
+U02090,2025-01-14,Google Ads,Ho Chi Minh
+U02091,2026-08-17,Organic,Da Nang
+U02092,2025-08-07,Facebook Ads,Ho Chi Minh
+U02093,2026-06-23,TikTok Ads,Other
+U02094,2025-05-13,Organic,Ha Noi
+U02095,2025-04-19,Organic,Ha Noi
+U02096,2026-06-05,Referral,Ha Noi
+U02097,2026-09-21,Facebook Ads,Ho Chi Minh
+U02098,2026-07-30,Organic,Ho Chi Minh
+U02099,2026-05-18,Facebook Ads,
+U02100,2025-06-15,Facebook Ads,Ha Noi
+U02101,2026-09-03,TikTok Ads,Ha Noi
+U02102,2026-03-23,Referral,Ho Chi Minh
+U02103,2025-04-26,Referral,Ha Noi
+U02104,2025-03-28,TikTok Ads,Ho Chi Minh
+U02105,2026-08-06,TikTok Ads,Ho Chi Minh
+U02106,2025-07-04,Facebook Ads,Other
+U02107,2026-05-28,Google Ads,Ha Noi
+U02108,2025-04-03,Organic,Ha Noi
+U02109,2025-07-07,Organic,Other
+U02110,2025-07-09,Referral,Ho Chi Minh
+U02111,2025-07-08,Google Ads,Other
+U02112,2026-03-28,Facebook Ads,Ha Noi
+U02113,2026-09-04,TikTok Ads,Ha Noi
+U02114,2026-09-02,Facebook Ads,Ho Chi Minh
+U02115,2026-05-12,Facebook Ads,Ho Chi Minh
+U02116,2025-05-16,Organic,Ha Noi
+U02117,2026-10-05,Organic,Ho Chi Minh
+U02118,2025-12-29,Facebook Ads,Ho Chi Minh
+U02119,2026-01-01,Facebook Ads,Ha Noi
+U02120,2026-04-15,Facebook Ads,Da Nang
+U02121,2026-05-30,Organic,Ho Chi Minh
+U02122,2026-09-30,Referral,Da Nang
+U02123,2026-01-25,TikTok Ads,Other
+U02124,2026-02-13,Google Ads,Da Nang
+U02125,2026-05-14,Organic,Da Nang
+U02126,2025-06-20,TikTok Ads,Da Nang
+U02127,2025-07-25,Google Ads,Ho Chi Minh
+U02128,2026-02-23,Facebook Ads,Ho Chi Minh
+U02129,2025-02-12,Organic,Other
+U02130,2025-08-03,Organic,Ha Noi
+U02131,2026-04-26,Organic,Da Nang
+U02132,2026-10-16,Facebook Ads,Other
+U02133,2025-12-14,Facebook Ads,Ho Chi Minh
+U02134,2025-09-25,Organic,Ho Chi Minh
+U02135,2025-10-22,TikTok Ads,Ha Noi
+U02136,2026-04-04,Organic,Ho Chi Minh
+U02137,2025-12-31,Facebook Ads,Ha Noi
+U02138,2025-01-16,TikTok Ads,Da Nang
+U02139,2025-12-27,Organic,Ha Noi
+U02140,2025-09-25,Organic,Ho Chi Minh
+U02141,2026-04-14,Organic,Da Nang
+U02142,2026-08-09,Organic,Ho Chi Minh
+U02143,2026-10-06,Facebook Ads,Can Tho
+U02144,2026-02-13,Organic,Ho Chi Minh
+U02145,2025-08-31,Organic,Can Tho
+U02146,2025-10-24,Referral,Ha Noi
+U02147,2025-04-29,Google Ads,Ha Noi
+U02148,2026-09-19,Organic,Ha Noi
+U02149,2026-07-21,Facebook Ads,Ho Chi Minh
+U02150,2026-07-26,Facebook Ads,Ha Noi
+U02151,2025-08-08,Google Ads,Can Tho
+U02152,2025-08-04,Google Ads,
+U02153,2026-07-28,Organic,Ho Chi Minh
+U02154,2025-12-31,Organic,Ha Noi
+U02155,2026-04-17,Facebook Ads,Can Tho
+U02156,2025-11-24,Google Ads,Da Nang
+U02157,2025-10-24,Google Ads,Ha Noi
+U02158,2026-02-27,Organic,Ho Chi Minh
+U02159,2026-06-28,TikTok Ads,Other
+U02160,2025-08-12,Organic,
+U02161,2026-06-26,TikTok Ads,Ho Chi Minh
+U02162,2025-06-13,Google Ads,Da Nang
+U02163,2025-09-27,Facebook Ads,Ho Chi Minh
+U02164,2026-09-03,Organic,Can Tho
+U02165,2026-10-01,TikTok Ads,Ho Chi Minh
+U02166,2026-09-11,Facebook Ads,Da Nang
+U02167,2025-07-31,Google Ads,Other
+U02168,2026-07-19,Facebook Ads,Other
+U02169,2026-09-19,Google Ads,Other
+U02170,2026-10-17,Organic,Can Tho
+U02171,2025-01-14,Organic,Ho Chi Minh
+U02172,2026-05-14,Facebook Ads,Other
+U02173,2026-10-29,Organic,Other
+U02174,2026-05-27,Organic,Ha Noi
+U02175,2025-06-05,TikTok Ads,Ho Chi Minh
+U02176,2026-05-26,Organic,Ho Chi Minh
+U02177,2025-03-12,Organic,Ha Noi
+U02178,2025-11-18,Organic,Da Nang
+U02179,2026-02-23,Organic,Ho Chi Minh
+U02180,2025-11-02,Google Ads,Ho Chi Minh
+U02181,2026-04-14,Referral,Ha Noi
+U02182,2025-06-10,Organic,Ho Chi Minh
+U02183,2026-02-10,TikTok Ads,Other
+U02184,2026-03-08,TikTok Ads,Ho Chi Minh
+U02185,2026-03-01,Referral,Ho Chi Minh
+U02186,2025-07-13,Facebook Ads,Ho Chi Minh
+U02187,2025-07-24,Organic,Can Tho
+U02188,2025-06-22,Facebook Ads,Can Tho
+U02189,2025-11-05,Google Ads,Ho Chi Minh
+U02190,2026-01-28,TikTok Ads,Ho Chi Minh
+U02191,2025-08-31,Facebook Ads,Ha Noi
+U02192,2025-10-02,Organic,Ho Chi Minh
+U02193,2025-07-11,TikTok Ads,Da Nang
+U02194,2025-05-27,Google Ads,Ho Chi Minh
+U02195,2026-03-16,Facebook Ads,Ha Noi
+U02196,2026-06-30,TikTok Ads,Ho Chi Minh
+U02197,2025-07-14,Facebook Ads,Ha Noi
+U02198,2026-07-30,Facebook Ads,Ha Noi
+U02199,2026-01-17,Facebook Ads,Ho Chi Minh
+U02200,2025-04-23,Google Ads,Ho Chi Minh
+U02201,2025-09-02,Referral,Ho Chi Minh
+U02202,2025-01-06,Facebook Ads,Ho Chi Minh
+U02203,2025-01-27,Facebook Ads,Other
+U02204,2025-08-13,Facebook Ads,Ho Chi Minh
+U02205,2025-11-01,Organic,Ho Chi Minh
+U02206,2026-06-18,Organic,Ho Chi Minh
+U02207,2025-03-31,Organic,Da Nang
+U02208,2026-07-16,Facebook Ads,Other
+U02209,2025-06-06,Organic,Da Nang
+U02210,2025-04-03,Facebook Ads,Ha Noi
+U02211,2026-04-14,Google Ads,Da Nang
+U02212,2026-06-03,Organic,Ho Chi Minh
+U02213,2026-02-09,TikTok Ads,Can Tho
+U02214,2025-03-19,Google Ads,Da Nang
+U02215,2025-03-19,TikTok Ads,Ho Chi Minh
+U02216,2025-09-18,Organic,Ha Noi
+U02217,2025-10-29,Facebook Ads,Ho Chi Minh
+U02218,2026-10-31,TikTok Ads,Ho Chi Minh
+U02219,2025-07-11,Facebook Ads,Can Tho
+U02220,2025-05-09,Organic,Ho Chi Minh
+U02221,2026-09-25,Facebook Ads,Da Nang
+U02222,2025-04-14,Facebook Ads,Other
+U02223,2025-01-18,Organic,Ha Noi
+U02224,2025-10-10,TikTok Ads,Ho Chi Minh
+U02225,2025-09-26,Organic,Ha Noi
+U02226,2026-02-19,Facebook Ads,Da Nang
+U02227,2026-08-11,Google Ads,Ho Chi Minh
+U02228,2026-09-17,Organic,Ho Chi Minh
+U02229,2025-07-13,TikTok Ads,Ha Noi
+U02230,2026-10-19,Facebook Ads,Other
+U02231,2026-02-28,Facebook Ads,Ho Chi Minh
+U02232,2025-02-16,Google Ads,Ho Chi Minh
+U02233,2026-09-20,Facebook Ads,Other
+U02234,2025-04-03,Organic,Ho Chi Minh
+U02235,2026-01-29,Google Ads,Ho Chi Minh
+U02236,2026-06-14,TikTok Ads,Ha Noi
+U02237,2025-06-16,TikTok Ads,Ho Chi Minh
+U02238,2025-07-01,Organic,Ho Chi Minh
+U02239,2025-11-15,Organic,Ha Noi
+U02240,2026-08-15,TikTok Ads,Ha Noi
+U02241,2025-05-30,Organic,Ha Noi
+U02242,2026-03-20,Organic,Ho Chi Minh
+U02243,2025-10-30,Google Ads,
+U02244,2025-03-16,Organic,Ha Noi
+U02245,2026-04-21,Organic,Da Nang
+U02246,2026-07-11,Organic,Da Nang
+U02247,2026-01-21,Facebook Ads,Ha Noi
+U02248,2025-04-28,TikTok Ads,Can Tho
+U02249,2025-04-15,Google Ads,Can Tho
+U02250,2025-10-11,Organic,Ho Chi Minh
+U02251,2025-12-05,Organic,Other
+U02252,2026-01-05,Facebook Ads,Can Tho
+U02253,2025-06-13,Facebook Ads,Ho Chi Minh
+U02254,2025-12-02,Facebook Ads,Ho Chi Minh
+U02255,2025-07-17,Referral,Ha Noi
+U02256,2026-04-05,Facebook Ads,Ha Noi
+U02257,2026-06-17,Facebook Ads,Da Nang
+U02258,2026-03-13,Referral,Ha Noi
+U02259,2025-01-01,Organic,Ho Chi Minh
+U02260,2026-10-26,Referral,Ho Chi Minh
+U02261,2025-01-16,Facebook Ads,Can Tho
+U02262,2026-10-31,Facebook Ads,Ho Chi Minh
+U02263,2025-01-22,Referral,Da Nang
+U02264,2025-12-12,Facebook Ads,Ho Chi Minh
+U02265,2025-03-12,Facebook Ads,Ha Noi
+U02266,2025-03-05,Organic,Ha Noi
+U02267,2026-04-03,TikTok Ads,Ho Chi Minh
+U02268,2026-05-02,TikTok Ads,Ha Noi
+U02269,2025-03-21,Organic,Ha Noi
+U02270,2026-10-16,TikTok Ads,Ho Chi Minh
+U02271,2025-08-03,TikTok Ads,Ho Chi Minh
+U02272,2025-08-01,Facebook Ads,Da Nang
+U02273,2025-07-18,Organic,Da Nang
+U02274,2025-11-05,Facebook Ads,Ha Noi
+U02275,2025-04-29,Organic,Da Nang
+U02276,2025-10-12,Organic,Ho Chi Minh
+U02277,2025-05-21,Facebook Ads,Ho Chi Minh
+U02278,2025-02-04,Organic,Ha Noi
+U02279,2025-09-04,Organic,Ha Noi
+U02280,2026-03-26,TikTok Ads,Da Nang
+U02281,2026-05-26,Facebook Ads,Ho Chi Minh
+U02282,2025-08-25,Referral,Ha Noi
+U02283,2025-08-05,Google Ads,Ha Noi
+U02284,2026-06-11,TikTok Ads,Ho Chi Minh
+U02285,2026-04-01,Referral,Ha Noi
+U02286,2026-07-11,Google Ads,Ha Noi
+U02287,2026-08-30,Facebook Ads,Ho Chi Minh
+U02288,2026-07-04,TikTok Ads,Ho Chi Minh
+U02289,2026-09-19,Organic,Ho Chi Minh
+U02290,2025-10-06,TikTok Ads,Other
+U02291,2025-09-22,Facebook Ads,Ho Chi Minh
+U02292,2025-08-04,Organic,Ho Chi Minh
+U02293,2025-06-07,Organic,Ho Chi Minh
+U02294,2026-05-16,Referral,Ho Chi Minh
+U02295,2026-04-23,Facebook Ads,Ho Chi Minh
+U02296,2026-06-21,Organic,Ha Noi
+U02297,2025-04-22,Organic,Ho Chi Minh
+U02298,2025-11-25,Facebook Ads,Ho Chi Minh
+U02299,2025-05-29,Google Ads,Ho Chi Minh
+U02300,2026-08-21,TikTok Ads,
+U02301,2025-06-28,Facebook Ads,Ho Chi Minh
+U02302,2025-04-07,Organic,Ha Noi
+U02303,2026-01-17,Organic,Ha Noi
+U02304,2026-08-12,Facebook Ads,Da Nang
+U02305,2026-09-05,Google Ads,Ho Chi Minh
+U02306,2025-03-06,TikTok Ads,Can Tho
+U02307,2025-08-07,Facebook Ads,Ha Noi
+U02308,2025-04-13,TikTok Ads,Ho Chi Minh
+U02309,2025-07-25,Facebook Ads,Ha Noi
+U02310,2025-12-24,TikTok Ads,Da Nang
+U02311,2025-07-07,Facebook Ads,Ho Chi Minh
+U02312,2025-02-15,TikTok Ads,Ho Chi Minh
+U02313,2025-12-08,Facebook Ads,Ha Noi
+U02314,2025-02-05,Referral,Ho Chi Minh
+U02315,2025-06-01,Facebook Ads,Other
+U02316,2025-01-01,Organic,Ho Chi Minh
+U02317,2025-02-28,Organic,Ho Chi Minh
+U02318,2025-10-19,Facebook Ads,Ho Chi Minh
+U02319,2026-07-24,Facebook Ads,Ho Chi Minh
+U02320,2026-06-03,TikTok Ads,Can Tho
+U02321,2025-03-08,TikTok Ads,Da Nang
+U02322,2025-01-24,Organic,Other
+U02323,2025-08-15,TikTok Ads,Ha Noi
+U02324,2026-03-13,TikTok Ads,Ha Noi
+U02325,2026-05-15,Facebook Ads,Ho Chi Minh
+U02326,2026-07-05,Facebook Ads,Ho Chi Minh
+U02327,2025-08-17,Organic,Other
+U02328,2025-04-23,Facebook Ads,Ha Noi
+U02329,2025-01-18,Google Ads,Ha Noi
+U02330,2025-04-09,Google Ads,Ha Noi
+U02331,2025-02-13,TikTok Ads,Da Nang
+U02332,2026-07-30,Organic,Ho Chi Minh
+U02333,2025-06-29,TikTok Ads,Da Nang
+U02334,2026-07-05,TikTok Ads,Da Nang
+U02335,2026-01-06,Facebook Ads,Can Tho
+U02336,2025-12-27,Google Ads,Ho Chi Minh
+U02337,2025-11-01,Organic,Ho Chi Minh
+U02338,2026-07-03,Organic,Ha Noi
+U02339,2025-01-30,Organic,Can Tho
+U02340,2025-03-04,Organic,Other
+U02341,2025-10-11,Google Ads,Ha Noi
+U02342,2025-09-21,Facebook Ads,Ho Chi Minh
+U02343,2026-01-01,Organic,Ho Chi Minh
+U02344,2026-05-09,Facebook Ads,Ha Noi
+U02345,2026-01-29,Facebook Ads,Ho Chi Minh
+U02346,2025-06-22,Facebook Ads,Ha Noi
+U02347,2025-08-07,Organic,Can Tho
+U02348,2026-05-19,TikTok Ads,Ho Chi Minh
+U02349,2025-05-15,Organic,Ho Chi Minh
+U02350,2025-12-04,Google Ads,Ho Chi Minh
+U02351,2025-12-27,Organic,Ho Chi Minh
+U02352,2026-05-17,TikTok Ads,Ha Noi
+U02353,2026-04-23,Google Ads,Ho Chi Minh
+U02354,2025-11-07,Organic,Ho Chi Minh
+U02355,2025-07-26,Organic,Ho Chi Minh
+U02356,2025-09-04,Referral,Ho Chi Minh
+U02357,2025-10-03,Facebook Ads,Ha Noi
+U02358,2025-05-27,TikTok Ads,Ha Noi
+U02359,2026-02-23,Organic,Ha Noi
+U02360,2025-05-20,Organic,Ha Noi
+U02361,2026-03-10,Facebook Ads,Ho Chi Minh
+U02362,2026-05-18,Google Ads,Ha Noi
+U02363,2026-10-06,Organic,Ho Chi Minh
+U02364,2025-03-21,Google Ads,Other
+U02365,2026-05-24,TikTok Ads,Ho Chi Minh
+U02366,2025-02-27,Organic,Ha Noi
+U02367,2025-08-14,Organic,Ho Chi Minh
+U02368,2025-04-28,Organic,Da Nang
+U02369,2025-04-19,Facebook Ads,Ho Chi Minh
+U02370,2025-04-28,TikTok Ads,Other
+U02371,2025-01-30,Facebook Ads,Ho Chi Minh
+U02372,2026-07-05,Organic,Can Tho
+U02373,2025-02-10,TikTok Ads,Ha Noi
+U02374,2025-09-24,TikTok Ads,Ho Chi Minh
+U02375,2026-04-13,Facebook Ads,Ho Chi Minh
+U02376,2026-10-25,TikTok Ads,Ho Chi Minh
+U02377,2026-07-26,Organic,Can Tho
+U02378,2025-04-02,TikTok Ads,Can Tho
+U02379,2026-10-23,Facebook Ads,Ho Chi Minh
+U02380,2026-03-14,Facebook Ads,Ho Chi Minh
+U02381,2025-05-01,Organic,Ho Chi Minh
+U02382,2025-10-28,TikTok Ads,Ho Chi Minh
+U02383,2026-09-07,TikTok Ads,Ha Noi
+U02384,2025-09-20,Facebook Ads,Ho Chi Minh
+U02385,2025-05-03,Google Ads,Ho Chi Minh
+U02386,2026-08-09,Google Ads,Can Tho
+U02387,2026-09-30,Organic,Da Nang
+U02388,2026-10-15,TikTok Ads,Da Nang
+U02389,2026-10-02,Facebook Ads,Ho Chi Minh
+U02390,2026-08-07,Referral,Other
+U02391,2025-11-01,Organic,Ha Noi
+U02392,2025-05-09,Organic,Ha Noi
+U02393,2026-02-17,Facebook Ads,Ho Chi Minh
+U02394,2025-05-28,Organic,Can Tho
+U02395,2025-11-13,TikTok Ads,Ha Noi
+U02396,2026-03-15,Facebook Ads,Can Tho
+U02397,2026-09-26,Organic,Ha Noi
+U02398,2025-07-13,Facebook Ads,Da Nang
+U02399,2025-06-18,Google Ads,Ha Noi
+U02400,2026-05-07,Google Ads,Other
+U02401,2025-01-05,Facebook Ads,Ho Chi Minh
+U02402,2026-01-14,Organic,Ho Chi Minh
+U02403,2026-05-15,Organic,Da Nang
+U02404,2026-01-04,Google Ads,Ha Noi
+U02405,2025-09-14,TikTok Ads,Ha Noi
+U02406,2026-07-09,TikTok Ads,Da Nang
+U02407,2025-09-06,Google Ads,Ha Noi
+U02408,2026-04-21,Organic,Da Nang
+U02409,2025-11-07,TikTok Ads,Ho Chi Minh
+U02410,2025-01-18,Organic,Can Tho
+U02411,2025-12-21,Organic,Ho Chi Minh
+U02412,2025-02-03,Facebook Ads,Ha Noi
+U02413,2026-09-15,Facebook Ads,Can Tho
+U02414,2026-02-07,Referral,Ho Chi Minh
+U02415,2025-09-06,Facebook Ads,Ho Chi Minh
+U02416,2025-11-22,Google Ads,Ho Chi Minh
+U02417,2026-02-19,TikTok Ads,Ha Noi
+U02418,2025-06-24,TikTok Ads,Ho Chi Minh
+U02419,2025-07-12,Referral,Ho Chi Minh
+U02420,2025-10-08,Facebook Ads,Can Tho
+U02421,2025-06-22,Facebook Ads,Ho Chi Minh
+U02422,2026-05-23,Organic,Ha Noi
+U02423,2025-03-11,Organic,Ha Noi
+U02424,2026-07-08,Google Ads,Ho Chi Minh
+U02425,2025-08-22,Facebook Ads,Ho Chi Minh
+U02426,2026-01-11,Facebook Ads,Other
+U02427,2025-04-16,Organic,Ha Noi
+U02428,2025-09-15,Facebook Ads,Ho Chi Minh
+U02429,2026-05-20,TikTok Ads,Da Nang
+U02430,2025-07-01,Organic,Ha Noi
+U02431,2025-03-30,TikTok Ads,Ho Chi Minh
+U02432,2025-12-16,TikTok Ads,Ha Noi
+U02433,2025-04-19,Google Ads,Ha Noi
+U02434,2025-07-30,Organic,Ho Chi Minh
+U02435,2025-10-29,TikTok Ads,Can Tho
+U02436,2026-01-13,Organic,Ho Chi Minh
+U02437,2026-03-04,Facebook Ads,Ho Chi Minh
+U02438,2026-03-29,TikTok Ads,Ho Chi Minh
+U02439,2026-07-19,TikTok Ads,Da Nang
+U02440,2025-02-14,Organic,Da Nang
+U02441,2025-08-31,Google Ads,Other
+U02442,2025-01-01,Organic,Ho Chi Minh
+U02443,2025-01-07,TikTok Ads,Da Nang
+U02444,2025-05-23,Referral,Ha Noi
+U02445,2026-02-05,Facebook Ads,Ho Chi Minh
+U02446,2026-08-22,Google Ads,Ho Chi Minh
+U02447,2026-06-02,TikTok Ads,Da Nang
+U02448,2026-03-09,Google Ads,Ho Chi Minh
+U02449,2026-06-05,TikTok Ads,Ha Noi
+U02450,2025-04-26,TikTok Ads,Ha Noi
+U02451,2026-07-16,Organic,Ho Chi Minh
+U02452,2026-08-19,TikTok Ads,Other
+U02453,2025-03-05,Organic,Da Nang
+U02454,2025-11-11,Referral,Ha Noi
+U02455,2026-07-10,Organic,Ha Noi
+U02456,2025-11-15,Organic,Ha Noi
+U02457,2026-07-17,Google Ads,Da Nang
+U02458,2026-09-18,Organic,Ho Chi Minh
+U02459,2025-11-14,Facebook Ads,Ha Noi
+U02460,2025-02-09,TikTok Ads,Ho Chi Minh
+U02461,2025-08-16,Organic,Ha Noi
+U02462,2025-05-24,Organic,Ha Noi
+U02463,2025-11-14,Facebook Ads,Ho Chi Minh
+U02464,2026-01-27,Organic,Other
+U02465,2025-11-07,Organic,Ho Chi Minh
+U02466,2025-05-11,Organic,Ho Chi Minh
+U02467,2025-07-21,Facebook Ads,Ho Chi Minh
+U02468,2026-03-31,Facebook Ads,Ha Noi
+U02469,2025-01-19,Organic,Ho Chi Minh
+U02470,2025-05-24,TikTok Ads,Ha Noi
+U02471,2026-08-20,TikTok Ads,Da Nang
+U02472,2025-03-08,Organic,Ho Chi Minh
+U02473,2025-10-05,Facebook Ads,Other
+U02474,2025-05-19,Google Ads,Ho Chi Minh
+U02475,2025-03-12,TikTok Ads,Ha Noi
+U02476,2025-10-10,Facebook Ads,Ho Chi Minh
+U02477,2025-12-15,Facebook Ads,Da Nang
+U02478,2025-04-28,Organic,Can Tho
+U02479,2025-02-22,Google Ads,Ho Chi Minh
+U02480,2025-04-01,Google Ads,Ho Chi Minh
+U02481,2026-03-12,Google Ads,
+U02482,2026-07-30,Organic,Ho Chi Minh
+U02483,2025-05-01,Facebook Ads,Other
+U02484,2025-08-03,Organic,Ha Noi
+U02485,2025-08-19,Facebook Ads,Ha Noi
+U02486,2025-08-30,Facebook Ads,Other
+U02487,2025-06-13,TikTok Ads,
+U02488,2025-02-06,Organic,Da Nang
+U02489,2025-12-18,Google Ads,Ho Chi Minh
+U02490,2025-08-28,Organic,Ho Chi Minh
+U02491,2025-08-17,Organic,Ho Chi Minh
+U02492,2025-06-27,Google Ads,Ho Chi Minh
+U02493,2026-09-14,TikTok Ads,Ho Chi Minh
+U02494,2026-02-13,Facebook Ads,Ho Chi Minh
+U02495,2025-10-08,TikTok Ads,Ho Chi Minh
+U02496,2025-05-18,Organic,Ha Noi
+U02497,2026-06-20,Organic,Ho Chi Minh
+U02498,2026-08-18,Facebook Ads,Ho Chi Minh
+U02499,2025-01-22,Facebook Ads,Ho Chi Minh
+U02500,2026-09-14,TikTok Ads,Ha Noi
+U02501,2026-04-13,Organic,Da Nang
+U02502,2025-03-08,TikTok Ads,Da Nang
+U02503,2026-05-19,TikTok Ads,Ho Chi Minh
+U02504,2025-03-13,Organic,Ho Chi Minh
+U02505,2025-02-04,Organic,Ho Chi Minh
+U02506,2025-03-19,Facebook Ads,Ho Chi Minh
+U02507,2025-11-04,Google Ads,Ho Chi Minh
+U02508,2026-02-19,TikTok Ads,Other
+U02509,2025-09-30,TikTok Ads,Ho Chi Minh
+U02510,2025-03-23,Facebook Ads,Ho Chi Minh
+U02511,2025-05-14,Organic,Da Nang
+U02512,2026-07-25,Facebook Ads,Ha Noi
+U02513,2026-10-06,Organic,Ho Chi Minh
+U02514,2026-05-20,TikTok Ads,Ho Chi Minh
+U02515,2025-03-11,Organic,Other
+U02516,2026-07-03,Organic,Ho Chi Minh
+U02517,2026-04-08,Facebook Ads,Ha Noi
+U02518,2025-12-18,Facebook Ads,Da Nang
+U02519,2025-04-06,TikTok Ads,Ho Chi Minh
+U02520,2026-10-29,Facebook Ads,Da Nang
+U02521,2025-10-24,Google Ads,Ho Chi Minh
+U02522,2025-01-30,Google Ads,Ho Chi Minh
+U02523,2025-05-21,Google Ads,Ho Chi Minh
+U02524,2025-09-26,TikTok Ads,Other
+U02525,2025-02-11,TikTok Ads,Ho Chi Minh
+U02526,2025-08-05,TikTok Ads,Ho Chi Minh
+U02527,2025-11-10,Facebook Ads,Other
+U02528,2026-09-27,Facebook Ads,Ho Chi Minh
+U02529,2025-02-27,TikTok Ads,Can Tho
+U02530,2026-01-21,Organic,Ha Noi
+U02531,2026-09-05,Organic,Ha Noi
+U02532,2026-06-24,Google Ads,Da Nang
+U02533,2026-09-11,Organic,Da Nang
+U02534,2025-04-24,Facebook Ads,Ho Chi Minh
+U02535,2026-06-21,TikTok Ads,Other
+U02536,2026-10-17,Organic,Other
+U02537,2025-08-07,Google Ads,Can Tho
+U02538,2025-11-30,Organic,Ha Noi
+U02539,2025-12-22,Google Ads,Ha Noi
+U02540,2025-11-27,TikTok Ads,Ha Noi
+U02541,2025-07-13,Organic,Ho Chi Minh
+U02542,2026-10-12,Organic,Ha Noi
+U02543,2026-10-02,Facebook Ads,Ha Noi
+U02544,2025-09-12,Facebook Ads,Ha Noi
+U02545,2026-06-23,Organic,Ho Chi Minh
+U02546,2025-09-23,Referral,Ha Noi
+U02547,2026-06-16,Organic,Ha Noi
+U02548,2026-01-27,Google Ads,Ha Noi
+U02549,2025-11-11,Organic,Other
+U02550,2025-03-27,Referral,Da Nang
+U02551,2026-03-14,Organic,Ho Chi Minh
+U02552,2025-08-03,Facebook Ads,Ho Chi Minh
+U02553,2025-05-26,TikTok Ads,Ha Noi
+U02554,2025-05-10,Organic,Ho Chi Minh
+U02555,2026-10-19,Google Ads,Can Tho
+U02556,2025-03-11,Organic,Ho Chi Minh
+U02557,2026-06-19,Facebook Ads,Ho Chi Minh
+U02558,2026-08-03,Facebook Ads,Ho Chi Minh
+U02559,2025-01-21,TikTok Ads,Da Nang
+U02560,2026-01-30,Organic,Other
+U02561,2026-01-22,Organic,Can Tho
+U02562,2025-08-28,Organic,Ha Noi
+U02563,2026-03-23,Facebook Ads,Da Nang
+U02564,2025-10-01,Organic,Ho Chi Minh
+U02565,2025-10-22,Referral,Ha Noi
+U02566,2025-10-16,Facebook Ads,Other
+U02567,2026-06-20,TikTok Ads,Ho Chi Minh
+U02568,2026-02-28,Facebook Ads,Other
+U02569,2025-09-11,Organic,Ho Chi Minh
+U02570,2026-09-13,Facebook Ads,Ho Chi Minh
+U02571,2026-06-21,Organic,Ha Noi
+U02572,2026-09-17,Facebook Ads,Other
+U02573,2026-05-04,Facebook Ads,Ho Chi Minh
+U02574,2025-09-19,Facebook Ads,Da Nang
+U02575,2026-06-02,Referral,Ho Chi Minh
+U02576,2025-08-09,Organic,Da Nang
+U02577,2025-07-01,Facebook Ads,Ha Noi
+U02578,2025-10-29,Organic,Ho Chi Minh
+U02579,2026-10-11,Facebook Ads,Da Nang
+U02580,2026-01-15,TikTok Ads,Da Nang
+U02581,2025-09-14,Organic,Ha Noi
+U02582,2025-11-05,TikTok Ads,Ho Chi Minh
+U02583,2025-07-14,Facebook Ads,Ho Chi Minh
+U02584,2026-03-17,Organic,Other
+U02585,2025-08-23,Referral,Ha Noi
+U02586,2026-01-06,Facebook Ads,Da Nang
+U02587,2025-09-05,Google Ads,Ha Noi
+U02588,2025-08-03,Facebook Ads,Can Tho
+U02589,2026-10-12,Referral,Ho Chi Minh
+U02590,2025-08-20,Organic,Ha Noi
+U02591,2025-02-17,Facebook Ads,Ha Noi
+U02592,2025-09-11,TikTok Ads,Ho Chi Minh
+U02593,2025-12-23,Facebook Ads,Ho Chi Minh
+U02594,2025-03-05,Facebook Ads,Ha Noi
+U02595,2025-07-24,Referral,Can Tho
+U02596,2025-04-22,TikTok Ads,Ha Noi
+U02597,2025-12-01,TikTok Ads,Ho Chi Minh
+U02598,2026-04-29,TikTok Ads,Other
+U02599,2026-10-10,Google Ads,Ho Chi Minh
+U02600,2025-09-18,Google Ads,Ho Chi Minh
+U02601,2026-08-01,TikTok Ads,Other
+U02602,2025-05-24,Organic,Da Nang
+U02603,2026-06-07,Organic,Other
+U02604,2026-01-12,TikTok Ads,Da Nang
+U02605,2026-05-23,Google Ads,Ha Noi
+U02606,2026-05-21,Facebook Ads,Ho Chi Minh
+U02607,2025-12-23,Organic,Ho Chi Minh
+U02608,2025-06-22,Organic,Other
+U02609,2025-12-19,Facebook Ads,Can Tho
+U02610,2026-07-08,Google Ads,Ho Chi Minh
+U02611,2026-10-12,Organic,Ho Chi Minh
+U02612,2026-09-13,TikTok Ads,Ho Chi Minh
+U02613,2025-05-02,TikTok Ads,Ho Chi Minh
+U02614,2026-02-04,Referral,Can Tho
+U02615,2025-03-11,Organic,Ho Chi Minh
+U02616,2026-03-24,Referral,Ha Noi
+U02617,2026-10-26,TikTok Ads,Other
+U02618,2025-02-05,TikTok Ads,Ha Noi
+U02619,2026-03-16,Organic,Ha Noi
+U02620,2026-09-25,Facebook Ads,Ho Chi Minh
+U02621,2026-07-21,TikTok Ads,Ho Chi Minh
+U02622,2025-09-20,Facebook Ads,Ho Chi Minh
+U02623,2025-03-11,Facebook Ads,Ho Chi Minh
+U02624,2026-09-11,TikTok Ads,Ho Chi Minh
+U02625,2026-09-09,TikTok Ads,Ho Chi Minh
+U02626,2026-01-23,Organic,Ho Chi Minh
+U02627,2026-10-17,Facebook Ads,Ho Chi Minh
+U02628,2025-01-04,Organic,Other
+U02629,2026-02-17,Google Ads,Ho Chi Minh
+U02630,2025-01-26,Referral,Ho Chi Minh
+U02631,2026-09-18,Organic,Can Tho
+U02632,2026-04-01,Organic,Ho Chi Minh
+U02633,2026-09-04,Organic,Ha Noi
+U02634,2026-01-12,Facebook Ads,Can Tho
+U02635,2025-02-25,Google Ads,Ha Noi
+U02636,2025-01-18,Facebook Ads,Ho Chi Minh
+U02637,2025-08-13,Organic,Da Nang
+U02638,2026-05-13,Organic,Ha Noi
+U02639,2025-04-12,Organic,Ho Chi Minh
+U02640,2026-07-25,Google Ads,Ho Chi Minh
+U02641,2025-06-10,TikTok Ads,Ho Chi Minh
+U02642,2025-11-29,TikTok Ads,Can Tho
+U02643,2025-05-16,Facebook Ads,Ho Chi Minh
+U02644,2025-11-08,Referral,Ho Chi Minh
+U02645,2025-10-30,Facebook Ads,Ha Noi
+U02646,2025-01-04,Google Ads,Other
+U02647,2026-01-15,Google Ads,Ho Chi Minh
+U02648,2026-06-11,Facebook Ads,Ho Chi Minh
+U02649,2026-09-19,Google Ads,Ho Chi Minh
+U02650,2025-08-10,Organic,Ha Noi
+U02651,2026-08-13,TikTok Ads,Ha Noi
+U02652,2026-08-11,Organic,Can Tho
+U02653,2026-10-24,Facebook Ads,Ho Chi Minh
+U02654,2025-09-07,Organic,Ho Chi Minh
+U02655,2026-07-24,Organic,Ho Chi Minh
+U02656,2026-01-14,Organic,Ho Chi Minh
+U02657,2025-02-08,Facebook Ads,Ha Noi
+U02658,2025-06-30,TikTok Ads,Da Nang
+U02659,2026-03-26,Facebook Ads,Ho Chi Minh
+U02660,2025-04-18,Facebook Ads,Da Nang
+U02661,2025-10-18,Referral,Ho Chi Minh
+U02662,2026-06-03,Referral,Ha Noi
+U02663,2025-04-11,Organic,Ho Chi Minh
+U02664,2025-11-29,Facebook Ads,Ha Noi
+U02665,2025-05-24,TikTok Ads,Ho Chi Minh
+U02666,2025-12-25,TikTok Ads,Other
+U02667,2025-06-11,Facebook Ads,Other
+U02668,2026-10-08,TikTok Ads,Can Tho
+U02669,2025-02-21,Organic,Can Tho
+U02670,2026-10-07,Facebook Ads,Ho Chi Minh
+U02671,2026-06-14,TikTok Ads,Ha Noi
+U02672,2026-07-27,TikTok Ads,Ho Chi Minh
+U02673,2026-07-24,Google Ads,Can Tho
+U02674,2025-05-06,Organic,Ho Chi Minh
+U02675,2026-09-15,Organic,Ho Chi Minh
+U02676,2026-02-02,Organic,Ha Noi
+U02677,2026-10-06,Organic,Ho Chi Minh
+U02678,2026-08-11,Organic,Da Nang
+U02679,2026-01-23,Facebook Ads,Ho Chi Minh
+U02680,2025-09-08,Facebook Ads,Ha Noi
+U02681,2025-03-20,TikTok Ads,Can Tho
+U02682,2025-03-09,Facebook Ads,Ha Noi
+U02683,2025-09-18,Organic,Ho Chi Minh
+U02684,2026-06-27,TikTok Ads,Ho Chi Minh
+U02685,2025-12-05,Organic,Ho Chi Minh
+U02686,2025-11-19,Google Ads,Ho Chi Minh
+U02687,2025-06-13,Organic,Ha Noi
+U02688,2026-01-13,Facebook Ads,Ho Chi Minh
+U02689,2026-03-03,Google Ads,Ho Chi Minh
+U02690,2026-10-20,TikTok Ads,Ho Chi Minh
+U02691,2026-05-03,TikTok Ads,Other
+U02692,2026-02-11,TikTok Ads,Ho Chi Minh
+U02693,2026-09-01,Organic,Ho Chi Minh
+U02694,2025-10-12,TikTok Ads,Ha Noi
+U02695,2026-09-18,Google Ads,Ho Chi Minh
+U02696,2025-09-05,Referral,Other
+U02697,2025-03-27,Facebook Ads,Ho Chi Minh
+U02698,2025-10-07,Facebook Ads,Ha Noi
+U02699,2025-03-28,TikTok Ads,Ha Noi
+U02700,2025-03-21,Facebook Ads,Da Nang
+U02701,2026-08-13,Organic,Ha Noi
+U02702,2026-06-16,Organic,Da Nang
+U02703,2025-05-28,Organic,Ha Noi
+U02704,2026-07-15,Facebook Ads,Ha Noi
+U02705,2025-02-16,Organic,Da Nang
+U02706,2025-07-10,Organic,Ha Noi
+U02707,2026-04-18,Organic,Ha Noi
+U02708,2025-07-23,Referral,Ho Chi Minh
+U02709,2026-05-04,Organic,Ho Chi Minh
+U02710,2026-08-08,Organic,Ho Chi Minh
+U02711,2025-02-14,Facebook Ads,Ho Chi Minh
+U02712,2025-01-17,Organic,Ho Chi Minh
+U02713,2026-09-21,Referral,Ho Chi Minh
+U02714,2025-12-15,Google Ads,
+U02715,2025-12-05,Facebook Ads,Da Nang
+U02716,2025-11-07,Facebook Ads,Ha Noi
+U02717,2025-10-18,Facebook Ads,Ha Noi
+U02718,2026-04-07,Organic,Ho Chi Minh
+U02719,2026-01-23,Organic,Ho Chi Minh
+U02720,2025-04-20,Organic,Ha Noi
+U02721,2026-02-24,Organic,Da Nang
+U02722,2026-03-24,TikTok Ads,Da Nang
+U02723,2025-03-17,Organic,Ha Noi
+U02724,2025-09-10,Organic,Da Nang
+U02725,2026-06-13,Facebook Ads,Da Nang
+U02726,2026-02-18,Facebook Ads,Da Nang
+U02727,2025-04-02,Organic,Da Nang
+U02728,2025-01-27,Organic,Ho Chi Minh
+U02729,2026-01-24,Organic,Ho Chi Minh
+U02730,2025-11-05,Organic,Ho Chi Minh
+U02731,2026-10-05,Google Ads,Ha Noi
+U02732,2025-12-16,Google Ads,Da Nang
+U02733,2026-09-16,Facebook Ads,Ho Chi Minh
+U02734,2025-05-24,Facebook Ads,Ho Chi Minh
+U02735,2025-10-27,TikTok Ads,Da Nang
+U02736,2025-04-04,TikTok Ads,Ho Chi Minh
+U02737,2026-01-20,Organic,Can Tho
+U02738,2025-05-07,Organic,Ho Chi Minh
+U02739,2025-11-26,Facebook Ads,Ho Chi Minh
+U02740,2025-08-19,TikTok Ads,Ho Chi Minh
+U02741,2025-05-05,Organic,Ho Chi Minh
+U02742,2025-03-06,Organic,Ho Chi Minh
+U02743,2025-12-09,Facebook Ads,Ho Chi Minh
+U02744,2026-09-26,Organic,Ho Chi Minh
+U02745,2025-05-13,Facebook Ads,Ho Chi Minh
+U02746,2025-09-28,TikTok Ads,Da Nang
+U02747,2025-05-31,Facebook Ads,Ho Chi Minh
+U02748,2026-06-26,Organic,Ho Chi Minh
+U02749,2025-10-05,Organic,Ho Chi Minh
+U02750,2026-10-14,Google Ads,Other
+U02751,2025-06-14,Facebook Ads,Da Nang
+U02752,2025-02-24,Organic,Other
+U02753,2026-01-25,Organic,Other
+U02754,2026-03-12,Google Ads,Ho Chi Minh
+U02755,2026-10-25,TikTok Ads,Ha Noi
+U02756,2026-08-06,Google Ads,Ho Chi Minh
+U02757,2026-08-15,TikTok Ads,Can Tho
+U02758,2026-03-01,Facebook Ads,Ho Chi Minh
+U02759,2025-08-29,Facebook Ads,Ho Chi Minh
+U02760,2025-10-15,Organic,Other
+U02761,2025-03-31,TikTok Ads,Can Tho
+U02762,2025-10-16,TikTok Ads,Other
+U02763,2025-09-01,Organic,Ho Chi Minh
+U02764,2025-01-25,Google Ads,Ho Chi Minh
+U02765,2025-05-17,Facebook Ads,Ho Chi Minh
+U02766,2025-12-24,Organic,Ha Noi
+U02767,2025-09-05,Facebook Ads,Ha Noi
+U02768,2026-10-27,Google Ads,Ho Chi Minh
+U02769,2025-11-17,Google Ads,Da Nang
+U02770,2026-10-04,Facebook Ads,Ho Chi Minh
+U02771,2026-03-19,Referral,Ha Noi
+U02772,2025-01-28,Google Ads,Can Tho
+U02773,2025-05-17,Google Ads,Ha Noi
+U02774,2026-04-18,Google Ads,Ho Chi Minh
+U02775,2025-12-31,Facebook Ads,Ho Chi Minh
+U02776,2025-07-21,TikTok Ads,Ho Chi Minh
+U02777,2025-12-16,TikTok Ads,Da Nang
+U02778,2026-08-28,TikTok Ads,Ha Noi
+U02779,2025-09-18,Organic,Ho Chi Minh
+U02780,2025-01-31,TikTok Ads,Other
+U02781,2025-07-28,Referral,Ha Noi
+U02782,2026-09-19,Facebook Ads,Can Tho
+U02783,2026-05-25,Referral,Ha Noi
+U02784,2026-07-15,Facebook Ads,Other
+U02785,2026-09-02,Organic,Ho Chi Minh
+U02786,2025-03-20,Organic,Ho Chi Minh
+U02787,2025-07-09,Google Ads,Can Tho
+U02788,2025-02-10,TikTok Ads,Can Tho
+U02789,2025-01-04,Facebook Ads,Ha Noi
+U02790,2026-07-13,TikTok Ads,Ho Chi Minh
+U02791,2026-09-19,Facebook Ads,Ho Chi Minh
+U02792,2025-04-15,Facebook Ads,Da Nang
+U02793,2026-04-29,Google Ads,Can Tho
+U02794,2025-12-24,TikTok Ads,Ho Chi Minh
+U02795,2025-02-16,TikTok Ads,Ho Chi Minh
+U02796,2026-09-05,TikTok Ads,Ha Noi
+U02797,2026-08-06,Referral,Da Nang
+U02798,2026-01-15,Organic,Ha Noi
+U02799,2026-04-19,Organic,Ha Noi
+U02800,2025-09-23,Organic,Other
+U02801,2026-06-15,TikTok Ads,Ho Chi Minh
+U02802,2025-10-25,TikTok Ads,
+U02803,2026-10-24,TikTok Ads,Ha Noi
+U02804,2025-02-12,Facebook Ads,Ha Noi
+U02805,2025-04-26,Organic,Can Tho
+U02806,2026-10-11,TikTok Ads,Ha Noi
+U02807,2025-07-13,Referral,Ha Noi
+U02808,2025-07-27,Organic,Ho Chi Minh
+U02809,2026-06-14,Organic,Da Nang
+U02810,2025-05-07,Organic,Ho Chi Minh
+U02811,2025-12-10,Facebook Ads,Ho Chi Minh
+U02812,2025-07-11,Organic,Ha Noi
+U02813,2025-05-13,Facebook Ads,Ha Noi
+U02814,2026-10-08,TikTok Ads,Other
+U02815,2025-05-14,Facebook Ads,Da Nang
+U02816,2025-03-05,Facebook Ads,Can Tho
+U02817,2026-03-27,Organic,Ho Chi Minh
+U02818,2026-08-04,Google Ads,Ha Noi
+U02819,2025-03-27,Facebook Ads,Other
+U02820,2026-04-19,Facebook Ads,Ho Chi Minh
+U02821,2025-12-28,Organic,Da Nang
+U02822,2026-07-10,TikTok Ads,
+U02823,2025-03-26,Google Ads,Ho Chi Minh
+U02824,2026-10-15,Organic,Ha Noi
+U02825,2026-02-19,Organic,Ho Chi Minh
+U02826,2026-07-18,Organic,Ho Chi Minh
+U02827,2025-08-31,TikTok Ads,Ho Chi Minh
+U02828,2026-09-24,Referral,Ho Chi Minh
+U02829,2026-02-24,Facebook Ads,Ho Chi Minh
+U02830,2025-03-26,Facebook Ads,Can Tho
+U02831,2026-09-10,TikTok Ads,Ho Chi Minh
+U02832,2026-06-17,TikTok Ads,Can Tho
+U02833,2025-07-20,Organic,Ha Noi
+U02834,2026-01-01,Organic,Ho Chi Minh
+U02835,2025-09-17,Facebook Ads,Ho Chi Minh
+U02836,2025-12-30,Google Ads,Other
+U02837,2026-10-08,TikTok Ads,Ha Noi
+U02838,2026-08-25,TikTok Ads,Other
+U02839,2025-05-25,Google Ads,Ho Chi Minh
+U02840,2026-10-13,Organic,Da Nang
+U02841,2025-10-20,Facebook Ads,Da Nang
+U02842,2026-04-17,Organic,Other
+U02843,2026-05-27,Google Ads,Ho Chi Minh
+U02844,2025-11-20,TikTok Ads,Other
+U02845,2025-11-02,Organic,Ho Chi Minh
+U02846,2025-11-02,Organic,Can Tho
+U02847,2026-08-01,TikTok Ads,Ha Noi
+U02848,2025-09-16,TikTok Ads,Ha Noi
+U02849,2025-07-07,TikTok Ads,Ho Chi Minh
+U02850,2025-08-30,Organic,Can Tho
+U02851,2025-05-11,Google Ads,Ho Chi Minh
+U02852,2025-09-19,TikTok Ads,Ha Noi
+U02853,2025-03-18,TikTok Ads,Ha Noi
+U02854,2025-03-02,TikTok Ads,Da Nang
+U02855,2026-04-30,Google Ads,Ha Noi
+U02856,2025-02-21,Referral,Ha Noi
+U02857,2026-01-16,TikTok Ads,Ha Noi
+U02858,2026-06-06,Facebook Ads,Ha Noi
+U02859,2026-04-30,Facebook Ads,Ha Noi
+U02860,2025-10-26,Google Ads,Da Nang
+U02861,2025-05-10,TikTok Ads,Can Tho
+U02862,2026-09-15,Organic,Ha Noi
+U02863,2026-07-13,Organic,Ho Chi Minh
+U02864,2026-02-14,Google Ads,Ha Noi
+U02865,2025-02-28,Google Ads,Ho Chi Minh
+U02866,2025-01-24,Referral,Ho Chi Minh
+U02867,2025-07-30,Facebook Ads,Da Nang
+U02868,2025-04-16,Google Ads,Ha Noi
+U02869,2026-07-30,Google Ads,Ha Noi
+U02870,2025-05-18,Facebook Ads,Other
+U02871,2025-07-09,Organic,Ho Chi Minh
+U02872,2026-10-15,Referral,Ho Chi Minh
+U02873,2026-07-02,Organic,Ho Chi Minh
+U02874,2025-05-27,TikTok Ads,Ho Chi Minh
+U02875,2025-09-14,TikTok Ads,Da Nang
+U02876,2025-12-12,TikTok Ads,Da Nang
+U02877,2026-03-21,Organic,Ha Noi
+U02878,2026-09-19,TikTok Ads,Ho Chi Minh
+U02879,2026-08-06,Organic,Ha Noi
+U02880,2026-10-16,Google Ads,Ho Chi Minh
+U02881,2025-01-28,Organic,Ha Noi
+U02882,2025-06-08,TikTok Ads,Ha Noi
+U02883,2026-01-12,Google Ads,Ho Chi Minh
+U02884,2025-02-02,Organic,Da Nang
+U02885,2025-08-26,Organic,Da Nang
+U02886,2025-04-13,Google Ads,Ho Chi Minh
+U02887,2026-09-17,Organic,Ha Noi
+U02888,2025-02-12,Organic,Ha Noi
+U02889,2025-04-10,Facebook Ads,Ho Chi Minh
+U02890,2025-05-11,Referral,Ho Chi Minh
+U02891,2025-04-10,TikTok Ads,Ha Noi
+U02892,2026-01-16,Facebook Ads,Other
+U02893,2025-09-01,Referral,Ha Noi
+U02894,2026-09-03,Facebook Ads,Ha Noi
+U02895,2025-06-24,Facebook Ads,Ha Noi
+U02896,2025-12-26,Facebook Ads,Ha Noi
+U02897,2026-03-18,Facebook Ads,Ho Chi Minh
+U02898,2026-02-23,Facebook Ads,Ho Chi Minh
+U02899,2026-06-17,TikTok Ads,Other
+U02900,2025-05-16,Organic,Da Nang
+U02901,2025-12-06,TikTok Ads,Other
+U02902,2026-06-20,Organic,Ho Chi Minh
+U02903,2026-08-01,Facebook Ads,Ha Noi
+U02904,2026-02-18,Organic,Ha Noi
+U02905,2026-03-13,TikTok Ads,Ho Chi Minh
+U02906,2026-08-02,TikTok Ads,Ho Chi Minh
+U02907,2026-02-23,Facebook Ads,Da Nang
+U02908,2026-09-27,Organic,Ha Noi
+U02909,2025-03-27,Organic,Ha Noi
+U02910,2025-08-21,Google Ads,Ho Chi Minh
+U02911,2025-03-17,Organic,Ha Noi
+U02912,2025-03-02,Google Ads,Ho Chi Minh
+U02913,2025-11-12,Facebook Ads,Ho Chi Minh
+U02914,2025-06-01,Organic,Ha Noi
+U02915,2025-09-30,TikTok Ads,Ho Chi Minh
+U02916,2025-10-20,Facebook Ads,Other
+U02917,2026-02-20,Organic,Ha Noi
+U02918,2026-09-25,Referral,Ho Chi Minh
+U02919,2026-07-23,Organic,Ho Chi Minh
+U02920,2025-09-11,Facebook Ads,
+U02921,2025-08-06,Facebook Ads,Ho Chi Minh
+U02922,2026-05-31,Facebook Ads,Ho Chi Minh
+U02923,2025-03-24,Google Ads,Ha Noi
+U02924,2025-12-28,Organic,Ho Chi Minh
+U02925,2025-10-10,Referral,Ha Noi
+U02926,2025-05-03,TikTok Ads,Ha Noi
+U02927,2026-02-17,Referral,Ho Chi Minh
+U02928,2025-08-03,Google Ads,Da Nang
+U02929,2025-05-05,Referral,Ha Noi
+U02930,2026-03-13,TikTok Ads,Ha Noi
+U02931,2025-04-27,Facebook Ads,Ho Chi Minh
+U02932,2026-03-27,Facebook Ads,Ha Noi
+U02933,2025-04-19,TikTok Ads,Ho Chi Minh
+U02934,2025-10-18,Facebook Ads,Ha Noi
+U02935,2026-06-25,TikTok Ads,Ho Chi Minh
+U02936,2025-06-02,Organic,Other
+U02937,2026-05-29,Google Ads,Ho Chi Minh
+U02938,2026-04-28,Organic,Other
+U02939,2026-08-27,Referral,Other
+U02940,2025-04-23,Organic,Ha Noi
+U02941,2026-04-24,Organic,Ho Chi Minh
+U02942,2026-09-19,Google Ads,Ho Chi Minh
+U02943,2026-05-26,Google Ads,Other
+U02944,2025-05-06,TikTok Ads,Ha Noi
+U02945,2026-07-05,Referral,Ha Noi
+U02946,2025-03-13,Organic,Ho Chi Minh
+U02947,2026-01-29,Google Ads,Can Tho
+U02948,2025-11-29,Facebook Ads,Ho Chi Minh
+U02949,2025-12-22,Facebook Ads,Ho Chi Minh
+U02950,2025-12-14,Facebook Ads,Ho Chi Minh
+U02951,2025-01-22,Organic,Ha Noi
+U02952,2025-12-06,TikTok Ads,Can Tho
+U02953,2026-09-19,TikTok Ads,Da Nang
+U02954,2025-10-20,Organic,Ho Chi Minh
+U02955,2025-07-05,Referral,Ho Chi Minh
+U02956,2026-10-28,Facebook Ads,Da Nang
+U02957,2025-03-08,Organic,Ha Noi
+U02958,2025-11-22,TikTok Ads,Ho Chi Minh
+U02959,2025-12-09,Organic,Ho Chi Minh
+U02960,2025-11-16,Organic,Ha Noi
+U02961,2026-09-09,TikTok Ads,Other
+U02962,2025-10-10,Organic,Ha Noi
+U02963,2026-10-14,Organic,Ho Chi Minh
+U02964,2025-02-14,TikTok Ads,Da Nang
+U02965,2026-05-07,Organic,Ho Chi Minh
+U02966,2026-02-01,Google Ads,Can Tho
+U02967,2025-06-10,Google Ads,Ho Chi Minh
+U02968,2025-06-02,Organic,Ho Chi Minh
+U02969,2026-04-27,Facebook Ads,Ha Noi
+U02970,2026-03-03,Organic,Ho Chi Minh
+U02971,2026-02-13,TikTok Ads,Ho Chi Minh
+U02972,2025-02-04,Organic,Ha Noi
+U02973,2026-02-04,Referral,Da Nang
+U02974,2026-10-19,Organic,Can Tho
+U02975,2025-01-12,TikTok Ads,Ho Chi Minh
+U02976,2025-11-10,Organic,Ho Chi Minh
+U02977,2025-11-27,Organic,Ha Noi
+U02978,2026-08-23,Facebook Ads,Ha Noi
+U02979,2025-07-09,TikTok Ads,Ho Chi Minh
+U02980,2025-11-15,Referral,Can Tho
+U02981,2026-04-25,Organic,Other
+U02982,2025-02-10,Organic,Ho Chi Minh
+U02983,2026-06-20,Facebook Ads,Da Nang
+U02984,2026-07-05,Facebook Ads,Ha Noi
+U02985,2026-04-27,Google Ads,Ho Chi Minh
+U02986,2026-03-10,Google Ads,Ha Noi
+U02987,2026-05-16,Google Ads,Ho Chi Minh
+U02988,2026-06-07,Organic,Ho Chi Minh
+U02989,2026-08-28,Facebook Ads,Other
+U02990,2025-10-14,TikTok Ads,
+U02991,2025-11-02,Facebook Ads,Ho Chi Minh
+U02992,2026-03-03,TikTok Ads,Ha Noi
+U02993,2025-05-10,Organic,Other
+U02994,2026-07-27,Facebook Ads,Ha Noi
+U02995,2026-05-31,Google Ads,Other
+U02996,2026-02-27,Organic,Can Tho
+U02997,2025-07-21,Referral,Ho Chi Minh
+U02998,2025-08-21,Facebook Ads,Ha Noi
+U02999,2025-10-18,Organic,Ha Noi
+U03000,2026-03-20,Organic,Da Nang
+U03001,2026-06-05,Organic,Ho Chi Minh
+U03002,2026-03-26,Facebook Ads,Ho Chi Minh
+U03003,2026-09-15,Organic,Ho Chi Minh
+U03004,2026-10-05,TikTok Ads,Ha Noi
+U03005,2026-04-17,Google Ads,Da Nang
+U03006,2025-09-06,Facebook Ads,Da Nang
+U03007,2026-02-05,Organic,Ha Noi
+U03008,2025-10-12,Facebook Ads,Ho Chi Minh
+U03009,2026-02-25,Google Ads,Ho Chi Minh
+U03010,2026-06-28,TikTok Ads,Da Nang
+U03011,2025-09-05,Organic,Ha Noi
+U03012,2025-12-05,Facebook Ads,Da Nang
+U03013,2025-01-31,Facebook Ads,Ho Chi Minh
+U03014,2026-05-08,Facebook Ads,Ho Chi Minh
+U03015,2025-11-24,Organic,Other
+U03016,2025-11-04,Referral,Ho Chi Minh
+U03017,2025-12-23,Organic,Ho Chi Minh
+U03018,2025-05-25,Organic,Ha Noi
+U03019,2026-02-05,Organic,Ha Noi
+U03020,2026-05-14,TikTok Ads,Other
+U03021,2025-08-22,Facebook Ads,Other
+U03022,2025-03-29,Organic,
+U03023,2025-09-16,Facebook Ads,Ho Chi Minh
+U03024,2025-05-13,TikTok Ads,Ha Noi
+U03025,2025-09-08,Organic,Can Tho
+U03026,2026-02-24,Google Ads,Ha Noi
+U03027,2025-03-17,Facebook Ads,Other
+U03028,2026-05-15,Organic,Ha Noi
+U03029,2025-05-31,Referral,Ho Chi Minh
+U03030,2026-08-22,Google Ads,Ha Noi
+U03031,2026-05-06,Facebook Ads,Ha Noi
+U03032,2025-07-02,Google Ads,Ho Chi Minh
+U03033,2026-01-12,Facebook Ads,Ho Chi Minh
+U03034,2025-03-16,Facebook Ads,Da Nang
+U03035,2025-03-08,Google Ads,Ho Chi Minh
+U03036,2026-10-02,TikTok Ads,Ho Chi Minh
+U03037,2026-06-21,Organic,Ha Noi
+U03038,2025-04-14,TikTok Ads,Da Nang
+U03039,2025-07-09,Facebook Ads,Ha Noi
+U03040,2025-05-13,Organic,Other
+U03041,2025-09-22,Referral,Other
+U03042,2025-07-14,Facebook Ads,Ha Noi
+U03043,2025-08-08,TikTok Ads,Ho Chi Minh
+U03044,2025-12-21,TikTok Ads,Da Nang
+U03045,2025-05-07,TikTok Ads,Ho Chi Minh
+U03046,2026-08-14,Organic,Can Tho
+U03047,2026-05-02,Referral,Ha Noi
+U03048,2026-05-24,TikTok Ads,Ho Chi Minh
+U03049,2025-04-24,TikTok Ads,
+U03050,2026-04-19,Facebook Ads,Ha Noi
+U03051,2026-07-14,Organic,Other
+U03052,2025-04-28,Organic,Ho Chi Minh
+U03053,2026-05-18,Facebook Ads,Other
+U03054,2025-08-28,Organic,Ho Chi Minh
+U03055,2026-06-11,TikTok Ads,Da Nang
+U03056,2025-11-17,Google Ads,Other
+U03057,2026-06-21,Facebook Ads,Ho Chi Minh
+U03058,2025-04-09,Facebook Ads,Ho Chi Minh
+U03059,2025-09-18,TikTok Ads,Da Nang
+U03060,2025-07-02,Organic,Can Tho
+U03061,2025-06-16,Referral,Ho Chi Minh
+U03062,2025-07-26,Facebook Ads,Ha Noi
+U03063,2025-09-13,Organic,Da Nang
+U03064,2025-03-27,Organic,Ho Chi Minh
+U03065,2026-04-19,Referral,Ha Noi
+U03066,2026-01-04,Organic,Ha Noi
+U03067,2026-07-09,TikTok Ads,Ho Chi Minh
+U03068,2026-04-17,Organic,Can Tho
+U03069,2025-04-10,Organic,Ho Chi Minh
+U03070,2025-02-16,Google Ads,Other
+U03071,2025-10-10,Organic,Ha Noi
+U03072,2025-11-18,Organic,Ha Noi
+U03073,2025-06-10,Facebook Ads,Ha Noi
+U03074,2026-06-08,Google Ads,Ho Chi Minh
+U03075,2026-01-25,Facebook Ads,Da Nang
+U03076,2026-05-16,Organic,Ha Noi
+U03077,2025-03-14,Referral,Da Nang
+U03078,2026-06-30,TikTok Ads,Ha Noi
+U03079,2025-05-18,Google Ads,Ho Chi Minh
+U03080,2025-10-27,TikTok Ads,Ho Chi Minh
+U03081,2025-10-21,TikTok Ads,Da Nang
+U03082,2026-07-03,Facebook Ads,Ho Chi Minh
+U03083,2025-07-05,Facebook Ads,Ha Noi
+U03084,2025-06-11,TikTok Ads,Ha Noi
+U03085,2025-08-16,TikTok Ads,Ha Noi
+U03086,2025-08-30,Referral,Ha Noi
+U03087,2025-05-02,TikTok Ads,Ha Noi
+U03088,2025-04-28,Organic,Other
+U03089,2025-06-04,Facebook Ads,Ho Chi Minh
+U03090,2025-11-09,TikTok Ads,
+U03091,2025-08-18,Facebook Ads,Ho Chi Minh
+U03092,2025-09-20,Google Ads,Da Nang
+U03093,2026-04-27,TikTok Ads,Ha Noi
+U03094,2025-06-11,Organic,Ha Noi
+U03095,2026-09-01,TikTok Ads,Da Nang
+U03096,2026-05-18,TikTok Ads,Ha Noi
+U03097,2025-04-27,Google Ads,Ho Chi Minh
+U03098,2025-07-29,Facebook Ads,Ha Noi
+U03099,2025-05-03,TikTok Ads,Ho Chi Minh
+U03100,2025-07-02,Facebook Ads,Can Tho
+U03101,2025-09-02,Facebook Ads,Da Nang
+U03102,2025-03-29,Organic,Da Nang
+U03103,2025-01-10,Google Ads,Can Tho
+U03104,2025-10-21,Google Ads,Da Nang
+U03105,2026-04-14,Facebook Ads,Ha Noi
+U03106,2025-07-22,TikTok Ads,Ho Chi Minh
+U03107,2026-07-30,Organic,Ho Chi Minh
+U03108,2025-09-05,TikTok Ads,Other
+U03109,2026-08-26,Facebook Ads,Other
+U03110,2025-06-07,TikTok Ads,Da Nang
+U03111,2025-12-27,Organic,Ho Chi Minh
+U03112,2026-05-26,TikTok Ads,Ho Chi Minh
+U03113,2025-02-09,Organic,Can Tho
+U03114,2026-09-15,TikTok Ads,Ho Chi Minh
+U03115,2025-09-02,TikTok Ads,Ha Noi
+U03116,2025-11-30,Organic,Ho Chi Minh
+U03117,2026-02-25,Facebook Ads,Ho Chi Minh
+U03118,2026-03-07,Google Ads,Ha Noi
+U03119,2025-01-16,TikTok Ads,Other
+U03120,2026-08-04,Organic,Da Nang
+U03121,2026-02-22,Facebook Ads,
+U03122,2026-10-31,Facebook Ads,Ha Noi
+U03123,2025-11-12,TikTok Ads,Other
+U03124,2026-02-15,TikTok Ads,Ha Noi
+U03125,2025-10-23,Organic,Ha Noi
+U03126,2026-08-19,TikTok Ads,Ha Noi
+U03127,2026-07-11,TikTok Ads,Ho Chi Minh
+U03128,2026-08-31,TikTok Ads,Ho Chi Minh
+U03129,2025-12-04,Organic,Can Tho
+U03130,2026-06-14,Facebook Ads,Ha Noi
+U03131,2025-08-29,Facebook Ads,Ho Chi Minh
+U03132,2025-11-05,Organic,Ho Chi Minh
+U03133,2026-05-24,Facebook Ads,Other
+U03134,2025-02-24,Organic,Ha Noi
+U03135,2026-04-21,Organic,Ha Noi
+U03136,2025-01-11,TikTok Ads,Ho Chi Minh
+U03137,2026-01-24,Organic,Other
+U03138,2025-11-16,TikTok Ads,Can Tho
+U03139,2025-11-10,Organic,Ha Noi
+U03140,2025-11-27,TikTok Ads,Ho Chi Minh
+U03141,2025-11-26,Facebook Ads,Ha Noi
+U03142,2025-09-30,Google Ads,Can Tho
+U03143,2025-10-29,Google Ads,Da Nang
+U03144,2026-01-16,Facebook Ads,Other
+U03145,2026-05-26,TikTok Ads,Ha Noi
+U03146,2026-01-05,Organic,Ho Chi Minh
+U03147,2026-03-06,TikTok Ads,Ha Noi
+U03148,2026-07-14,Organic,Da Nang
+U03149,2026-10-24,Facebook Ads,Ho Chi Minh
+U03150,2025-03-14,Organic,Ho Chi Minh
+U03151,2026-04-22,Google Ads,Da Nang
+U03152,2025-05-31,Facebook Ads,Ha Noi
+U03153,2025-05-12,TikTok Ads,Da Nang
+U03154,2026-06-15,Facebook Ads,Ho Chi Minh
+U03155,2025-02-15,Organic,Ho Chi Minh
+U03156,2026-07-22,Organic,Ho Chi Minh
+U03157,2026-05-31,Google Ads,Ha Noi
+U03158,2026-10-28,Google Ads,Da Nang
+U03159,2026-03-23,Organic,Ha Noi
+U03160,2026-08-07,TikTok Ads,Ha Noi
+U03161,2025-03-21,Facebook Ads,Ho Chi Minh
+U03162,2026-08-19,Organic,Da Nang
+U03163,2025-04-18,Facebook Ads,Other
+U03164,2025-07-30,Organic,Da Nang
+U03165,2025-03-27,Organic,Ho Chi Minh
+U03166,2025-09-26,TikTok Ads,Ha Noi
+U03167,2026-05-17,Organic,Ho Chi Minh
+U03168,2025-06-29,Google Ads,Ho Chi Minh
+U03169,2026-07-05,TikTok Ads,Ho Chi Minh
+U03170,2026-02-10,Google Ads,Ho Chi Minh
+U03171,2026-02-25,TikTok Ads,
+U03172,2026-09-21,Google Ads,Da Nang
+U03173,2025-10-16,Facebook Ads,Ho Chi Minh
+U03174,2025-08-19,Facebook Ads,Da Nang
+U03175,2026-10-28,Facebook Ads,Other
+U03176,2026-01-08,Google Ads,Ha Noi
+U03177,2026-02-16,Organic,Ha Noi
+U03178,2025-07-18,TikTok Ads,Da Nang
+U03179,2025-05-25,TikTok Ads,Ho Chi Minh
+U03180,2025-04-24,Facebook Ads,Ha Noi
+U03181,2025-05-30,Google Ads,Ha Noi
+U03182,2025-05-11,Facebook Ads,Can Tho
+U03183,2026-05-15,Organic,Da Nang
+U03184,2025-02-08,TikTok Ads,Can Tho
+U03185,2026-02-26,Facebook Ads,Ha Noi
+U03186,2026-09-28,Organic,Ha Noi
+U03187,2026-05-28,Organic,Can Tho
+U03188,2025-09-27,Organic,Can Tho
+U03189,2025-02-09,TikTok Ads,Ha Noi
+U03190,2026-07-13,Google Ads,Other
+U03191,2025-01-03,Facebook Ads,
+U03192,2026-04-01,Organic,Ha Noi
+U03193,2026-03-25,Facebook Ads,Ho Chi Minh
+U03194,2025-05-09,Google Ads,Ho Chi Minh
+U03195,2026-05-10,TikTok Ads,Da Nang
+U03196,2025-04-28,Organic,Ho Chi Minh
+U03197,2025-05-31,Organic,Ha Noi
+U03198,2026-06-28,Google Ads,Ha Noi
+U03199,2026-10-18,Google Ads,Can Tho
+U03200,2025-06-27,Organic,Can Tho
+U03201,2026-09-09,Google Ads,Da Nang
+U03202,2026-09-03,Organic,Ho Chi Minh
+U03203,2026-05-30,Organic,Ho Chi Minh
+U03204,2025-04-04,TikTok Ads,
+U03205,2025-07-20,Facebook Ads,Ho Chi Minh
+U03206,2026-03-30,Facebook Ads,Ha Noi
+U03207,2026-10-31,Google Ads,Other
+U03208,2026-06-29,Google Ads,Ha Noi
+U03209,2025-10-09,Organic,Ha Noi
+U03210,2025-06-07,TikTok Ads,Ha Noi
+U03211,2026-10-05,Google Ads,Can Tho
+U03212,2025-07-04,TikTok Ads,Ha Noi
+U03213,2025-08-17,Referral,Ha Noi
+U03214,2026-10-08,TikTok Ads,Ho Chi Minh
+U03215,2026-01-11,Organic,Ha Noi
+U03216,2025-06-27,Organic,Ho Chi Minh
+U03217,2025-01-04,Google Ads,Ha Noi
+U03218,2025-10-15,Referral,Da Nang
+U03219,2026-10-22,Organic,Ho Chi Minh
+U03220,2025-10-17,Organic,Ha Noi
+U03221,2026-04-13,TikTok Ads,Ho Chi Minh
+U03222,2025-06-19,Organic,Ho Chi Minh
+U03223,2026-06-03,Organic,Ho Chi Minh
+U03224,2026-06-04,Google Ads,Ho Chi Minh
+U03225,2026-02-11,Google Ads,Other
+U03226,2026-06-01,Google Ads,Other
+U03227,2026-01-23,TikTok Ads,Da Nang
+U03228,2025-09-11,Facebook Ads,Ha Noi
+U03229,2026-05-09,Google Ads,Da Nang
+U03230,2026-07-13,Organic,Can Tho
+U03231,2026-07-17,Organic,Ha Noi
+U03232,2025-05-23,Google Ads,Ho Chi Minh
+U03233,2026-03-29,TikTok Ads,Da Nang
+U03234,2025-01-03,Google Ads,Other
+U03235,2026-01-18,Organic,Ho Chi Minh
+U03236,2026-01-18,Referral,Ha Noi
+U03237,2025-09-01,TikTok Ads,Ho Chi Minh
+U03238,2026-10-28,TikTok Ads,Ho Chi Minh
+U03239,2026-08-14,Google Ads,Da Nang
+U03240,2025-01-26,Facebook Ads,Ho Chi Minh
+U03241,2025-05-20,TikTok Ads,Other
+U03242,2025-05-20,TikTok Ads,Da Nang
+U03243,2026-08-24,Google Ads,Ho Chi Minh
+U03244,2025-12-14,Google Ads,Da Nang
+U03245,2026-05-03,TikTok Ads,Da Nang
+U03246,2026-06-26,Organic,Ha Noi
+U03247,2026-05-29,Organic,Ha Noi
+U03248,2025-03-01,Referral,Can Tho
+U03249,2025-04-04,Referral,Ha Noi
+U03250,2025-09-22,Referral,Ho Chi Minh
+U03251,2025-08-15,Organic,Ho Chi Minh
+U03252,2026-05-15,Facebook Ads,Ho Chi Minh
+U03253,2025-04-15,TikTok Ads,Ha Noi
+U03254,2025-09-06,TikTok Ads,Ho Chi Minh
+U03255,2025-06-08,Organic,Ha Noi
+U03256,2025-05-07,TikTok Ads,Ha Noi
+U03257,2025-04-26,Organic,Can Tho
+U03258,2025-05-11,Facebook Ads,Ha Noi
+U03259,2026-01-13,Organic,Other
+U03260,2025-10-02,Organic,Other
+U03261,2025-10-19,Organic,Ho Chi Minh
+U03262,2025-11-17,Google Ads,Ha Noi
+U03263,2026-05-11,TikTok Ads,Ho Chi Minh
+U03264,2026-07-31,Referral,Can Tho
+U03265,2025-12-19,Facebook Ads,Ha Noi
+U03266,2026-03-06,Facebook Ads,Ho Chi Minh
+U03267,2026-05-10,Facebook Ads,Ho Chi Minh
+U03268,2026-04-07,TikTok Ads,Ha Noi
+U03269,2025-03-31,Facebook Ads,Da Nang
+U03270,2026-10-20,TikTok Ads,Da Nang
+U03271,2025-04-21,Google Ads,Ho Chi Minh
+U03272,2025-10-03,Google Ads,Ho Chi Minh
+U03273,2026-03-13,Organic,Ha Noi
+U03274,2025-09-27,Facebook Ads,Ha Noi
+U03275,2025-06-12,Organic,Ho Chi Minh
+U03276,2026-09-10,Organic,Ho Chi Minh
+U03277,2025-02-17,TikTok Ads,Can Tho
+U03278,2025-06-14,Facebook Ads,Ha Noi
+U03279,2026-10-27,TikTok Ads,Da Nang
+U03280,2026-05-04,Organic,Ha Noi
+U03281,2025-02-28,Referral,Ha Noi
+U03282,2026-05-20,Referral,Ha Noi
+U03283,2026-10-11,Facebook Ads,Ho Chi Minh
+U03284,2025-03-07,Google Ads,Ho Chi Minh
+U03285,2025-10-05,Organic,Other
+U03286,2025-11-10,TikTok Ads,Can Tho
+U03287,2025-03-29,Google Ads,Da Nang
+U03288,2025-05-15,Google Ads,Ho Chi Minh
+U03289,2025-04-27,Google Ads,Ho Chi Minh
+U03290,2025-05-05,Facebook Ads,Ho Chi Minh
+U03291,2025-09-27,Google Ads,Other
+U03292,2025-11-07,TikTok Ads,Da Nang
+U03293,2025-06-09,Organic,Ha Noi
+U03294,2025-07-13,Organic,Other
+U03295,2025-05-09,Google Ads,Ho Chi Minh
+U03296,2026-06-17,TikTok Ads,Ha Noi
+U03297,2025-05-22,Facebook Ads,Ho Chi Minh
+U03298,2026-08-31,Google Ads,Ho Chi Minh
+U03299,2025-12-27,TikTok Ads,Other
+U03300,2026-06-22,Facebook Ads,Can Tho
+U03301,2026-03-02,Facebook Ads,Ho Chi Minh
+U03302,2025-06-27,TikTok Ads,Ho Chi Minh
+U03303,2026-02-07,TikTok Ads,Ha Noi
+U03304,2025-07-03,TikTok Ads,Ho Chi Minh
+U03305,2025-03-21,Facebook Ads,Ha Noi
+U03306,2025-06-20,TikTok Ads,Ha Noi
+U03307,2025-07-04,TikTok Ads,Ho Chi Minh
+U03308,2025-04-01,Google Ads,Ho Chi Minh
+U03309,2025-01-16,Organic,Ho Chi Minh
+U03310,2026-09-24,TikTok Ads,Other
+U03311,2025-12-10,Facebook Ads,Ho Chi Minh
+U03312,2025-09-26,Organic,Ha Noi
+U03313,2026-09-15,TikTok Ads,Ho Chi Minh
+U03314,2025-05-31,TikTok Ads,Da Nang
+U03315,2025-09-27,Facebook Ads,Ho Chi Minh
+U03316,2026-07-21,Google Ads,Ho Chi Minh
+U03317,2026-02-27,Facebook Ads,Da Nang
+U03318,2025-09-25,Organic,Da Nang
+U03319,2025-06-21,Facebook Ads,Ho Chi Minh
+U03320,2025-01-24,Facebook Ads,Ho Chi Minh
+U03321,2025-02-26,TikTok Ads,Other
+U03322,2025-04-19,Google Ads,Ho Chi Minh
+U03323,2026-06-11,TikTok Ads,Ho Chi Minh
+U03324,2026-03-04,Organic,
+U03325,2025-10-17,Facebook Ads,Ho Chi Minh
+U03326,2026-06-08,Organic,Ha Noi
+U03327,2025-04-18,TikTok Ads,Ha Noi
+U03328,2025-05-22,Organic,Ha Noi
+U03329,2025-09-20,Facebook Ads,Ha Noi
+U03330,2026-09-06,Google Ads,Ha Noi
+U03331,2026-02-15,TikTok Ads,Da Nang
+U03332,2026-07-24,Organic,Ho Chi Minh
+U03333,2025-06-16,Facebook Ads,Ho Chi Minh
+U03334,2026-07-22,TikTok Ads,Ha Noi
+U03335,2025-02-18,Facebook Ads,Ho Chi Minh
+U03336,2025-06-02,Organic,Ho Chi Minh
+U03337,2025-12-16,Google Ads,Ho Chi Minh
+U03338,2025-02-03,Facebook Ads,Da Nang
+U03339,2026-07-29,Facebook Ads,Ho Chi Minh
+U03340,2026-08-04,Organic,Da Nang
+U03341,2025-12-29,Facebook Ads,Da Nang
+U03342,2025-07-24,Facebook Ads,Ha Noi
+U03343,2025-03-08,Organic,Ho Chi Minh
+U03344,2026-02-19,TikTok Ads,Da Nang
+U03345,2025-12-26,Facebook Ads,Ho Chi Minh
+U03346,2026-05-24,Google Ads,Other
+U03347,2026-02-08,Referral,Da Nang
+U03348,2025-03-27,Organic,Ho Chi Minh
+U03349,2025-03-23,Organic,Da Nang
+U03350,2026-06-07,Google Ads,Ha Noi
+U03351,2025-04-17,Referral,Ha Noi
+U03352,2026-09-20,Google Ads,Ha Noi
+U03353,2025-03-12,Organic,Ha Noi
+U03354,2026-05-03,Organic,Da Nang
+U03355,2026-10-15,Organic,Can Tho
+U03356,2025-10-23,Google Ads,Ho Chi Minh
+U03357,2025-02-07,TikTok Ads,Ha Noi
+U03358,2026-08-10,Facebook Ads,Ha Noi
+U03359,2025-05-06,TikTok Ads,Ha Noi
+U03360,2025-12-19,Organic,Ha Noi
+U03361,2026-10-21,TikTok Ads,Ho Chi Minh
+U03362,2026-05-14,Organic,Da Nang
+U03363,2025-01-31,TikTok Ads,Ho Chi Minh
+U03364,2026-07-03,TikTok Ads,Ho Chi Minh
+U03365,2025-04-18,TikTok Ads,Ha Noi
+U03366,2026-05-17,Facebook Ads,Ho Chi Minh
+U03367,2026-02-20,Google Ads,Ho Chi Minh
+U03368,2025-07-12,TikTok Ads,Ho Chi Minh
+U03369,2025-10-11,Organic,Ha Noi
+U03370,2025-03-20,Organic,Other
+U03371,2026-10-23,TikTok Ads,Ha Noi
+U03372,2025-06-09,Organic,Ho Chi Minh
+U03373,2025-07-26,Organic,Da Nang
+U03374,2025-12-03,Organic,Ho Chi Minh
+U03375,2026-03-26,Organic,
+U03376,2025-12-05,Facebook Ads,Ha Noi
+U03377,2025-12-04,TikTok Ads,Ho Chi Minh
+U03378,2026-01-25,Organic,Ha Noi
+U03379,2026-07-28,TikTok Ads,Ho Chi Minh
+U03380,2025-09-22,Organic,Da Nang
+U03381,2026-07-11,Facebook Ads,Ho Chi Minh
+U03382,2026-06-11,Organic,Can Tho
+U03383,2026-10-05,Google Ads,Da Nang
+U03384,2026-09-03,Referral,Can Tho
+U03385,2026-06-18,Facebook Ads,Can Tho
+U03386,2025-06-15,Organic,Ho Chi Minh
+U03387,2026-06-03,Organic,Ha Noi
+U03388,2026-05-08,Organic,Can Tho
+U03389,2025-07-13,Google Ads,Ho Chi Minh
+U03390,2026-03-30,Organic,Ho Chi Minh
+U03391,2025-06-19,Referral,Ho Chi Minh
+U03392,2025-12-16,TikTok Ads,Ho Chi Minh
+U03393,2026-06-18,Facebook Ads,Can Tho
+U03394,2025-05-07,Google Ads,Ha Noi
+U03395,2025-08-14,Organic,Ha Noi
+U03396,2026-06-17,Google Ads,Other
+U03397,2025-10-31,Organic,Ho Chi Minh
+U03398,2026-10-05,Google Ads,Da Nang
+U03399,2025-01-06,Facebook Ads,Ho Chi Minh
+U03400,2026-04-28,Organic,Ho Chi Minh
+U03401,2026-06-29,Google Ads,Ho Chi Minh
+U03402,2026-09-07,Organic,Ho Chi Minh
+U03403,2025-04-15,Organic,Ho Chi Minh
+U03404,2026-10-21,Google Ads,Ha Noi
+U03405,2025-09-20,Facebook Ads,Ho Chi Minh
+U03406,2025-08-24,Google Ads,Ho Chi Minh
+U03407,2025-08-26,TikTok Ads,Ha Noi
+U03408,2026-03-03,TikTok Ads,
+U03409,2026-03-18,Organic,Da Nang
+U03410,2025-11-14,Organic,Other
+U03411,2025-02-17,Referral,Da Nang
+U03412,2026-10-23,Organic,Ha Noi
+U03413,2025-05-29,Facebook Ads,Ha Noi
+U03414,2025-03-04,Organic,Ha Noi
+U03415,2026-02-04,Organic,Other
+U03416,2025-10-03,TikTok Ads,Other
+U03417,2026-02-16,Google Ads,Ha Noi
+U03418,2026-08-09,Google Ads,Ha Noi
+U03419,2025-03-07,Google Ads,Da Nang
+U03420,2025-07-10,Organic,Ho Chi Minh
+U03421,2025-12-12,Facebook Ads,Ha Noi
+U03422,2026-06-12,Organic,Ha Noi
+U03423,2026-02-06,TikTok Ads,Da Nang
+U03424,2025-09-14,Facebook Ads,Ho Chi Minh
+U03425,2026-02-13,TikTok Ads,Ho Chi Minh
+U03426,2026-10-18,Organic,
+U03427,2025-11-18,Google Ads,Ha Noi
+U03428,2026-08-15,Google Ads,Other
+U03429,2026-06-06,Google Ads,Can Tho
+U03430,2025-07-21,Organic,Ho Chi Minh
+U03431,2025-06-16,Referral,Ho Chi Minh
+U03432,2026-05-31,Organic,Da Nang
+U03433,2025-05-19,Facebook Ads,Da Nang
+U03434,2025-08-14,Organic,Ha Noi
+U03435,2025-06-07,Organic,Ho Chi Minh
+U03436,2026-02-10,TikTok Ads,Ho Chi Minh
+U03437,2025-07-16,Organic,Da Nang
+U03438,2026-03-17,Facebook Ads,Ha Noi
+U03439,2026-09-18,TikTok Ads,Ho Chi Minh
+U03440,2026-07-09,Google Ads,Other
+U03441,2026-09-27,TikTok Ads,Ha Noi
+U03442,2025-01-17,TikTok Ads,Other
+U03443,2025-11-01,Organic,Ha Noi
+U03444,2025-05-28,Google Ads,Ha Noi
+U03445,2026-09-07,Organic,Other
+U03446,2026-04-22,Organic,Other
+U03447,2025-08-03,Organic,Other
+U03448,2026-01-12,TikTok Ads,Da Nang
+U03449,2026-02-10,Facebook Ads,Ha Noi
+U03450,2025-11-28,TikTok Ads,Ho Chi Minh
+U03451,2025-11-14,Facebook Ads,Ho Chi Minh
+U03452,2025-02-06,Facebook Ads,Other
+U03453,2025-10-30,Facebook Ads,Ho Chi Minh
+U03454,2025-08-21,Organic,Da Nang
+U03455,2026-07-02,Facebook Ads,Other
+U03456,2026-08-02,TikTok Ads,Other
+U03457,2026-05-18,Facebook Ads,Other
+U03458,2025-01-21,Organic,Ha Noi
+U03459,2026-07-17,TikTok Ads,Ha Noi
+U03460,2025-09-23,Facebook Ads,Other
+U03461,2025-10-06,Organic,Ho Chi Minh
+U03462,2026-09-25,Organic,Ho Chi Minh
+U03463,2026-08-04,Facebook Ads,Other
+U03464,2025-02-04,Facebook Ads,Ha Noi
+U03465,2025-08-29,TikTok Ads,
+U03466,2026-05-17,Organic,Ho Chi Minh
+U03467,2025-12-27,Google Ads,Ha Noi
+U03468,2025-06-22,Organic,Other
+U03469,2025-12-18,TikTok Ads,Ha Noi
+U03470,2026-08-03,Google Ads,Ho Chi Minh
+U03471,2025-05-30,Facebook Ads,Ha Noi
+U03472,2026-05-15,Organic,Can Tho
+U03473,2026-05-07,Facebook Ads,Other
+U03474,2026-08-16,Referral,Ho Chi Minh
+U03475,2025-07-19,Referral,Ha Noi
+U03476,2025-05-25,Organic,Ho Chi Minh
+U03477,2026-01-02,TikTok Ads,Ha Noi
+U03478,2025-12-22,Facebook Ads,Ho Chi Minh
+U03479,2025-10-01,Organic,Ha Noi
+U03480,2026-06-06,TikTok Ads,Ha Noi
+U03481,2026-06-19,Facebook Ads,Ho Chi Minh
+U03482,2025-06-14,Facebook Ads,Ho Chi Minh
+U03483,2026-06-17,Google Ads,Ho Chi Minh
+U03484,2025-06-04,Facebook Ads,Ho Chi Minh
+U03485,2025-09-30,TikTok Ads,Da Nang
+U03486,2025-01-19,Facebook Ads,Ho Chi Minh
+U03487,2025-08-16,Organic,Ho Chi Minh
+U03488,2026-10-04,Facebook Ads,Other
+U03489,2025-10-24,Referral,Ho Chi Minh
+U03490,2026-04-21,Facebook Ads,Can Tho
+U03491,2025-03-14,Organic,Ha Noi
+U03492,2026-03-02,TikTok Ads,Da Nang
+U03493,2025-09-06,Referral,Ha Noi
+U03494,2026-05-13,Google Ads,Ho Chi Minh
+U03495,2026-09-13,TikTok Ads,
+U03496,2025-12-22,Facebook Ads,Can Tho
+U03497,2025-03-10,TikTok Ads,Ho Chi Minh
+U03498,2025-11-15,Google Ads,Da Nang
+U03499,2025-03-24,Google Ads,Ha Noi
+U03500,2025-10-28,Google Ads,Other
+U03501,2025-02-10,Facebook Ads,Da Nang
+U03502,2026-03-05,Organic,Ho Chi Minh
+U03503,2025-07-27,TikTok Ads,Can Tho
+U03504,2025-05-15,Organic,Other
+U03505,2025-01-12,Organic,Da Nang
+U03506,2026-08-18,Facebook Ads,Ho Chi Minh
+U03507,2026-07-15,TikTok Ads,Da Nang
+U03508,2026-06-28,Google Ads,Ha Noi
+U03509,2025-02-08,Google Ads,Ho Chi Minh
+U03510,2025-08-22,Google Ads,Can Tho
+U03511,2026-10-12,TikTok Ads,Ha Noi
+U03512,2026-01-23,TikTok Ads,Can Tho
+U03513,2025-03-27,Organic,Ha Noi
+U03514,2025-04-05,TikTok Ads,Ho Chi Minh
+U03515,2025-06-26,Organic,Other
+U03516,2026-10-13,Organic,Ha Noi
+U03517,2025-04-24,Organic,Ha Noi
+U03518,2026-08-28,Google Ads,Ho Chi Minh
+U03519,2026-03-30,TikTok Ads,Ho Chi Minh
+U03520,2026-09-09,Referral,Ha Noi
+U03521,2026-07-07,Referral,Ha Noi
+U03522,2025-08-11,Google Ads,Other
+U03523,2026-07-08,Organic,Other
+U03524,2025-04-24,Google Ads,Da Nang
+U03525,2025-07-14,Google Ads,Ho Chi Minh
+U03526,2025-05-22,Google Ads,Da Nang
+U03527,2025-03-31,Organic,Ho Chi Minh
+U03528,2025-03-02,Organic,Can Tho
+U03529,2025-05-06,Referral,Ha Noi
+U03530,2025-03-22,Organic,Other
+U03531,2025-09-12,Facebook Ads,Ho Chi Minh
+U03532,2025-02-17,Facebook Ads,Ho Chi Minh
+U03533,2025-02-10,Organic,Other
+U03534,2026-10-25,Organic,Ha Noi
+U03535,2025-02-28,Referral,Can Tho
+U03536,2025-02-19,Google Ads,Other
+U03537,2025-01-21,Google Ads,Ha Noi
+U03538,2025-03-30,Organic,Ha Noi
+U03539,2025-12-20,Organic,Ha Noi
+U03540,2026-07-08,Facebook Ads,Can Tho
+U03541,2026-05-07,Facebook Ads,Other
+U03542,2026-01-24,Organic,Ho Chi Minh
+U03543,2025-02-26,Google Ads,Da Nang
+U03544,2026-06-03,Referral,Ho Chi Minh
+U03545,2025-01-25,Facebook Ads,Ha Noi
+U03546,2026-02-27,Facebook Ads,Da Nang
+U03547,2025-10-01,Facebook Ads,Can Tho
+U03548,2026-08-14,Organic,Ha Noi
+U03549,2025-07-25,Organic,Ho Chi Minh
+U03550,2026-03-04,Facebook Ads,Ho Chi Minh
+U03551,2025-10-22,Facebook Ads,Ho Chi Minh
+U03552,2025-12-16,Facebook Ads,Ho Chi Minh
+U03553,2026-09-21,Google Ads,Can Tho
+U03554,2026-04-22,Organic,Ho Chi Minh
+U03555,2025-10-05,Organic,Ho Chi Minh
+U03556,2025-10-27,Organic,Da Nang
+U03557,2026-04-17,Organic,Ho Chi Minh
+U03558,2025-08-20,TikTok Ads,Ho Chi Minh
+U03559,2025-04-23,Google Ads,Other
+U03560,2025-11-09,Google Ads,Ho Chi Minh
+U03561,2025-02-15,TikTok Ads,Ho Chi Minh
+U03562,2025-04-24,Facebook Ads,Ha Noi
+U03563,2025-10-09,Organic,Ho Chi Minh
+U03564,2026-06-17,Facebook Ads,Ho Chi Minh
+U03565,2026-06-07,Facebook Ads,Ho Chi Minh
+U03566,2025-06-24,Google Ads,Ho Chi Minh
+U03567,2025-10-10,Facebook Ads,Can Tho
+U03568,2025-04-13,Organic,Ha Noi
+U03569,2026-05-21,Organic,Ho Chi Minh
+U03570,2025-06-14,Organic,Ho Chi Minh
+U03571,2026-06-19,Google Ads,Other
+U03572,2026-07-18,Organic,
+U03573,2026-04-06,Organic,Can Tho
+U03574,2025-08-09,Organic,Ho Chi Minh
+U03575,2026-09-30,Google Ads,Other
+U03576,2026-04-04,Facebook Ads,Ho Chi Minh
+U03577,2026-03-09,TikTok Ads,Ho Chi Minh
+U03578,2026-07-27,Facebook Ads,Ha Noi
+U03579,2026-08-13,Organic,Ho Chi Minh
+U03580,2025-02-22,Google Ads,Da Nang
+U03581,2026-08-13,Organic,Ha Noi
+U03582,2026-05-27,Organic,Ha Noi
+U03583,2025-05-19,TikTok Ads,Ho Chi Minh
+U03584,2025-07-25,Organic,Da Nang
+U03585,2026-05-19,Organic,Ho Chi Minh
+U03586,2025-05-25,Google Ads,Other
+U03587,2025-10-30,Facebook Ads,Da Nang
+U03588,2026-04-06,Organic,Ha Noi
+U03589,2026-03-12,Facebook Ads,Can Tho
+U03590,2026-09-01,TikTok Ads,Ha Noi
+U03591,2025-03-16,Organic,Ha Noi
+U03592,2025-07-17,Organic,Ho Chi Minh
+U03593,2026-10-21,TikTok Ads,Ha Noi
+U03594,2026-01-16,TikTok Ads,Ho Chi Minh
+U03595,2025-06-16,Referral,Ho Chi Minh
+U03596,2025-07-13,Facebook Ads,Da Nang
+U03597,2025-08-15,Organic,Ho Chi Minh
+U03598,2026-01-06,Facebook Ads,Ha Noi
+U03599,2025-07-10,TikTok Ads,Ho Chi Minh
+U03600,2026-02-21,Organic,Ha Noi
+U03601,2025-10-25,TikTok Ads,Can Tho
+U03602,2026-02-13,Organic,Ho Chi Minh
+U03603,2025-04-14,Google Ads,Ha Noi
+U03604,2026-02-22,Google Ads,Ha Noi
+U03605,2026-09-11,Facebook Ads,Can Tho
+U03606,2025-04-01,Referral,Ho Chi Minh
+U03607,2025-08-08,Referral,Da Nang
+U03608,2026-04-09,Organic,Ha Noi
+U03609,2026-02-18,Facebook Ads,Ha Noi
+U03610,2026-03-28,TikTok Ads,Ho Chi Minh
+U03611,2026-01-10,Organic,Ho Chi Minh
+U03612,2026-04-02,Facebook Ads,Ha Noi
+U03613,2026-02-12,Organic,Ho Chi Minh
+U03614,2025-02-19,Referral,Ha Noi
+U03615,2026-05-18,Facebook Ads,Ha Noi
+U03616,2025-10-26,TikTok Ads,Ha Noi
+U03617,2025-02-04,Facebook Ads,Ho Chi Minh
+U03618,2025-10-01,Organic,Ho Chi Minh
+U03619,2025-10-19,Google Ads,Ha Noi
+U03620,2025-02-28,Organic,Ha Noi
+U03621,2026-10-29,Organic,Other
+U03622,2025-05-29,Facebook Ads,Ha Noi
+U03623,2025-08-10,TikTok Ads,Ha Noi
+U03624,2025-10-23,Facebook Ads,Ho Chi Minh
+U03625,2026-07-11,Organic,Other
+U03626,2026-05-13,Facebook Ads,Ho Chi Minh
+U03627,2026-05-31,Organic,Ho Chi Minh
+U03628,2025-06-08,Organic,Ho Chi Minh
+U03629,2026-07-20,Facebook Ads,Ho Chi Minh
+U03630,2026-07-10,Organic,Da Nang
+U03631,2025-11-07,Organic,Ho Chi Minh
+U03632,2026-01-01,TikTok Ads,Ho Chi Minh
+U03633,2025-01-25,TikTok Ads,Ho Chi Minh
+U03634,2026-05-24,Organic,Other
+U03635,2026-10-05,Facebook Ads,
+U03636,2025-11-13,Organic,Other
+U03637,2025-12-28,Referral,Can Tho
+U03638,2025-11-30,Organic,Other
+U03639,2025-02-25,Organic,Ha Noi
+U03640,2026-02-19,Facebook Ads,Ho Chi Minh
+U03641,2026-04-28,Organic,Ho Chi Minh
+U03642,2026-09-13,Organic,Ho Chi Minh
+U03643,2026-09-15,Organic,Da Nang
+U03644,2025-11-26,TikTok Ads,Ho Chi Minh
+U03645,2026-10-04,TikTok Ads,Ho Chi Minh
+U03646,2025-12-20,TikTok Ads,Ha Noi
+U03647,2026-03-06,Google Ads,Ho Chi Minh
+U03648,2026-02-07,Facebook Ads,Ho Chi Minh
+U03649,2026-10-31,Google Ads,Ho Chi Minh
+U03650,2026-05-09,TikTok Ads,Ha Noi
+U03651,2025-03-22,Google Ads,Ho Chi Minh
+U03652,2025-02-18,TikTok Ads,Ho Chi Minh
+U03653,2025-10-02,Facebook Ads,Ho Chi Minh
+U03654,2025-12-11,Organic,Da Nang
+U03655,2026-03-24,Facebook Ads,Ho Chi Minh
+U03656,2025-11-19,Organic,Ho Chi Minh
+U03657,2025-12-11,Facebook Ads,Other
+U03658,2026-09-09,Organic,
+U03659,2025-08-13,Organic,Ho Chi Minh
+U03660,2025-11-27,Referral,Ho Chi Minh
+U03661,2026-01-08,TikTok Ads,Ho Chi Minh
+U03662,2025-11-10,TikTok Ads,Da Nang
+U03663,2026-10-10,Facebook Ads,Ho Chi Minh
+U03664,2026-10-06,TikTok Ads,Other
+U03665,2025-12-10,Google Ads,Can Tho
+U03666,2025-10-29,TikTok Ads,Ha Noi
+U03667,2026-01-30,TikTok Ads,Ho Chi Minh
+U03668,2025-05-02,Facebook Ads,Can Tho
+U03669,2025-10-12,Facebook Ads,Da Nang
+U03670,2025-05-26,TikTok Ads,Da Nang
+U03671,2025-04-07,Referral,Ho Chi Minh
+U03672,2025-03-05,Facebook Ads,Da Nang
+U03673,2026-01-28,Facebook Ads,Da Nang
+U03674,2025-01-01,Facebook Ads,Other
+U03675,2026-03-09,Facebook Ads,Ha Noi
+U03676,2025-10-16,Referral,Ha Noi
+U03677,2025-09-03,TikTok Ads,Ha Noi
+U03678,2026-05-30,Facebook Ads,Da Nang
+U03679,2025-12-27,Facebook Ads,Other
+U03680,2026-05-06,Facebook Ads,Ha Noi
+U03681,2026-04-20,Organic,Ho Chi Minh
+U03682,2025-01-22,Facebook Ads,Ho Chi Minh
+U03683,2025-05-25,Google Ads,Ha Noi
+U03684,2026-01-17,TikTok Ads,Can Tho
+U03685,2026-10-15,Organic,Ho Chi Minh
+U03686,2025-04-14,TikTok Ads,Ho Chi Minh
+U03687,2025-03-12,TikTok Ads,Other
+U03688,2026-09-22,Organic,Ha Noi
+U03689,2026-10-09,TikTok Ads,Ho Chi Minh
+U03690,2025-04-22,TikTok Ads,Ho Chi Minh
+U03691,2025-09-26,Google Ads,Ho Chi Minh
+U03692,2026-02-24,Organic,Ho Chi Minh
+U03693,2025-05-11,Organic,Ha Noi
+U03694,2025-08-07,Facebook Ads,Ha Noi
+U03695,2025-09-22,Organic,Ha Noi
+U03696,2026-03-06,Facebook Ads,Ha Noi
+U03697,2025-07-26,Google Ads,Ho Chi Minh
+U03698,2025-10-03,Organic,Ho Chi Minh
+U03699,2025-07-13,Facebook Ads,Ho Chi Minh
+U03700,2026-05-24,Referral,Ho Chi Minh
+U03701,2025-04-13,Facebook Ads,Da Nang
+U03702,2025-06-04,Facebook Ads,Ho Chi Minh
+U03703,2025-06-17,TikTok Ads,Ha Noi
+U03704,2026-08-29,Organic,Ho Chi Minh
+U03705,2026-09-24,Organic,Ho Chi Minh
+U03706,2025-12-01,TikTok Ads,Ho Chi Minh
+U03707,2025-04-15,Facebook Ads,Ha Noi
+U03708,2026-05-21,Organic,Ha Noi
+U03709,2025-11-26,Organic,Da Nang
+U03710,2026-07-23,Google Ads,Ho Chi Minh
+U03711,2025-08-29,Organic,Ha Noi
+U03712,2026-10-31,TikTok Ads,Da Nang
+U03713,2026-06-24,Facebook Ads,Ho Chi Minh
+U03714,2025-05-30,TikTok Ads,Ho Chi Minh
+U03715,2026-05-01,Organic,Ho Chi Minh
+U03716,2025-07-11,Organic,Ho Chi Minh
+U03717,2025-08-23,Facebook Ads,Can Tho
+U03718,2025-06-17,TikTok Ads,Ho Chi Minh
+U03719,2026-04-02,Organic,Ha Noi
+U03720,2025-06-25,Facebook Ads,Da Nang
+U03721,2026-03-04,Facebook Ads,Ho Chi Minh
+U03722,2026-01-25,Organic,Ha Noi
+U03723,2026-05-18,TikTok Ads,Ho Chi Minh
+U03724,2026-10-27,Organic,Ha Noi
+U03725,2025-01-06,Facebook Ads,Ho Chi Minh
+U03726,2026-10-25,Organic,Ho Chi Minh
+U03727,2025-03-15,Facebook Ads,Ho Chi Minh
+U03728,2025-12-19,Facebook Ads,Da Nang
+U03729,2025-08-17,Facebook Ads,Ha Noi
+U03730,2026-03-04,Facebook Ads,Da Nang
+U03731,2026-04-28,Google Ads,Ho Chi Minh
+U03732,2026-07-30,Facebook Ads,Other
+U03733,2025-09-26,Google Ads,Ho Chi Minh
+U03734,2026-09-17,Organic,Can Tho
+U03735,2025-08-04,Facebook Ads,Da Nang
+U03736,2025-05-17,Organic,Ha Noi
+U03737,2025-09-11,Facebook Ads,Ha Noi
+U03738,2025-12-20,TikTok Ads,Da Nang
+U03739,2026-03-23,Google Ads,Da Nang
+U03740,2026-07-12,TikTok Ads,Ho Chi Minh
+U03741,2025-05-31,TikTok Ads,Da Nang
+U03742,2025-07-22,Organic,Ho Chi Minh
+U03743,2026-09-20,Organic,Ha Noi
+U03744,2025-10-22,Google Ads,Ha Noi
+U03745,2025-06-11,Organic,Can Tho
+U03746,2026-10-22,Organic,Ha Noi
+U03747,2025-10-28,Referral,Ho Chi Minh
+U03748,2026-10-21,Referral,Ha Noi
+U03749,2026-09-08,TikTok Ads,Ho Chi Minh
+U03750,2026-08-30,Facebook Ads,Ha Noi
+U03751,2026-01-25,Google Ads,Ha Noi
+U03752,2026-06-19,Organic,Da Nang
+U03753,2026-10-05,Facebook Ads,Ho Chi Minh
+U03754,2025-06-30,Facebook Ads,Ho Chi Minh
+U03755,2025-01-26,Google Ads,Ha Noi
+U03756,2025-08-03,Google Ads,Ho Chi Minh
+U03757,2026-03-03,TikTok Ads,Ho Chi Minh
+U03758,2026-01-02,Organic,Ho Chi Minh
+U03759,2025-02-23,Facebook Ads,Ha Noi
+U03760,2026-01-11,Organic,Ho Chi Minh
+U03761,2025-04-27,Google Ads,Ha Noi
+U03762,2025-12-05,Organic,Can Tho
+U03763,2026-01-21,Organic,Ha Noi
+U03764,2026-03-02,TikTok Ads,Ho Chi Minh
+U03765,2025-10-03,Facebook Ads,Ho Chi Minh
+U03766,2025-10-01,Google Ads,Ho Chi Minh
+U03767,2026-03-30,Organic,Ha Noi
+U03768,2026-05-17,Google Ads,Ha Noi
+U03769,2026-06-25,Organic,
+U03770,2025-08-12,Organic,Ho Chi Minh
+U03771,2025-10-11,Facebook Ads,Ho Chi Minh
+U03772,2025-08-10,Organic,Ho Chi Minh
+U03773,2025-12-19,TikTok Ads,Other
+U03774,2025-03-27,Organic,Ho Chi Minh
+U03775,2025-10-15,Organic,Ho Chi Minh
+U03776,2025-05-07,TikTok Ads,Ho Chi Minh
+U03777,2025-12-23,Organic,Ho Chi Minh
+U03778,2026-07-23,TikTok Ads,Ho Chi Minh
+U03779,2026-10-22,TikTok Ads,Ho Chi Minh
+U03780,2025-10-26,Organic,Ho Chi Minh
+U03781,2025-02-07,TikTok Ads,Ho Chi Minh
+U03782,2025-06-02,Organic,Ha Noi
+U03783,2025-03-12,Facebook Ads,Ha Noi
+U03784,2026-05-23,Organic,Ho Chi Minh
+U03785,2026-10-21,Google Ads,Can Tho
+U03786,2026-01-06,TikTok Ads,Ho Chi Minh
+U03787,2025-04-29,Facebook Ads,Other
+U03788,2025-01-15,Referral,Other
+U03789,2026-10-16,Facebook Ads,Ha Noi
+U03790,2025-07-31,Google Ads,Ho Chi Minh
+U03791,2025-03-16,TikTok Ads,Can Tho
+U03792,2025-04-29,Referral,Ho Chi Minh
+U03793,2025-06-20,Google Ads,Ho Chi Minh
+U03794,2026-03-15,Referral,Ha Noi
+U03795,2026-08-20,Organic,Ha Noi
+U03796,2025-07-03,Google Ads,Can Tho
+U03797,2026-04-05,Google Ads,Da Nang
+U03798,2025-02-13,TikTok Ads,Can Tho
+U03799,2025-01-07,Organic,Da Nang
+U03800,2025-02-06,Referral,Ha Noi
+U03801,2026-09-10,Organic,Ha Noi
+U03802,2026-01-25,Facebook Ads,
+U03803,2026-06-23,Facebook Ads,Other
+U03804,2025-01-15,Organic,Can Tho
+U03805,2025-01-15,TikTok Ads,Da Nang
+U03806,2026-07-22,Organic,Ha Noi
+U03807,2025-03-10,TikTok Ads,Ho Chi Minh
+U03808,2025-04-14,Google Ads,Can Tho
+U03809,2025-12-14,Facebook Ads,Ho Chi Minh
+U03810,2026-02-10,TikTok Ads,Ho Chi Minh
+U03811,2025-06-03,Organic,Ho Chi Minh
+U03812,2025-10-25,Google Ads,Ha Noi
+U03813,2026-03-28,Referral,Ha Noi
+U03814,2025-10-24,Organic,Ho Chi Minh
+U03815,2025-09-13,TikTok Ads,Ho Chi Minh
+U03816,2025-02-18,Facebook Ads,Ho Chi Minh
+U03817,2025-10-30,Facebook Ads,Ho Chi Minh
+U03818,2026-06-22,TikTok Ads,Ho Chi Minh
+U03819,2026-02-24,Facebook Ads,Ha Noi
+U03820,2026-08-21,TikTok Ads,Ho Chi Minh
+U03821,2025-03-26,Organic,Ho Chi Minh
+U03822,2025-01-08,Facebook Ads,Ho Chi Minh
+U03823,2026-01-02,Google Ads,Ha Noi
+U03824,2025-04-30,Organic,Can Tho
+U03825,2026-02-02,TikTok Ads,Ho Chi Minh
+U03826,2026-08-28,Organic,Ho Chi Minh
+U03827,2025-08-14,Google Ads,Ha Noi
+U03828,2026-01-03,TikTok Ads,Ho Chi Minh
+U03829,2026-04-02,Facebook Ads,Can Tho
+U03830,2025-04-11,Organic,Other
+U03831,2026-08-24,Facebook Ads,Ha Noi
+U03832,2025-05-16,Referral,Other
+U03833,2026-06-25,Facebook Ads,Ho Chi Minh
+U03834,2026-03-18,Facebook Ads,Ho Chi Minh
+U03835,2025-04-05,TikTok Ads,Ho Chi Minh
+U03836,2026-04-30,Facebook Ads,Ho Chi Minh
+U03837,2025-05-12,Facebook Ads,Ho Chi Minh
+U03838,2026-02-06,Facebook Ads,Ha Noi
+U03839,2026-10-05,Organic,Ha Noi
+U03840,2026-09-30,TikTok Ads,Ho Chi Minh
+U03841,2026-08-06,Google Ads,Ha Noi
+U03842,2025-11-27,Google Ads,Ho Chi Minh
+U03843,2026-01-10,Google Ads,Ho Chi Minh
+U03844,2025-07-20,Facebook Ads,Ho Chi Minh
+U03845,2026-09-09,Organic,Ha Noi
+U03846,2025-11-16,TikTok Ads,Ha Noi
+U03847,2026-06-01,Referral,Da Nang
+U03848,2025-08-29,TikTok Ads,Ho Chi Minh
+U03849,2026-05-11,Facebook Ads,Ha Noi
+U03850,2025-05-31,TikTok Ads,Other
+U03851,2026-05-06,Google Ads,Ho Chi Minh
+U03852,2025-01-31,Google Ads,Ho Chi Minh
+U03853,2025-03-12,TikTok Ads,Ho Chi Minh
+U03854,2025-08-24,Facebook Ads,Ho Chi Minh
+U03855,2025-11-19,Organic,Ha Noi
+U03856,2026-04-21,Facebook Ads,Ho Chi Minh
+U03857,2025-08-29,Facebook Ads,Ha Noi
+U03858,2025-01-13,Referral,Other
+U03859,2025-08-06,Facebook Ads,Ho Chi Minh
+U03860,2025-10-21,Facebook Ads,Ho Chi Minh
+U03861,2025-12-30,Facebook Ads,Can Tho
+U03862,2026-03-07,TikTok Ads,Ha Noi
+U03863,2025-06-15,Facebook Ads,Can Tho
+U03864,2026-02-13,Organic,Ho Chi Minh
+U03865,2026-02-27,Google Ads,Ha Noi
+U03866,2026-06-04,Facebook Ads,Other
+U03867,2025-12-16,Facebook Ads,Ho Chi Minh
+U03868,2026-06-27,Organic,Da Nang
+U03869,2025-05-29,TikTok Ads,Ha Noi
+U03870,2026-04-22,TikTok Ads,Da Nang
+U03871,2025-01-31,Google Ads,Ho Chi Minh
+U03872,2025-03-10,Organic,Ha Noi
+U03873,2026-08-02,Referral,Ho Chi Minh
+U03874,2025-11-14,TikTok Ads,Other
+U03875,2026-02-20,Organic,Ho Chi Minh
+U03876,2026-02-08,Organic,Ho Chi Minh
+U03877,2026-04-10,Organic,Can Tho
+U03878,2025-06-14,Google Ads,Ho Chi Minh
+U03879,2025-04-30,Organic,Ha Noi
+U03880,2025-01-29,Facebook Ads,Ho Chi Minh
+U03881,2026-08-02,TikTok Ads,Ha Noi
+U03882,2025-05-30,Google Ads,Ho Chi Minh
+U03883,2026-01-20,TikTok Ads,Ha Noi
+U03884,2025-11-01,TikTok Ads,Ha Noi
+U03885,2025-04-19,Organic,
+U03886,2025-10-04,Google Ads,Ho Chi Minh
+U03887,2025-02-25,Organic,Ho Chi Minh
+U03888,2025-04-29,Organic,Da Nang
+U03889,2025-04-04,Referral,Ho Chi Minh
+U03890,2026-07-06,Organic,Ho Chi Minh
+U03891,2026-01-15,Organic,Ho Chi Minh
+U03892,2026-09-12,TikTok Ads,Ha Noi
+U03893,2025-10-19,Facebook Ads,Da Nang
+U03894,2025-05-15,Organic,Ha Noi
+U03895,2026-02-12,TikTok Ads,Can Tho
+U03896,2026-09-14,TikTok Ads,Ha Noi
+U03897,2025-12-23,Google Ads,Can Tho
+U03898,2025-01-12,Organic,Da Nang
+U03899,2025-07-23,TikTok Ads,Ho Chi Minh
+U03900,2026-09-11,Google Ads,Other
+U03901,2025-12-13,Organic,Da Nang
+U03902,2026-09-29,Organic,Ha Noi
+U03903,2025-12-07,Organic,Ho Chi Minh
+U03904,2025-01-09,Facebook Ads,Ho Chi Minh
+U03905,2026-08-08,Organic,Ha Noi
+U03906,2026-05-26,TikTok Ads,Ho Chi Minh
+U03907,2026-04-24,Referral,Ha Noi
+U03908,2026-10-12,Organic,Ho Chi Minh
+U03909,2025-05-12,TikTok Ads,Ha Noi
+U03910,2026-08-30,Organic,Ho Chi Minh
+U03911,2025-06-05,Organic,Ho Chi Minh
+U03912,2026-10-12,TikTok Ads,Ho Chi Minh
+U03913,2025-05-09,Facebook Ads,Da Nang
+U03914,2026-01-04,Referral,Ha Noi
+U03915,2026-06-13,Facebook Ads,Other
+U03916,2025-02-22,Organic,Da Nang
+U03917,2025-02-14,Facebook Ads,Da Nang
+U03918,2026-07-23,Organic,Ha Noi
+U03919,2025-02-10,Google Ads,Da Nang
+U03920,2026-02-15,TikTok Ads,Other
+U03921,2026-09-20,Facebook Ads,Da Nang
+U03922,2026-02-16,Facebook Ads,Ho Chi Minh
+U03923,2025-11-18,TikTok Ads,Ha Noi
+U03924,2025-10-07,Google Ads,Ho Chi Minh
+U03925,2026-03-03,Organic,Ho Chi Minh
+U03926,2026-01-18,Organic,Ha Noi
+U03927,2025-12-02,Organic,Can Tho
+U03928,2025-04-13,Facebook Ads,Ho Chi Minh
+U03929,2026-03-20,Facebook Ads,Ho Chi Minh
+U03930,2026-05-10,Organic,Can Tho
+U03931,2026-04-20,Facebook Ads,Ho Chi Minh
+U03932,2025-02-20,Facebook Ads,Ho Chi Minh
+U03933,2026-04-16,Organic,Da Nang
+U03934,2026-05-04,Google Ads,Can Tho
+U03935,2025-05-03,TikTok Ads,
+U03936,2026-07-22,Facebook Ads,Ha Noi
+U03937,2025-12-17,Facebook Ads,Ho Chi Minh
+U03938,2025-11-13,Facebook Ads,Ho Chi Minh
+U03939,2026-04-29,Google Ads,Da Nang
+U03940,2025-12-08,TikTok Ads,Can Tho
+U03941,2025-12-31,Facebook Ads,Ho Chi Minh
+U03942,2025-07-28,Google Ads,Ho Chi Minh
+U03943,2026-09-13,Google Ads,Ho Chi Minh
+U03944,2026-10-11,Google Ads,Ho Chi Minh
+U03945,2025-03-29,Organic,Ho Chi Minh
+U03946,2026-05-06,Organic,Ho Chi Minh
+U03947,2025-01-16,TikTok Ads,Da Nang
+U03948,2025-09-04,Facebook Ads,Ho Chi Minh
+U03949,2026-10-11,TikTok Ads,Ha Noi
+U03950,2025-04-27,TikTok Ads,Ha Noi
+U03951,2025-09-10,Organic,Can Tho
+U03952,2025-05-27,Organic,Other
+U03953,2026-05-03,Facebook Ads,Ho Chi Minh
+U03954,2025-11-07,Organic,Ho Chi Minh
+U03955,2026-02-01,TikTok Ads,Da Nang
+U03956,2026-09-23,TikTok Ads,Ho Chi Minh
+U03957,2025-12-15,Facebook Ads,Ho Chi Minh
+U03958,2026-05-07,TikTok Ads,Ho Chi Minh
+U03959,2025-03-07,Facebook Ads,Can Tho
+U03960,2025-05-24,TikTok Ads,Ho Chi Minh
+U03961,2026-09-26,Organic,Ha Noi
+U03962,2026-07-30,TikTok Ads,Ha Noi
+U03963,2026-03-16,TikTok Ads,Ha Noi
+U03964,2025-09-11,Organic,Ho Chi Minh
+U03965,2025-05-14,TikTok Ads,Can Tho
+U03966,2026-07-24,Google Ads,Da Nang
+U03967,2026-06-10,Organic,
+U03968,2025-06-11,TikTok Ads,Ho Chi Minh
+U03969,2026-01-30,Referral,Da Nang
+U03970,2026-02-18,Google Ads,Da Nang
+U03971,2025-11-16,Facebook Ads,Ho Chi Minh
+U03972,2026-09-12,TikTok Ads,Ho Chi Minh
+U03973,2025-03-25,Referral,Ho Chi Minh
+U03974,2025-06-22,TikTok Ads,Ho Chi Minh
+U03975,2025-03-05,Organic,Ho Chi Minh
+U03976,2026-04-09,Organic,Ho Chi Minh
+U03977,2026-03-07,Google Ads,Ho Chi Minh
+U03978,2026-10-23,Facebook Ads,Can Tho
+U03979,2025-12-29,Organic,Da Nang
+U03980,2025-04-11,Facebook Ads,Can Tho
+U03981,2025-10-29,TikTok Ads,Ha Noi
+U03982,2025-03-01,Facebook Ads,Ha Noi
+U03983,2026-03-25,Google Ads,Ho Chi Minh
+U03984,2026-03-28,TikTok Ads,Ha Noi
+U03985,2026-07-28,Referral,Ho Chi Minh
+U03986,2025-08-16,Google Ads,Ha Noi
+U03987,2025-07-27,Organic,Other
+U03988,2025-02-17,TikTok Ads,Can Tho
+U03989,2025-10-05,Organic,Ho Chi Minh
+U03990,2025-11-14,Referral,Da Nang
+U03991,2026-05-20,Organic,Ho Chi Minh
+U03992,2026-05-20,TikTok Ads,Ho Chi Minh
+U03993,2025-04-04,Google Ads,Ho Chi Minh
+U03994,2025-07-10,Organic,Ho Chi Minh
+U03995,2025-12-09,Google Ads,Ha Noi
+U03996,2025-08-13,Organic,Ho Chi Minh
+U03997,2025-01-18,Facebook Ads,Ho Chi Minh
+U03998,2026-07-20,Facebook Ads,Other
+U03999,2026-05-05,Facebook Ads,Ha Noi
+U04000,2025-12-14,TikTok Ads,Ho Chi Minh
+U04001,2025-08-01,Google Ads,Ha Noi
+U04002,2026-07-18,Facebook Ads,Ha Noi
+U04003,2025-01-24,TikTok Ads,Ha Noi
+U04004,2025-10-26,Google Ads,Ha Noi
+U04005,2026-06-20,Google Ads,Can Tho
+U04006,2026-09-30,Organic,Ho Chi Minh
+U04007,2025-06-18,Referral,Ha Noi
+U04008,2026-03-12,Organic,Ho Chi Minh
+U04009,2025-05-07,TikTok Ads,Can Tho
+U04010,2025-03-19,TikTok Ads,Ho Chi Minh
+U04011,2025-08-25,Google Ads,Ho Chi Minh
+U04012,2026-08-16,Organic,Other
+U04013,2026-04-07,Organic,Ha Noi
+U04014,2025-11-24,TikTok Ads,Ho Chi Minh
+U04015,2025-07-09,Organic,Ho Chi Minh
+U04016,2025-04-05,Facebook Ads,Ho Chi Minh
+U04017,2025-07-01,TikTok Ads,Other
+U04018,2025-04-13,TikTok Ads,Ha Noi
+U04019,2025-05-06,Organic,Ho Chi Minh
+U04020,2026-04-05,Facebook Ads,Ha Noi
+U04021,2025-03-30,Referral,Ho Chi Minh
+U04022,2025-02-01,Facebook Ads,Ho Chi Minh
+U04023,2025-12-29,Organic,Can Tho
+U04024,2025-07-11,Organic,Ho Chi Minh
+U04025,2025-11-01,Facebook Ads,Can Tho
+U04026,2025-04-04,Referral,Da Nang
+U04027,2025-05-21,Facebook Ads,Ho Chi Minh
+U04028,2025-10-23,Organic,Da Nang
+U04029,2026-04-07,Facebook Ads,Da Nang
+U04030,2025-10-05,Organic,Ha Noi
+U04031,2025-12-29,Organic,Ha Noi
+U04032,2025-12-16,Referral,Ho Chi Minh
+U04033,2025-06-29,TikTok Ads,Ho Chi Minh
+U04034,2025-07-07,Organic,Da Nang
+U04035,2025-10-12,Facebook Ads,Ho Chi Minh
+U04036,2025-01-22,Organic,Ho Chi Minh
+U04037,2026-04-04,Organic,Ha Noi
+U04038,2026-02-16,TikTok Ads,Ho Chi Minh
+U04039,2025-07-24,Facebook Ads,Da Nang
+U04040,2025-09-08,TikTok Ads,Da Nang
+U04041,2025-08-08,Google Ads,Can Tho
+U04042,2026-03-12,Organic,Ho Chi Minh
+U04043,2026-05-24,Referral,Ha Noi
+U04044,2025-03-14,Facebook Ads,Can Tho
+U04045,2025-10-04,Organic,Ho Chi Minh
+U04046,2025-01-10,Google Ads,Ha Noi
+U04047,2025-10-30,Organic,Ha Noi
+U04048,2025-06-16,TikTok Ads,
+U04049,2025-08-13,TikTok Ads,Ho Chi Minh
+U04050,2025-11-02,Organic,Ha Noi
+U04051,2025-08-05,Google Ads,Ho Chi Minh
+U04052,2025-09-21,Organic,Can Tho
+U04053,2026-05-27,Google Ads,Ha Noi
+U04054,2026-06-27,Organic,Ho Chi Minh
+U04055,2025-01-04,Organic,Da Nang
+U04056,2025-09-10,Facebook Ads,Ha Noi
+U04057,2026-07-21,Google Ads,Ho Chi Minh
+U04058,2025-12-21,Organic,Other
+U04059,2025-05-18,Google Ads,Da Nang
+U04060,2026-02-02,Organic,Ha Noi
+U04061,2025-04-07,Facebook Ads,Can Tho
+U04062,2025-01-15,Facebook Ads,Ha Noi
+U04063,2026-02-28,Organic,Ha Noi
+U04064,2025-12-11,Referral,Ho Chi Minh
+U04065,2026-05-22,Facebook Ads,Ho Chi Minh
+U04066,2025-08-19,TikTok Ads,Ha Noi
+U04067,2026-07-26,TikTok Ads,Ha Noi
+U04068,2025-10-09,Facebook Ads,Da Nang
+U04069,2026-05-09,TikTok Ads,Ha Noi
+U04070,2025-03-09,Google Ads,Ha Noi
+U04071,2025-03-06,TikTok Ads,Can Tho
+U04072,2026-06-08,Facebook Ads,Other
+U04073,2026-07-12,TikTok Ads,Ho Chi Minh
+U04074,2026-09-23,TikTok Ads,Other
+U04075,2025-08-06,Facebook Ads,Da Nang
+U04076,2025-01-15,TikTok Ads,Ho Chi Minh
+U04077,2026-10-18,Facebook Ads,Ho Chi Minh
+U04078,2026-02-07,TikTok Ads,Ho Chi Minh
+U04079,2025-06-15,Referral,Ha Noi
+U04080,2026-05-27,Referral,Ha Noi
+U04081,2026-08-28,Google Ads,Ha Noi
+U04082,2025-07-10,TikTok Ads,
+U04083,2026-05-30,TikTok Ads,Ho Chi Minh
+U04084,2026-06-11,Organic,Ho Chi Minh
+U04085,2025-12-02,Facebook Ads,Can Tho
+U04086,2026-02-28,Organic,Other
+U04087,2025-06-30,Organic,Da Nang
+U04088,2026-09-14,Referral,Ho Chi Minh
+U04089,2026-10-20,Google Ads,Ho Chi Minh
+U04090,2026-10-19,Facebook Ads,Ho Chi Minh
+U04091,2026-05-09,Organic,Ha Noi
+U04092,2025-01-29,TikTok Ads,Ho Chi Minh
+U04093,2025-09-03,Facebook Ads,Other
+U04094,2025-10-25,Google Ads,Ha Noi
+U04095,2026-10-05,Referral,Ho Chi Minh
+U04096,2026-01-01,Facebook Ads,Ho Chi Minh
+U04097,2025-12-25,Organic,Ho Chi Minh
+U04098,2025-04-09,Organic,Ha Noi
+U04099,2026-06-15,Organic,Da Nang
+U04100,2025-08-13,Facebook Ads,Ho Chi Minh
+U04101,2025-03-03,Organic,Can Tho
+U04102,2026-10-23,Organic,Ho Chi Minh
+U04103,2025-05-08,Organic,Ho Chi Minh
+U04104,2025-01-11,Organic,
+U04105,2025-02-22,TikTok Ads,Ho Chi Minh
+U04106,2025-10-30,Organic,Ho Chi Minh
+U04107,2025-03-10,Google Ads,Ha Noi
+U04108,2026-07-18,Organic,Ho Chi Minh
+U04109,2025-12-09,Organic,Ho Chi Minh
+U04110,2025-08-05,Organic,Ho Chi Minh
+U04111,2025-01-03,TikTok Ads,Ho Chi Minh
+U04112,2025-11-17,Organic,Ha Noi
+U04113,2025-04-12,Facebook Ads,Ho Chi Minh
+U04114,2026-10-17,Organic,Da Nang
+U04115,2025-07-14,Referral,Can Tho
+U04116,2025-11-14,Organic,Ho Chi Minh
+U04117,2025-01-13,Facebook Ads,Ho Chi Minh
+U04118,2025-03-29,Google Ads,Ho Chi Minh
+U04119,2025-05-19,Organic,Ho Chi Minh
+U04120,2025-02-04,Organic,Ho Chi Minh
+U04121,2026-05-01,Google Ads,Da Nang
+U04122,2026-09-25,Organic,Ho Chi Minh
+U04123,2026-10-22,Organic,Ha Noi
+U04124,2025-06-27,Facebook Ads,Ha Noi
+U04125,2026-06-12,Organic,Can Tho
+U04126,2025-12-04,Google Ads,Ho Chi Minh
+U04127,2025-01-31,TikTok Ads,Ho Chi Minh
+U04128,2025-03-02,TikTok Ads,Other
+U04129,2026-01-02,Organic,Ho Chi Minh
+U04130,2025-10-11,TikTok Ads,Ha Noi
+U04131,2025-01-06,TikTok Ads,Ha Noi
+U04132,2026-09-15,Organic,Ha Noi
+U04133,2026-05-04,Google Ads,Ho Chi Minh
+U04134,2025-12-03,TikTok Ads,Ho Chi Minh
+U04135,2026-10-23,Google Ads,Ha Noi
+U04136,2026-10-12,Organic,Ha Noi
+U04137,2026-10-14,Organic,Da Nang
+U04138,2025-06-23,TikTok Ads,Da Nang
+U04139,2026-08-13,Google Ads,Other
+U04140,2025-12-04,Facebook Ads,
+U04141,2026-05-01,Organic,Da Nang
+U04142,2026-07-30,Google Ads,Ho Chi Minh
+U04143,2025-04-20,Organic,Ho Chi Minh
+U04144,2025-10-27,Facebook Ads,Ha Noi
+U04145,2025-03-28,TikTok Ads,
+U04146,2025-07-06,Organic,Ho Chi Minh
+U04147,2025-10-04,Organic,Ha Noi
+U04148,2026-07-27,Organic,Ho Chi Minh
+U04149,2026-08-01,Google Ads,Ho Chi Minh
+U04150,2025-09-18,Facebook Ads,Can Tho
+U04151,2025-08-09,TikTok Ads,Ha Noi
+U04152,2025-12-22,Referral,Ha Noi
+U04153,2026-09-03,TikTok Ads,Ha Noi
+U04154,2026-10-16,Facebook Ads,Ha Noi
+U04155,2025-06-01,Facebook Ads,Ho Chi Minh
+U04156,2025-05-05,Facebook Ads,Ha Noi
+U04157,2026-04-18,TikTok Ads,Ho Chi Minh
+U04158,2025-07-21,Referral,Ha Noi
+U04159,2025-05-14,Google Ads,Ho Chi Minh
+U04160,2025-01-21,Facebook Ads,Other
+U04161,2025-09-27,Facebook Ads,Da Nang
+U04162,2025-09-20,Google Ads,Ho Chi Minh
+U04163,2026-01-12,Organic,Ho Chi Minh
+U04164,2025-05-14,Google Ads,Ho Chi Minh
+U04165,2026-04-23,Organic,Da Nang
+U04166,2026-03-31,TikTok Ads,Ha Noi
+U04167,2025-11-06,Google Ads,Da Nang
+U04168,2025-05-02,Facebook Ads,Can Tho
+U04169,2025-12-06,Organic,Ha Noi
+U04170,2026-03-28,Google Ads,Ha Noi
+U04171,2025-09-07,Facebook Ads,Ha Noi
+U04172,2025-06-26,Facebook Ads,Ha Noi
+U04173,2025-12-05,Facebook Ads,Ha Noi
+U04174,2025-08-26,Facebook Ads,Da Nang
+U04175,2025-09-25,TikTok Ads,Ho Chi Minh
+U04176,2025-08-22,Organic,Ho Chi Minh
+U04177,2025-07-23,Facebook Ads,Ho Chi Minh
+U04178,2026-04-25,Google Ads,Other
+U04179,2025-11-04,Organic,Ha Noi
+U04180,2025-11-09,Facebook Ads,Ho Chi Minh
+U04181,2026-03-13,TikTok Ads,Ho Chi Minh
+U04182,2025-08-30,Google Ads,
+U04183,2025-03-09,TikTok Ads,Can Tho
+U04184,2026-07-25,Google Ads,Other
+U04185,2025-02-07,Organic,Can Tho
+U04186,2026-01-18,Facebook Ads,Can Tho
+U04187,2025-06-27,Referral,Ho Chi Minh
+U04188,2025-05-24,Google Ads,Ho Chi Minh
+U04189,2025-01-29,TikTok Ads,Ha Noi
+U04190,2026-08-26,Facebook Ads,Ha Noi
+U04191,2025-10-15,Facebook Ads,Ho Chi Minh
+U04192,2025-08-18,Organic,Da Nang
+U04193,2026-05-11,Google Ads,Ho Chi Minh
+U04194,2025-01-27,Google Ads,Ho Chi Minh
+U04195,2026-01-13,Facebook Ads,Ho Chi Minh
+U04196,2025-11-27,Organic,Can Tho
+U04197,2026-01-06,Facebook Ads,Da Nang
+U04198,2025-03-24,Organic,Ha Noi
+U04199,2026-09-30,TikTok Ads,Da Nang
+U04200,2025-06-09,TikTok Ads,Da Nang
+U04201,2026-03-30,Organic,Ho Chi Minh
+U04202,2026-05-15,TikTok Ads,Da Nang
+U04203,2025-08-19,Referral,Ho Chi Minh
+U04204,2025-03-29,Organic,Ha Noi
+U04205,2025-07-18,Facebook Ads,Ho Chi Minh
+U04206,2026-06-24,Facebook Ads,Ha Noi
+U04207,2026-08-30,Organic,Ha Noi
+U04208,2026-09-19,Facebook Ads,Ho Chi Minh
+U04209,2025-06-01,TikTok Ads,Ha Noi
+U04210,2026-02-10,Organic,Ha Noi
+U04211,2025-04-12,Organic,Ha Noi
+U04212,2026-04-21,Google Ads,Ho Chi Minh
+U04213,2025-10-06,Facebook Ads,Ho Chi Minh
+U04214,2026-04-23,TikTok Ads,Ho Chi Minh
+U04215,2026-04-04,TikTok Ads,Can Tho
+U04216,2026-10-27,Google Ads,Can Tho
+U04217,2025-11-23,TikTok Ads,Ho Chi Minh
+U04218,2025-08-17,Google Ads,Da Nang
+U04219,2025-12-19,TikTok Ads,Ha Noi
+U04220,2025-04-19,Facebook Ads,Other
+U04221,2025-03-16,Facebook Ads,Ho Chi Minh
+U04222,2025-12-14,Facebook Ads,Ha Noi
+U04223,2026-07-07,Facebook Ads,Ha Noi
+U04224,2025-12-23,Organic,Ho Chi Minh
+U04225,2026-06-08,Facebook Ads,Ho Chi Minh
+U04226,2025-04-30,Facebook Ads,Ho Chi Minh
+U04227,2025-10-28,Organic,Ha Noi
+U04228,2026-02-15,Organic,Ha Noi
+U04229,2025-08-21,TikTok Ads,Da Nang
+U04230,2025-01-10,TikTok Ads,Ho Chi Minh
+U04231,2025-02-19,Google Ads,Can Tho
+U04232,2026-09-13,Facebook Ads,Ho Chi Minh
+U04233,2026-02-09,Google Ads,Other
+U04234,2025-06-27,Google Ads,Ho Chi Minh
+U04235,2025-06-23,Organic,Can Tho
+U04236,2025-01-27,Referral,Other
+U04237,2026-09-25,Organic,Can Tho
+U04238,2025-03-14,TikTok Ads,Da Nang
+U04239,2026-05-24,Google Ads,Ho Chi Minh
+U04240,2025-06-10,Facebook Ads,Da Nang
+U04241,2025-08-13,TikTok Ads,Ha Noi
+U04242,2025-07-03,Facebook Ads,Ha Noi
+U04243,2026-07-06,Organic,Other
+U04244,2025-01-22,Organic,Ho Chi Minh
+U04245,2025-08-24,Organic,Ho Chi Minh
+U04246,2025-07-06,Organic,Other
+U04247,2025-07-02,TikTok Ads,Ho Chi Minh
+U04248,2025-05-10,Facebook Ads,Ho Chi Minh
+U04249,2026-09-03,Facebook Ads,Ho Chi Minh
+U04250,2025-09-11,TikTok Ads,Da Nang
+U04251,2025-10-07,Organic,Can Tho
+U04252,2025-09-15,Organic,Ho Chi Minh
+U04253,2026-10-18,Google Ads,Ha Noi
+U04254,2025-08-15,Google Ads,Ha Noi
+U04255,2025-08-17,Facebook Ads,Ha Noi
+U04256,2025-08-08,Organic,Ha Noi
+U04257,2025-08-07,Google Ads,Other
+U04258,2025-03-02,Google Ads,Ho Chi Minh
+U04259,2026-02-09,Facebook Ads,Ho Chi Minh
+U04260,2025-01-17,Organic,Ha Noi
+U04261,2025-06-01,Organic,Ha Noi
+U04262,2025-05-16,TikTok Ads,Ha Noi
+U04263,2025-07-15,Google Ads,Ho Chi Minh
+U04264,2026-05-22,TikTok Ads,Ho Chi Minh
+U04265,2026-02-06,Facebook Ads,Other
+U04266,2026-10-25,TikTok Ads,Ho Chi Minh
+U04267,2025-08-23,Google Ads,Ha Noi
+U04268,2026-09-14,Facebook Ads,Da Nang
+U04269,2025-01-31,Google Ads,Ho Chi Minh
+U04270,2025-12-04,Facebook Ads,Ho Chi Minh
+U04271,2026-06-19,Facebook Ads,Ho Chi Minh
+U04272,2025-12-22,TikTok Ads,Ha Noi
+U04273,2026-09-17,Facebook Ads,Ho Chi Minh
+U04274,2025-07-30,Referral,Ha Noi
+U04275,2025-01-23,Facebook Ads,Ho Chi Minh
+U04276,2026-06-02,Facebook Ads,Ho Chi Minh
+U04277,2025-02-15,Facebook Ads,Ho Chi Minh
+U04278,2026-05-27,Facebook Ads,Ho Chi Minh
+U04279,2026-05-06,Facebook Ads,Ho Chi Minh
+U04280,2026-07-19,TikTok Ads,Other
+U04281,2025-11-17,Facebook Ads,Ho Chi Minh
+U04282,2026-08-23,Facebook Ads,Ha Noi
+U04283,2025-04-24,TikTok Ads,Ha Noi
+U04284,2025-10-18,Organic,Ha Noi
+U04285,2025-03-23,TikTok Ads,Ha Noi
+U04286,2026-05-29,Facebook Ads,Ho Chi Minh
+U04287,2026-04-23,Facebook Ads,Ha Noi
+U04288,2026-06-24,TikTok Ads,Ho Chi Minh
+U04289,2026-05-27,TikTok Ads,Da Nang
+U04290,2025-07-26,Google Ads,Ho Chi Minh
+U04291,2025-02-15,Facebook Ads,Da Nang
+U04292,2026-09-14,Facebook Ads,Ha Noi
+U04293,2025-11-26,TikTok Ads,Ha Noi
+U04294,2025-03-05,TikTok Ads,Ho Chi Minh
+U04295,2026-09-13,TikTok Ads,Ha Noi
+U04296,2026-10-28,TikTok Ads,Da Nang
+U04297,2025-10-26,Google Ads,Ha Noi
+U04298,2026-05-31,Organic,Ho Chi Minh
+U04299,2025-01-25,TikTok Ads,Ho Chi Minh
+U04300,2025-03-04,Organic,Ho Chi Minh
+U04301,2025-07-05,Facebook Ads,Da Nang
+U04302,2026-03-16,TikTok Ads,Ho Chi Minh
+U04303,2025-03-31,Facebook Ads,Da Nang
+U04304,2025-01-23,Facebook Ads,Da Nang
+U04305,2026-03-24,Google Ads,Ha Noi
+U04306,2026-05-31,Google Ads,Ha Noi
+U04307,2026-05-10,Facebook Ads,Ha Noi
+U04308,2026-06-19,Referral,Ha Noi
+U04309,2026-06-22,Facebook Ads,Ho Chi Minh
+U04310,2026-02-08,Google Ads,Can Tho
+U04311,2025-12-14,Organic,Other
+U04312,2026-07-28,Organic,Ha Noi
+U04313,2025-08-21,Facebook Ads,Other
+U04314,2025-03-07,Organic,
+U04315,2026-05-19,Facebook Ads,Ha Noi
+U04316,2025-07-04,Organic,Da Nang
+U04317,2026-10-17,TikTok Ads,Ha Noi
+U04318,2025-10-05,Organic,Ho Chi Minh
+U04319,2026-07-24,Organic,Ho Chi Minh
+U04320,2025-01-29,Referral,Ha Noi
+U04321,2026-03-18,TikTok Ads,Da Nang
+U04322,2025-10-27,Referral,Ho Chi Minh
+U04323,2025-11-06,Facebook Ads,Da Nang
+U04324,2025-06-27,Organic,Ha Noi
+U04325,2026-10-12,TikTok Ads,Ha Noi
+U04326,2025-09-20,TikTok Ads,Ho Chi Minh
+U04327,2026-07-23,Organic,Ha Noi
+U04328,2025-10-12,Google Ads,Ho Chi Minh
+U04329,2025-02-02,TikTok Ads,Ho Chi Minh
+U04330,2026-08-12,TikTok Ads,Ho Chi Minh
+U04331,2025-05-04,Facebook Ads,Ho Chi Minh
+U04332,2025-06-30,TikTok Ads,Ho Chi Minh
+U04333,2026-07-31,Organic,Ha Noi
+U04334,2026-08-21,Referral,Ha Noi
+U04335,2026-09-06,Facebook Ads,Ho Chi Minh
+U04336,2025-10-12,Organic,Can Tho
+U04337,2026-05-22,Organic,Ha Noi
+U04338,2025-08-08,TikTok Ads,Other
+U04339,2026-05-11,Referral,Ha Noi
+U04340,2025-12-03,Google Ads,
+U04341,2025-02-04,TikTok Ads,Other
+U04342,2025-10-07,Referral,Can Tho
+U04343,2025-11-09,TikTok Ads,Ha Noi
+U04344,2025-06-22,Facebook Ads,Ha Noi
+U04345,2025-09-08,TikTok Ads,Ha Noi
+U04346,2025-12-03,Organic,Ha Noi
+U04347,2025-02-03,Organic,Da Nang
+U04348,2025-04-12,Facebook Ads,Ha Noi
+U04349,2026-05-28,Organic,Ho Chi Minh
+U04350,2025-08-24,Referral,Ho Chi Minh
+U04351,2026-02-12,Referral,Ho Chi Minh
+U04352,2026-01-14,Facebook Ads,Ho Chi Minh
+U04353,2026-01-04,TikTok Ads,Ho Chi Minh
+U04354,2025-10-04,Facebook Ads,Can Tho
+U04355,2025-11-20,Organic,Ho Chi Minh
+U04356,2026-07-06,Facebook Ads,Ho Chi Minh
+U04357,2026-10-08,Organic,Ho Chi Minh
+U04358,2025-06-21,Facebook Ads,Ha Noi
+U04359,2026-03-24,Organic,Ha Noi
+U04360,2026-10-11,Organic,Ha Noi
+U04361,2025-01-06,Organic,Other
+U04362,2026-06-09,Google Ads,Other
+U04363,2025-11-29,Organic,Can Tho
+U04364,2026-10-10,Facebook Ads,Da Nang
+U04365,2026-01-22,Facebook Ads,Ho Chi Minh
+U04366,2026-07-15,Facebook Ads,Ha Noi
+U04367,2025-04-22,Facebook Ads,Ho Chi Minh
+U04368,2025-04-06,Organic,Da Nang
+U04369,2026-09-12,TikTok Ads,
+U04370,2025-12-19,TikTok Ads,Ho Chi Minh
+U04371,2026-01-09,TikTok Ads,Ho Chi Minh
+U04372,2025-04-24,TikTok Ads,Ha Noi
+U04373,2025-06-01,Facebook Ads,Ha Noi
+U04374,2026-07-02,Facebook Ads,Ho Chi Minh
+U04375,2025-07-22,Organic,Ha Noi
+U04376,2026-01-26,Facebook Ads,Ho Chi Minh
+U04377,2025-07-31,Organic,Da Nang
+U04378,2025-06-26,Facebook Ads,Ho Chi Minh
+U04379,2025-04-22,TikTok Ads,Ho Chi Minh
+U04380,2026-09-14,Organic,Ha Noi
+U04381,2026-09-21,Organic,Ha Noi
+U04382,2025-03-19,TikTok Ads,Can Tho
+U04383,2025-08-25,Facebook Ads,Ha Noi
+U04384,2026-01-13,Google Ads,Other
+U04385,2025-09-14,Referral,Ho Chi Minh
+U04386,2026-04-28,Referral,Ho Chi Minh
+U04387,2025-06-24,Facebook Ads,Other
+U04388,2025-02-09,Organic,Ho Chi Minh
+U04389,2025-08-14,TikTok Ads,Da Nang
+U04390,2026-02-04,TikTok Ads,Ho Chi Minh
+U04391,2025-05-01,TikTok Ads,Ha Noi
+U04392,2026-06-30,Facebook Ads,Ho Chi Minh
+U04393,2025-01-09,Organic,Ha Noi
+U04394,2025-02-15,Organic,Da Nang
+U04395,2025-12-07,Organic,Ho Chi Minh
+U04396,2025-12-09,Organic,Ho Chi Minh
+U04397,2025-07-17,Referral,Ho Chi Minh
+U04398,2025-06-22,Organic,Ho Chi Minh
+U04399,2025-02-16,TikTok Ads,Ho Chi Minh
+U04400,2026-03-20,Referral,Other
+U04401,2025-09-11,Facebook Ads,Ho Chi Minh
+U04402,2025-03-21,Facebook Ads,Ha Noi
+U04403,2025-09-25,TikTok Ads,Ha Noi
+U04404,2026-09-19,Facebook Ads,Ho Chi Minh
+U04405,2025-06-24,Facebook Ads,Ho Chi Minh
+U04406,2026-08-22,Google Ads,Da Nang
+U04407,2025-06-23,TikTok Ads,Ha Noi
+U04408,2025-05-05,Google Ads,Da Nang
+U04409,2025-06-24,Referral,Ho Chi Minh
+U04410,2025-08-05,Facebook Ads,Ha Noi
+U04411,2025-03-22,TikTok Ads,Can Tho
+U04412,2026-01-29,TikTok Ads,Can Tho
+U04413,2025-08-12,TikTok Ads,Other
+U04414,2026-04-26,TikTok Ads,Ho Chi Minh
+U04415,2025-11-25,TikTok Ads,Other
+U04416,2025-10-24,Google Ads,Da Nang
+U04417,2025-11-12,Facebook Ads,Da Nang
+U04418,2025-04-15,TikTok Ads,Ha Noi
+U04419,2026-04-22,Organic,Other
+U04420,2025-03-11,TikTok Ads,Ha Noi
+U04421,2026-04-28,TikTok Ads,Da Nang
+U04422,2026-10-31,Google Ads,Ha Noi
+U04423,2026-05-27,Facebook Ads,Da Nang
+U04424,2025-11-01,Facebook Ads,Da Nang
+U04425,2025-07-30,Facebook Ads,Ho Chi Minh
+U04426,2026-08-07,Organic,Ho Chi Minh
+U04427,2025-06-22,Organic,Ho Chi Minh
+U04428,2025-11-19,Google Ads,Da Nang
+U04429,2026-05-31,Facebook Ads,Da Nang
+U04430,2026-09-10,Referral,Can Tho
+U04431,2026-09-09,Organic,Da Nang
+U04432,2025-02-28,TikTok Ads,Ha Noi
+U04433,2026-08-24,TikTok Ads,Ho Chi Minh
+U04434,2025-03-18,TikTok Ads,Ha Noi
+U04435,2026-01-27,TikTok Ads,Can Tho
+U04436,2026-09-14,TikTok Ads,Ha Noi
+U04437,2026-03-15,Google Ads,Can Tho
+U04438,2026-09-26,TikTok Ads,Other
+U04439,2025-08-19,Organic,Ho Chi Minh
+U04440,2025-07-30,Organic,Da Nang
+U04441,2025-08-07,TikTok Ads,Ha Noi
+U04442,2025-08-26,Facebook Ads,Ha Noi
+U04443,2026-04-02,Facebook Ads,Ho Chi Minh
+U04444,2025-10-30,TikTok Ads,Ho Chi Minh
+U04445,2026-05-09,Facebook Ads,Ho Chi Minh
+U04446,2025-10-06,Google Ads,Ha Noi
+U04447,2025-07-25,TikTok Ads,Ho Chi Minh
+U04448,2025-05-08,TikTok Ads,Ha Noi
+U04449,2026-01-04,TikTok Ads,Ha Noi
+U04450,2026-08-25,Google Ads,Ha Noi
+U04451,2026-07-29,TikTok Ads,Can Tho
+U04452,2025-06-19,Referral,Ha Noi
+U04453,2025-11-16,Organic,Ho Chi Minh
+U04454,2026-04-17,TikTok Ads,Other
+U04455,2026-02-14,TikTok Ads,Can Tho
+U04456,2025-02-14,Facebook Ads,Ha Noi
+U04457,2026-01-31,Organic,Da Nang
+U04458,2025-01-26,TikTok Ads,Ho Chi Minh
+U04459,2025-03-19,Facebook Ads,Da Nang
+U04460,2026-03-14,Google Ads,Ho Chi Minh
+U04461,2025-03-10,Facebook Ads,Ha Noi
+U04462,2025-08-15,Organic,Ho Chi Minh
+U04463,2026-01-29,TikTok Ads,Da Nang
+U04464,2026-03-15,Facebook Ads,Ho Chi Minh
+U04465,2025-10-26,Organic,Ho Chi Minh
+U04466,2025-03-04,TikTok Ads,Ho Chi Minh
+U04467,2026-06-19,Facebook Ads,Da Nang
+U04468,2026-09-28,Organic,Ho Chi Minh
+U04469,2026-08-18,TikTok Ads,Ha Noi
+U04470,2026-05-16,TikTok Ads,Ho Chi Minh
+U04471,2025-09-27,Google Ads,Da Nang
+U04472,2026-08-10,Facebook Ads,Ho Chi Minh
+U04473,2025-11-23,Organic,Other
+U04474,2025-04-02,Referral,Ho Chi Minh
+U04475,2026-07-24,TikTok Ads,Ho Chi Minh
+U04476,2025-08-03,Organic,Ho Chi Minh
+U04477,2026-09-20,Google Ads,Ho Chi Minh
+U04478,2025-09-04,Organic,Ha Noi
+U04479,2026-08-05,Google Ads,Ho Chi Minh
+U04480,2025-12-26,TikTok Ads,Can Tho
+U04481,2025-11-09,Referral,Ha Noi
+U04482,2025-07-18,Referral,Ho Chi Minh
+U04483,2026-07-14,Organic,Ha Noi
+U04484,2025-02-10,TikTok Ads,
+U04485,2025-11-10,Facebook Ads,Ho Chi Minh
+U04486,2025-09-04,TikTok Ads,Ho Chi Minh
+U04487,2025-12-30,TikTok Ads,Ho Chi Minh
+U04488,2025-06-20,Organic,Ho Chi Minh
+U04489,2026-03-21,Organic,Other
+U04490,2025-09-16,Organic,Ha Noi
+U04491,2025-05-06,Organic,Other
+U04492,2025-05-12,Organic,Ho Chi Minh
+U04493,2026-04-11,Google Ads,Can Tho
+U04494,2025-06-25,Facebook Ads,Ho Chi Minh
+U04495,2025-07-25,Google Ads,Ho Chi Minh
+U04496,2026-02-24,Google Ads,Da Nang
+U04497,2025-08-09,TikTok Ads,Ho Chi Minh
+U04498,2025-09-17,Facebook Ads,Ho Chi Minh
+U04499,2025-06-13,Google Ads,Da Nang
+U04500,2025-08-20,TikTok Ads,Ha Noi
+U04501,2026-04-09,TikTok Ads,Ha Noi
+U04502,2025-12-24,Google Ads,Ho Chi Minh
+U04503,2026-10-30,TikTok Ads,Ho Chi Minh
+U04504,2026-06-01,Facebook Ads,Other
+U04505,2025-01-12,Google Ads,Ho Chi Minh
+U04506,2025-09-11,Facebook Ads,Ho Chi Minh
+U04507,2025-07-13,Google Ads,Ho Chi Minh
+U04508,2026-01-29,Organic,Other
+U04509,2025-06-27,Organic,Da Nang
+U04510,2026-10-09,Facebook Ads,Ha Noi
+U04511,2025-07-20,Organic,Other
+U04512,2025-12-16,Referral,Ho Chi Minh
+U04513,2025-03-24,Organic,Can Tho
+U04514,2026-09-01,TikTok Ads,Ho Chi Minh
+U04515,2026-09-03,Organic,Ho Chi Minh
+U04516,2026-06-15,Referral,Ho Chi Minh
+U04517,2025-08-24,Facebook Ads,Other
+U04518,2025-02-09,Organic,Other
+U04519,2026-04-21,Organic,Ha Noi
+U04520,2025-10-15,TikTok Ads,Ho Chi Minh
+U04521,2026-10-25,Referral,Ho Chi Minh
+U04522,2026-04-13,Referral,Ha Noi
+U04523,2025-12-27,Facebook Ads,Ho Chi Minh
+U04524,2026-10-23,Facebook Ads,Ho Chi Minh
+U04525,2026-06-20,Organic,Ha Noi
+U04526,2025-11-03,Facebook Ads,Ha Noi
+U04527,2025-01-13,TikTok Ads,Other
+U04528,2025-03-04,Organic,Ha Noi
+U04529,2025-10-24,TikTok Ads,Ho Chi Minh
+U04530,2026-01-11,Google Ads,Ha Noi
+U04531,2025-01-21,Organic,Ho Chi Minh
+U04532,2025-03-26,Organic,Ha Noi
+U04533,2026-04-17,Organic,Da Nang
+U04534,2026-05-18,Organic,Ho Chi Minh
+U04535,2025-01-20,Organic,Ho Chi Minh
+U04536,2025-12-06,TikTok Ads,Can Tho
+U04537,2025-02-24,Organic,Ha Noi
+U04538,2026-04-29,TikTok Ads,
+U04539,2026-07-12,Google Ads,Da Nang
+U04540,2026-08-05,Referral,Ha Noi
+U04541,2026-02-05,TikTok Ads,Ho Chi Minh
+U04542,2026-02-25,Organic,Da Nang
+U04543,2026-09-12,Organic,Other
+U04544,2026-02-14,Organic,Ho Chi Minh
+U04545,2025-10-26,Referral,Ho Chi Minh
+U04546,2026-05-20,Referral,Da Nang
+U04547,2026-01-31,Facebook Ads,Ha Noi
+U04548,2026-07-18,Facebook Ads,Ho Chi Minh
+U04549,2025-12-18,Facebook Ads,Ha Noi
+U04550,2026-08-05,Organic,Da Nang
+U04551,2025-01-31,Referral,Ha Noi
+U04552,2025-01-25,Organic,Ho Chi Minh
+U04553,2025-03-08,Facebook Ads,Ho Chi Minh
+U04554,2026-01-08,Facebook Ads,Ha Noi
+U04555,2026-04-20,Organic,Other
+U04556,2025-05-25,Facebook Ads,Ha Noi
+U04557,2025-04-15,Google Ads,Ho Chi Minh
+U04558,2026-07-30,Organic,Other
+U04559,2026-05-18,TikTok Ads,Ho Chi Minh
+U04560,2026-03-10,Facebook Ads,Ha Noi
+U04561,2025-11-23,Organic,Ho Chi Minh
+U04562,2025-10-09,Organic,Da Nang
+U04563,2025-01-14,Organic,Da Nang
+U04564,2025-05-06,Organic,Da Nang
+U04565,2026-08-24,Facebook Ads,Ho Chi Minh
+U04566,2025-08-15,Google Ads,Ha Noi
+U04567,2026-04-17,TikTok Ads,Ho Chi Minh
+U04568,2026-04-16,Referral,Other
+U04569,2025-07-27,Facebook Ads,Ho Chi Minh
+U04570,2025-05-17,TikTok Ads,Ha Noi
+U04571,2026-04-08,TikTok Ads,Da Nang
+U04572,2025-03-04,Organic,Ho Chi Minh
+U04573,2025-11-28,Facebook Ads,Ho Chi Minh
+U04574,2026-08-18,Facebook Ads,Ho Chi Minh
+U04575,2026-04-21,Google Ads,Ha Noi
+U04576,2026-05-27,Facebook Ads,Other
+U04577,2025-02-25,Organic,Ha Noi
+U04578,2025-05-14,Referral,Other
+U04579,2025-07-04,Organic,Ho Chi Minh
+U04580,2025-07-15,Referral,Ho Chi Minh
+U04581,2025-05-10,Google Ads,Other
+U04582,2026-10-13,Google Ads,Can Tho
+U04583,2025-04-21,Google Ads,Ho Chi Minh
+U04584,2026-04-19,Organic,Ha Noi
+U04585,2026-01-28,TikTok Ads,Can Tho
+U04586,2026-02-13,TikTok Ads,Da Nang
+U04587,2025-05-24,TikTok Ads,Ha Noi
+U04588,2025-07-25,Organic,Ho Chi Minh
+U04589,2026-02-10,Organic,Ho Chi Minh
+U04590,2025-07-20,Facebook Ads,Ha Noi
+U04591,2026-04-10,Facebook Ads,Ha Noi
+U04592,2025-01-27,TikTok Ads,Ho Chi Minh
+U04593,2025-02-18,Google Ads,Ho Chi Minh
+U04594,2026-05-03,TikTok Ads,Ho Chi Minh
+U04595,2026-02-17,TikTok Ads,Ha Noi
+U04596,2025-01-29,Organic,Ho Chi Minh
+U04597,2026-08-25,Facebook Ads,Ho Chi Minh
+U04598,2025-01-04,Facebook Ads,Ho Chi Minh
+U04599,2026-10-02,Organic,Can Tho
+U04600,2026-05-04,Organic,Ha Noi
+U04601,2026-10-24,Facebook Ads,Ho Chi Minh
+U04602,2026-09-27,Organic,Ha Noi
+U04603,2025-07-29,TikTok Ads,Ho Chi Minh
+U04604,2026-05-22,Organic,Ha Noi
+U04605,2025-05-22,Organic,Ha Noi
+U04606,2025-11-12,Organic,Ha Noi
+U04607,2025-06-10,TikTok Ads,Ha Noi
+U04608,2025-11-22,TikTok Ads,Ho Chi Minh
+U04609,2026-08-07,Facebook Ads,Ho Chi Minh
+U04610,2025-10-19,Organic,Ho Chi Minh
+U04611,2025-03-03,Referral,Ha Noi
+U04612,2025-08-06,TikTok Ads,Ha Noi
+U04613,2026-06-11,TikTok Ads,Da Nang
+U04614,2025-12-16,Facebook Ads,Ho Chi Minh
+U04615,2026-01-10,Google Ads,Ha Noi
+U04616,2025-10-16,Google Ads,Ho Chi Minh
+U04617,2025-07-15,Facebook Ads,Ho Chi Minh
+U04618,2026-02-05,TikTok Ads,Da Nang
+U04619,2026-02-28,Organic,Ho Chi Minh
+U04620,2026-08-24,TikTok Ads,Ho Chi Minh
+U04621,2026-02-18,Facebook Ads,Ho Chi Minh
+U04622,2026-10-28,Organic,Da Nang
+U04623,2026-07-07,Referral,Ho Chi Minh
+U04624,2025-02-22,Google Ads,Other
+U04625,2025-09-20,Organic,Other
+U04626,2025-09-15,Referral,Da Nang
+U04627,2025-01-03,Facebook Ads,Ho Chi Minh
+U04628,2025-05-01,Facebook Ads,Ha Noi
+U04629,2026-05-25,Google Ads,Ho Chi Minh
+U04630,2025-08-24,Facebook Ads,Can Tho
+U04631,2025-04-09,Facebook Ads,Ha Noi
+U04632,2025-07-12,TikTok Ads,Ho Chi Minh
+U04633,2025-07-03,Organic,Ho Chi Minh
+U04634,2025-04-27,Facebook Ads,Da Nang
+U04635,2025-03-09,Facebook Ads,Can Tho
+U04636,2026-05-27,TikTok Ads,Ha Noi
+U04637,2026-07-06,Organic,Ha Noi
+U04638,2025-11-29,Organic,Da Nang
+U04639,2026-02-16,TikTok Ads,Can Tho
+U04640,2026-09-07,Organic,Da Nang
+U04641,2026-07-18,Facebook Ads,Ho Chi Minh
+U04642,2025-01-22,TikTok Ads,Ha Noi
+U04643,2026-09-30,TikTok Ads,Can Tho
+U04644,2025-02-14,Organic,Ho Chi Minh
+U04645,2025-01-18,Google Ads,Ho Chi Minh
+U04646,2025-09-27,TikTok Ads,Ho Chi Minh
+U04647,2026-05-14,Facebook Ads,Ho Chi Minh
+U04648,2025-02-23,TikTok Ads,Da Nang
+U04649,2025-07-16,TikTok Ads,Ho Chi Minh
+U04650,2025-06-25,TikTok Ads,Ha Noi
+U04651,2025-09-23,TikTok Ads,Ho Chi Minh
+U04652,2026-10-22,TikTok Ads,Can Tho
+U04653,2025-08-10,Referral,Can Tho
+U04654,2025-05-20,TikTok Ads,Ha Noi
+U04655,2025-03-23,Google Ads,Da Nang
+U04656,2025-05-13,TikTok Ads,Ho Chi Minh
+U04657,2025-03-31,Google Ads,Can Tho
+U04658,2026-01-19,Referral,Da Nang
+U04659,2025-10-09,Organic,Ho Chi Minh
+U04660,2025-11-30,Organic,Other
+U04661,2026-07-11,TikTok Ads,Ho Chi Minh
+U04662,2026-01-24,Facebook Ads,Ha Noi
+U04663,2025-04-14,TikTok Ads,Ho Chi Minh
+U04664,2025-09-10,Google Ads,Da Nang
+U04665,2025-07-29,Referral,Ho Chi Minh
+U04666,2026-07-08,Facebook Ads,Ho Chi Minh
+U04667,2025-07-25,TikTok Ads,Ha Noi
+U04668,2025-04-03,Organic,Other
+U04669,2026-05-08,Facebook Ads,Ho Chi Minh
+U04670,2025-10-14,Organic,Ha Noi
+U04671,2025-03-06,Facebook Ads,Ha Noi
+U04672,2026-04-07,Facebook Ads,Can Tho
+U04673,2025-05-21,TikTok Ads,Ho Chi Minh
+U04674,2026-08-04,TikTok Ads,Ha Noi
+U04675,2026-07-11,Facebook Ads,Other
+U04676,2025-09-05,Organic,Ho Chi Minh
+U04677,2026-01-07,Organic,Ha Noi
+U04678,2026-01-15,Referral,Can Tho
+U04679,2026-03-14,Referral,Ho Chi Minh
+U04680,2025-02-16,Facebook Ads,Ho Chi Minh
+U04681,2025-08-06,Organic,Ho Chi Minh
+U04682,2025-04-24,Facebook Ads,Da Nang
+U04683,2026-04-12,TikTok Ads,Other
+U04684,2025-02-16,Facebook Ads,Ha Noi
+U04685,2025-12-12,Organic,Ha Noi
+U04686,2026-05-02,Facebook Ads,Ho Chi Minh
+U04687,2026-09-27,Organic,Ho Chi Minh
+U04688,2025-07-12,Facebook Ads,Ho Chi Minh
+U04689,2025-01-06,Organic,Ho Chi Minh
+U04690,2026-04-30,TikTok Ads,Ho Chi Minh
+U04691,2025-01-02,Facebook Ads,Ha Noi
+U04692,2025-02-14,Organic,Ho Chi Minh
+U04693,2026-10-25,TikTok Ads,
+U04694,2026-08-01,Facebook Ads,Ho Chi Minh
+U04695,2026-04-19,Google Ads,Ho Chi Minh
+U04696,2026-07-13,Referral,Ho Chi Minh
+U04697,2025-02-20,Organic,Ho Chi Minh
+U04698,2025-03-01,Google Ads,Ho Chi Minh
+U04699,2025-07-21,TikTok Ads,Ha Noi
+U04700,2025-01-16,TikTok Ads,Da Nang
+U04701,2026-08-18,Facebook Ads,Can Tho
+U04702,2025-02-07,Facebook Ads,Da Nang
+U04703,2025-12-30,Organic,Ha Noi
+U04704,2026-07-26,Referral,Other
+U04705,2026-05-07,TikTok Ads,Ha Noi
+U04706,2025-06-07,Facebook Ads,Ha Noi
+U04707,2025-11-11,Facebook Ads,Ho Chi Minh
+U04708,2026-01-02,Organic,Ho Chi Minh
+U04709,2026-05-29,Organic,Ho Chi Minh
+U04710,2025-10-13,TikTok Ads,Ho Chi Minh
+U04711,2025-07-10,Facebook Ads,Da Nang
+U04712,2026-06-17,Google Ads,Ho Chi Minh
+U04713,2026-08-17,TikTok Ads,Ha Noi
+U04714,2025-11-24,TikTok Ads,Can Tho
+U04715,2025-01-19,Google Ads,Ha Noi
+U04716,2025-12-01,Organic,Ho Chi Minh
+U04717,2026-08-18,TikTok Ads,Ha Noi
+U04718,2026-10-24,TikTok Ads,Ho Chi Minh
+U04719,2025-09-26,Organic,Other
+U04720,2025-04-11,Organic,Ha Noi
+U04721,2026-01-18,Organic,Da Nang
+U04722,2026-07-10,Organic,Ha Noi
+U04723,2026-09-25,Facebook Ads,Da Nang
+U04724,2025-02-04,Organic,Da Nang
+U04725,2025-07-14,TikTok Ads,Ho Chi Minh
+U04726,2025-11-16,Organic,Ho Chi Minh
+U04727,2025-03-07,Organic,Ho Chi Minh
+U04728,2026-08-16,Facebook Ads,Ha Noi
+U04729,2025-03-17,Organic,Can Tho
+U04730,2026-03-22,Referral,Ha Noi
+U04731,2026-09-07,Facebook Ads,Ha Noi
+U04732,2026-04-04,Organic,Other
+U04733,2026-05-26,Organic,Ho Chi Minh
+U04734,2025-06-26,Facebook Ads,Ho Chi Minh
+U04735,2026-07-08,TikTok Ads,Other
+U04736,2025-10-08,Google Ads,Other
+U04737,2025-02-11,Facebook Ads,Ha Noi
+U04738,2025-09-03,TikTok Ads,Ho Chi Minh
+U04739,2025-08-23,Facebook Ads,Other
+U04740,2025-12-15,Google Ads,Da Nang
+U04741,2025-06-27,TikTok Ads,Ha Noi
+U04742,2025-11-06,Organic,Ho Chi Minh
+U04743,2025-10-14,TikTok Ads,Ha Noi
+U04744,2025-08-07,Google Ads,Can Tho
+U04745,2026-04-11,Facebook Ads,Can Tho
+U04746,2025-07-24,Referral,Ha Noi
+U04747,2026-05-28,Google Ads,
+U04748,2025-06-17,Organic,Ha Noi
+U04749,2026-08-02,Google Ads,Ha Noi
+U04750,2025-09-02,TikTok Ads,Ho Chi Minh
+U04751,2025-01-28,Facebook Ads,Ho Chi Minh
+U04752,2025-04-11,Facebook Ads,Ho Chi Minh
+U04753,2026-06-24,Google Ads,Da Nang
+U04754,2026-08-07,TikTok Ads,Ho Chi Minh
+U04755,2025-05-22,Facebook Ads,Ho Chi Minh
+U04756,2026-02-07,Organic,Other
+U04757,2026-01-20,Facebook Ads,Da Nang
+U04758,2025-03-31,Google Ads,Ho Chi Minh
+U04759,2025-10-30,TikTok Ads,Ho Chi Minh
+U04760,2026-04-10,Organic,Da Nang
+U04761,2026-10-10,Google Ads,Ho Chi Minh
+U04762,2026-07-22,Google Ads,Ha Noi
+U04763,2025-03-07,Facebook Ads,Ha Noi
+U04764,2025-06-08,Organic,Ho Chi Minh
+U04765,2025-10-20,TikTok Ads,Da Nang
+U04766,2025-04-11,Organic,Ho Chi Minh
+U04767,2026-01-17,Facebook Ads,Ha Noi
+U04768,2025-01-06,TikTok Ads,Ho Chi Minh
+U04769,2025-03-17,Google Ads,Ho Chi Minh
+U04770,2025-02-01,Facebook Ads,Ho Chi Minh
+U04771,2025-07-17,Google Ads,Can Tho
+U04772,2026-05-25,Google Ads,Ho Chi Minh
+U04773,2025-04-29,Organic,Ho Chi Minh
+U04774,2026-10-23,Organic,Ho Chi Minh
+U04775,2025-06-30,TikTok Ads,Da Nang
+U04776,2025-01-31,TikTok Ads,Ha Noi
+U04777,2025-08-13,Facebook Ads,Other
+U04778,2026-05-16,TikTok Ads,Ha Noi
+U04779,2025-03-13,TikTok Ads,Ha Noi
+U04780,2025-02-18,TikTok Ads,Ha Noi
+U04781,2026-07-23,TikTok Ads,Ho Chi Minh
+U04782,2026-02-01,Organic,Other
+U04783,2025-08-18,Organic,Other
+U04784,2026-05-21,Organic,Ho Chi Minh
+U04785,2026-07-19,Referral,Ha Noi
+U04786,2025-08-29,Google Ads,Ho Chi Minh
+U04787,2026-01-11,Google Ads,Ha Noi
+U04788,2025-01-08,Organic,Da Nang
+U04789,2025-07-24,TikTok Ads,Other
+U04790,2026-02-03,Organic,Ho Chi Minh
+U04791,2025-05-12,Facebook Ads,Ha Noi
+U04792,2026-10-26,Organic,Da Nang
+U04793,2026-10-12,Google Ads,Ho Chi Minh
+U04794,2025-06-22,Organic,Ha Noi
+U04795,2025-09-23,TikTok Ads,Ha Noi
+U04796,2025-05-07,Referral,Da Nang
+U04797,2025-12-04,TikTok Ads,Other
+U04798,2025-03-24,Organic,Ho Chi Minh
+U04799,2025-09-19,Google Ads,Ho Chi Minh
+U04800,2026-01-07,TikTok Ads,Ho Chi Minh
+U04801,2026-02-14,Facebook Ads,Ho Chi Minh
+U04802,2026-02-04,TikTok Ads,Ha Noi
+U04803,2025-05-29,Google Ads,Can Tho
+U04804,2026-06-15,Facebook Ads,Ha Noi
+U04805,2026-04-08,Facebook Ads,Ha Noi
+U04806,2026-05-19,Facebook Ads,Ho Chi Minh
+U04807,2025-11-09,Organic,Ho Chi Minh
+U04808,2026-08-21,Google Ads,Can Tho
+U04809,2025-09-18,Organic,Ha Noi
+U04810,2026-06-24,Facebook Ads,
+U04811,2025-05-17,Facebook Ads,Other
+U04812,2025-06-15,Organic,Ha Noi
+U04813,2025-12-19,Facebook Ads,Ho Chi Minh
+U04814,2026-01-07,TikTok Ads,Ha Noi
+U04815,2026-05-15,Facebook Ads,Ha Noi
+U04816,2025-07-18,Organic,Ho Chi Minh
+U04817,2026-08-07,Google Ads,Can Tho
+U04818,2025-08-09,Referral,Ha Noi
+U04819,2025-12-24,Facebook Ads,Ha Noi
+U04820,2026-09-16,Facebook Ads,Can Tho
+U04821,2025-12-27,Organic,Ha Noi
+U04822,2026-04-02,Organic,Ho Chi Minh
+U04823,2026-08-31,Facebook Ads,Ho Chi Minh
+U04824,2026-10-15,Referral,Ho Chi Minh
+U04825,2025-12-01,TikTok Ads,Ho Chi Minh
+U04826,2025-10-06,Facebook Ads,Ho Chi Minh
+U04827,2025-05-12,Referral,Ha Noi
+U04828,2025-12-26,Facebook Ads,Ho Chi Minh
+U04829,2026-09-07,Organic,Ho Chi Minh
+U04830,2025-11-22,Facebook Ads,Ha Noi
+U04831,2025-08-22,Organic,Ho Chi Minh
+U04832,2025-03-13,Google Ads,Ha Noi
+U04833,2025-09-18,Facebook Ads,Ha Noi
+U04834,2025-06-08,TikTok Ads,Ho Chi Minh
+U04835,2026-10-16,Facebook Ads,Ho Chi Minh
+U04836,2025-12-19,Google Ads,Ha Noi
+U04837,2025-04-02,TikTok Ads,Ho Chi Minh
+U04838,2025-02-15,Facebook Ads,Ha Noi
+U04839,2026-07-24,Organic,Da Nang
+U04840,2026-09-16,Google Ads,Ha Noi
+U04841,2026-05-26,Facebook Ads,Ha Noi
+U04842,2025-03-24,Organic,Other
+U04843,2025-03-07,Google Ads,Ho Chi Minh
+U04844,2025-05-13,Organic,Can Tho
+U04845,2026-05-18,Facebook Ads,Da Nang
+U04846,2026-05-27,Facebook Ads,Ho Chi Minh
+U04847,2026-07-15,Facebook Ads,Ho Chi Minh
+U04848,2025-03-06,Facebook Ads,Ho Chi Minh
+U04849,2025-04-13,Organic,Other
+U04850,2026-08-26,Organic,Ho Chi Minh
+U04851,2026-09-14,Organic,Can Tho
+U04852,2026-05-01,Organic,Ha Noi
+U04853,2025-03-12,Referral,Ha Noi
+U04854,2025-02-15,TikTok Ads,Ha Noi
+U04855,2025-02-07,Facebook Ads,Ho Chi Minh
+U04856,2026-04-08,Facebook Ads,Ha Noi
+U04857,2026-07-20,TikTok Ads,Other
+U04858,2026-02-27,Organic,Ho Chi Minh
+U04859,2025-06-25,Organic,Other
+U04860,2026-05-22,TikTok Ads,Other
+U04861,2025-02-09,Facebook Ads,Ho Chi Minh
+U04862,2026-07-09,Google Ads,Ha Noi
+U04863,2026-08-20,Google Ads,Ho Chi Minh
+U04864,2026-04-26,Google Ads,Ha Noi
+U04865,2026-08-12,Organic,Other
+U04866,2026-01-28,Organic,Can Tho
+U04867,2025-11-10,Organic,Other
+U04868,2025-08-04,Google Ads,Ho Chi Minh
+U04869,2026-09-09,Google Ads,Ha Noi
+U04870,2026-04-12,Referral,Ho Chi Minh
+U04871,2025-05-08,Organic,Can Tho
+U04872,2026-10-03,Google Ads,Ho Chi Minh
+U04873,2025-02-09,Facebook Ads,Ho Chi Minh
+U04874,2026-01-29,Google Ads,Ho Chi Minh
+U04875,2025-05-08,Facebook Ads,Ho Chi Minh
+U04876,2026-03-21,Organic,Ho Chi Minh
+U04877,2025-10-04,Organic,Ho Chi Minh
+U04878,2025-10-20,Referral,Can Tho
+U04879,2026-03-26,Facebook Ads,Da Nang
+U04880,2026-05-21,Facebook Ads,Ho Chi Minh
+U04881,2025-09-12,Facebook Ads,Da Nang
+U04882,2026-10-30,Facebook Ads,Ha Noi
+U04883,2025-11-30,Referral,Da Nang
+U04884,2025-04-18,Organic,Ho Chi Minh
+U04885,2025-01-05,Organic,Ha Noi
+U04886,2025-05-16,Google Ads,Ho Chi Minh
+U04887,2026-04-08,Facebook Ads,Ho Chi Minh
+U04888,2025-12-27,Organic,Ha Noi
+U04889,2025-08-15,Organic,Da Nang
+U04890,2025-11-19,Organic,Da Nang
+U04891,2026-07-15,Organic,Ho Chi Minh
+U04892,2026-01-18,Organic,Ha Noi
+U04893,2025-02-08,Organic,Da Nang
+U04894,2025-02-02,TikTok Ads,Ho Chi Minh
+U04895,2025-11-19,Google Ads,Ho Chi Minh
+U04896,2025-09-28,Google Ads,Ho Chi Minh
+U04897,2026-07-23,Facebook Ads,Ho Chi Minh
+U04898,2026-01-26,Facebook Ads,Ho Chi Minh
+U04899,2026-05-22,Referral,Ho Chi Minh
+U04900,2026-01-27,TikTok Ads,Ha Noi
+U04901,2025-08-19,Facebook Ads,Ha Noi
+U04902,2026-03-16,Organic,Da Nang
+U04903,2026-02-20,Facebook Ads,Ha Noi
+U04904,2026-04-27,Facebook Ads,Ho Chi Minh
+U04905,2025-05-07,Facebook Ads,Other
+U04906,2026-03-06,Organic,Da Nang
+U04907,2025-07-10,Referral,Ha Noi
+U04908,2026-06-13,TikTok Ads,Ho Chi Minh
+U04909,2026-06-19,TikTok Ads,Ha Noi
+U04910,2026-02-22,Organic,Ha Noi
+U04911,2026-09-26,TikTok Ads,Ha Noi
+U04912,2025-12-26,TikTok Ads,Da Nang
+U04913,2025-01-17,Organic,Other
+U04914,2026-02-10,TikTok Ads,Other
+U04915,2026-06-05,TikTok Ads,Ha Noi
+U04916,2025-03-09,Google Ads,Other
+U04917,2025-03-11,Organic,Other
+U04918,2025-07-02,Google Ads,Ho Chi Minh
+U04919,2026-07-19,Facebook Ads,Ha Noi
+U04920,2025-12-19,Organic,Ho Chi Minh
+U04921,2026-10-16,Organic,Ho Chi Minh
+U04922,2026-08-08,Organic,Ho Chi Minh
+U04923,2026-01-07,Organic,Ha Noi
+U04924,2026-03-31,Facebook Ads,Ho Chi Minh
+U04925,2025-08-10,TikTok Ads,Ho Chi Minh
+U04926,2025-03-02,Organic,Ho Chi Minh
+U04927,2025-09-24,Referral,Ha Noi
+U04928,2026-02-01,Organic,Can Tho
+U04929,2025-05-02,TikTok Ads,Other
+U04930,2025-05-29,Referral,Ha Noi
+U04931,2025-01-11,Google Ads,Ho Chi Minh
+U04932,2026-05-07,TikTok Ads,Can Tho
+U04933,2026-08-25,TikTok Ads,Ho Chi Minh
+U04934,2026-07-08,Organic,Other
+U04935,2025-09-12,Organic,Da Nang
+U04936,2026-02-02,Facebook Ads,Ha Noi
+U04937,2026-10-05,Organic,Ho Chi Minh
+U04938,2026-01-31,Facebook Ads,Ho Chi Minh
+U04939,2025-07-17,Organic,Ha Noi
+U04940,2025-08-15,Google Ads,Ho Chi Minh
+U04941,2026-05-02,Google Ads,Can Tho
+U04942,2025-10-26,Google Ads,Ha Noi
+U04943,2026-07-15,TikTok Ads,Ha Noi
+U04944,2026-08-02,Organic,Ho Chi Minh
+U04945,2025-01-24,Organic,Ha Noi
+U04946,2026-04-29,TikTok Ads,Ho Chi Minh
+U04947,2025-09-05,TikTok Ads,Ha Noi
+U04948,2025-12-14,Facebook Ads,Ha Noi
+U04949,2025-06-27,Facebook Ads,Da Nang
+U04950,2025-09-04,Facebook Ads,Ha Noi
+U04951,2025-08-10,Organic,Ho Chi Minh
+U04952,2025-02-03,Facebook Ads,Can Tho
+U04953,2026-06-08,Facebook Ads,Ha Noi
+U04954,2025-04-06,TikTok Ads,Da Nang
+U04955,2025-09-09,Referral,Ha Noi
+U04956,2025-05-10,Facebook Ads,Can Tho
+U04957,2025-04-18,TikTok Ads,Ho Chi Minh
+U04958,2025-09-07,Google Ads,Ho Chi Minh
+U04959,2026-09-07,Organic,Da Nang
+U04960,2026-09-24,TikTok Ads,Ho Chi Minh
+U04961,2025-09-13,Facebook Ads,Da Nang
+U04962,2025-12-04,TikTok Ads,Ho Chi Minh
+U04963,2026-10-22,Organic,Ho Chi Minh
+U04964,2025-06-07,Google Ads,Ho Chi Minh
+U04965,2026-09-25,Referral,Can Tho
+U04966,2025-03-12,Organic,Da Nang
+U04967,2025-06-01,Organic,Ho Chi Minh
+U04968,2025-08-15,Organic,Ho Chi Minh
+U04969,2025-01-25,Google Ads,Ho Chi Minh
+U04970,2026-06-30,TikTok Ads,Ho Chi Minh
+U04971,2026-07-27,Organic,Da Nang
+U04972,2025-09-14,Google Ads,Ho Chi Minh
+U04973,2026-07-14,Facebook Ads,Ho Chi Minh
+U04974,2026-06-01,Facebook Ads,Ho Chi Minh
+U04975,2026-06-21,Facebook Ads,Ha Noi
+U04976,2026-06-22,Facebook Ads,Ha Noi
+U04977,2026-01-19,Facebook Ads,Ha Noi
+U04978,2025-03-16,Organic,Ha Noi
+U04979,2026-09-10,Facebook Ads,Other
+U04980,2026-02-12,Google Ads,Ha Noi
+U04981,2026-08-26,Facebook Ads,Can Tho
+U04982,2026-10-04,Google Ads,Ha Noi
+U04983,2025-05-06,TikTok Ads,Ho Chi Minh
+U04984,2025-09-27,TikTok Ads,Da Nang
+U04985,2025-05-09,Organic,Ha Noi
+U04986,2025-02-04,Google Ads,Ha Noi
+U04987,2026-10-09,Organic,Ho Chi Minh
+U04988,2026-09-10,Organic,Ha Noi
+U04989,2026-09-16,Organic,Can Tho
+U04990,2026-08-15,Organic,Ho Chi Minh
+U04991,2026-03-11,Referral,Ho Chi Minh
+U04992,2025-12-16,Referral,Ho Chi Minh
+U04993,2026-10-26,TikTok Ads,Ha Noi
+U04994,2026-01-05,Organic,Can Tho
+U04995,2026-03-06,Google Ads,Ha Noi
+U04996,2025-05-22,TikTok Ads,Other
+U04997,2026-05-15,Facebook Ads,Ha Noi
+U04998,2026-07-03,Facebook Ads,Ho Chi Minh
+U04999,2026-03-30,TikTok Ads,Ho Chi Minh
+U05000,2025-11-30,Organic,Ho Chi Minh
