@@ -114,7 +114,11 @@ def generate_datasets(
 
     if assignment_unit == "user":
         user_arm_map = dict(
-            zip(user_ids, rng.choice(["control", "treatment"], size=n_users, p=[0.5, 0.5]))
+            zip(
+                user_ids,
+                rng.choice(["control", "treatment"], size=n_users, p=[0.5, 0.5]),
+                strict=True,
+            )
         )
         groups = np.array([user_arm_map[uid] for uid in ab_users])
     elif assignment_unit == "session":

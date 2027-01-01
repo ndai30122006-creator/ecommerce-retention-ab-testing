@@ -41,7 +41,10 @@ def plot_ab_cvr_ci(
         int((ab_df["ab_group"] == "control").sum()),
         int((ab_df["ab_group"] == "treatment").sum()),
     ]
-    errs = [1.96 * np.sqrt((r / 100.0) * (1.0 - r / 100.0) / n) * 100.0 for r, n in zip(rates, ns)]
+    errs = [
+        1.96 * np.sqrt((r / 100.0) * (1.0 - r / 100.0) / n) * 100.0
+        for r, n in zip(rates, ns, strict=True)
+    ]
 
     bars = axes[0].bar(
         ["Control\n(Old)", "Treatment\n(New Checkout)"],
@@ -54,7 +57,7 @@ def plot_ab_cvr_ci(
     axes[0].set_ylabel("Conversion Rate (%)")
     axes[0].set_title(f"Overall Conversion Rate (p = {cvr['p_value']:.4f})")
     axes[0].set_ylim(0, max(rates) + max(errs) + 3.5)
-    for bar, r, err in zip(bars, rates, errs):
+    for bar, r, err in zip(bars, rates, errs, strict=True):
         axes[0].text(
             bar.get_x() + bar.get_width() / 2.0,
             r + err + 0.4,
@@ -97,14 +100,14 @@ def plot_ab_cvr_ci(
     axes[1].set_xlabel("Device")
     axes[1].set_title("Conversion Rate by Device (with 95% CI)")
     max_y = max(
-        [r + e for r, e in zip(ctrl_rates + trt_rates, ctrl_errs + trt_errs)],
+        [r + e for r, e in zip(ctrl_rates + trt_rates, ctrl_errs + trt_errs, strict=True)],
         default=10.0,
     )
     axes[1].set_ylim(0, max_y + 3.5)
     axes[1].legend(title="ab_group")
 
     for bars_grp, vals, err_vals in [(b_ctrl, ctrl_rates, ctrl_errs), (b_trt, trt_rates, trt_errs)]:
-        for bar, r, err in zip(bars_grp, vals, err_vals):
+        for bar, r, err in zip(bars_grp, vals, err_vals, strict=True):
             axes[1].text(
                 bar.get_x() + bar.get_width() / 2.0,
                 r + err + 0.35,

@@ -35,7 +35,7 @@ def test_rfm_uses_monetary_tiebreaker_for_frequency() -> None:
         }
     )
     rfm_users, rfm_summary = compute_rfm(orders, snapshot_date="2026-12-29")
-    f_scores = dict(zip(rfm_users["user_id"], rfm_users["f_score"]))
+    f_scores = dict(zip(rfm_users["user_id"], rfm_users["f_score"], strict=True))
 
     # Tie-breaker on frequency is monetary ASC:
     # U1(100)=1, U4(200)=2, U3(300)=3, U5(400)=4, U2(500)=5

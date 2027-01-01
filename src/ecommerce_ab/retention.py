@@ -178,7 +178,8 @@ def compute_rfm(
     rfm["f_score"] = _assign_ntile(rfm, ["frequency", "monetary", "user_id"], [True, True, True])
     rfm["m_score"] = _assign_ntile(rfm, ["monetary", "user_id"], [True, True])
     rfm["segment"] = [
-        label_rfm_segment(int(r), int(f)) for r, f in zip(rfm["r_score"], rfm["f_score"])
+        label_rfm_segment(int(r), int(f))
+        for r, f in zip(rfm["r_score"], rfm["f_score"], strict=True)
     ]
 
     rfm_users = rfm[
