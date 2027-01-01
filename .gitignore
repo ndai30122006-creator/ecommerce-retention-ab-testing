@@ -4,6 +4,18 @@ __pycache__/
 *$py.class
 .venv/
 venv/
+dist/
+build/
+*.egg-info/
+
+# Testing, Linting & Coverage
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
 
 # Jupyter / Notebooks
 .ipynb_checkpoints/
