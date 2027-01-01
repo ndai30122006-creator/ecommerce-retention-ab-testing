@@ -44,25 +44,21 @@ class DataStore:
     def engine(self) -> Engine:
         """Lazily create and cache the SQLAlchemy Engine (fail-fast when Postgres is enabled)."""
         if not self.config.use_postgres:
-            raise DatabaseConfigError(
-                "PostgreSQL engine requested while `use_postgres=False`."
-            )
+            raise DatabaseConfigError("PostgreSQL engine requested while `use_postgres=False`.")
         if self._engine is not None:
             return self._engine
 
         db_url = self.config.resolved_database_url()
         if not db_url:
             raise DatabaseConfigError(
-                "PostgreSQL mode requires DATABASE_URL in environment or .env "
-                "(see .env.example)."
+                "PostgreSQL mode requires DATABASE_URL in environment or .env (see .env.example)."
             )
 
         try:
             from sqlalchemy import create_engine
         except ImportError as exc:
             raise DatabaseConfigError(
-                "PostgreSQL mode requires optional dependencies: "
-                "`pip install -e '.[postgres]'`."
+                "PostgreSQL mode requires optional dependencies: `pip install -e '.[postgres]'`."
             ) from exc
 
         self._engine = create_engine(

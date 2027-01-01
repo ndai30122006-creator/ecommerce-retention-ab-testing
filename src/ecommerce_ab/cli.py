@@ -125,15 +125,15 @@ def _print_ab_report(res: dict) -> None:
     pm = cvr["power_mde"]
     cb_cvr = cvr["cluster_bootstrap"]
     print(
-        f"4. CVR: {cvr['p_control']*100:.2f}% -> {cvr['p_treatment']*100:.2f}% "
-        f"(abs={cvr['abs_lift']*100:+.2f}pp, rel={cvr['rel_lift_pct']:+.2f}%, "
+        f"4. CVR: {cvr['p_control'] * 100:.2f}% -> {cvr['p_treatment'] * 100:.2f}% "
+        f"(abs={cvr['abs_lift'] * 100:+.2f}pp, rel={cvr['rel_lift_pct']:+.2f}%, "
         f"z={cvr['z_stat']:.3f}, p={cvr['p_value']:.5f}, "
-        f"95% CI=[{cvr['ci_low']*100:+.2f}%, {cvr['ci_high']*100:+.2f}%])"
+        f"95% CI=[{cvr['ci_low'] * 100:+.2f}%, {cvr['ci_high'] * 100:+.2f}%])"
     )
     print(
         f"   Power={pm['observed_power']:.3f} | "
-        f"MDE={pm['mde_abs']*100:.2f}pp ({pm['mde_rel_pct']:.1f}% rel) | "
-        f"Cluster Bootstrap 95% CI=[{cb_cvr['ci_low']*100:+.2f}%, {cb_cvr['ci_high']*100:+.2f}%]"
+        f"MDE={pm['mde_abs'] * 100:.2f}pp ({pm['mde_rel_pct']:.1f}% rel) | "
+        f"Cluster Bootstrap 95% CI=[{cb_cvr['ci_low'] * 100:+.2f}%, {cb_cvr['ci_high'] * 100:+.2f}%]"
     )
 
     aov_msg = {
@@ -158,8 +158,8 @@ def _print_ab_report(res: dict) -> None:
     for s in res["device_subgroups"]:
         status = "SIGNIFICANT" if s["significant"] else "NOT SIGNIFICANT"
         print(
-            f"   - {s['subgroup']:7s}: {s['p_control']*100:.2f}% -> {s['p_treatment']*100:.2f}% "
-            f"(lift={s['abs_lift']*100:+.2f}pp, p={s['p_value']:.4f}, alpha_adj={s['alpha']:.3f}, "
+            f"   - {s['subgroup']:7s}: {s['p_control'] * 100:.2f}% -> {s['p_treatment'] * 100:.2f}% "
+            f"(lift={s['abs_lift'] * 100:+.2f}pp, p={s['p_value']:.4f}, alpha_adj={s['alpha']:.3f}, "
             f"power={s['observed_power']:.2f}) => {status}"
         )
 

@@ -137,8 +137,7 @@ def compute_power_and_mde(
     else:
         effect = abs(p_treatment - p_control)
         observed_power = float(
-            stats.norm.cdf(effect / se_alt - z_alpha)
-            + stats.norm.cdf(-effect / se_alt - z_alpha)
+            stats.norm.cdf(effect / se_alt - z_alpha) + stats.norm.cdf(-effect / se_alt - z_alpha)
         )
 
     return {

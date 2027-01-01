@@ -213,9 +213,7 @@ def plot_rfm_segments(rfm_summary: pd.DataFrame, output_dir: Path) -> Path:
         var_name="Metric",
         value_name="Share (%)",
     )
-    melted["Metric"] = melted["Metric"].replace(
-        {"customer_pct": "% Customers", "gmv_pct": "% GMV"}
-    )
+    melted["Metric"] = melted["Metric"].replace({"customer_pct": "% Customers", "gmv_pct": "% GMV"})
 
     fig, ax = plt.subplots(figsize=(9.5, 4.8))
     sns.barplot(

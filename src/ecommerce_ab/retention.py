@@ -182,18 +182,22 @@ def compute_rfm(
         for r, f in zip(rfm["r_score"], rfm["f_score"], strict=True)
     ]
 
-    rfm_users = rfm[
-        [
-            "user_id",
-            "recency_days",
-            "frequency",
-            "monetary",
-            "r_score",
-            "f_score",
-            "m_score",
-            "segment",
+    rfm_users = (
+        rfm[
+            [
+                "user_id",
+                "recency_days",
+                "frequency",
+                "monetary",
+                "r_score",
+                "f_score",
+                "m_score",
+                "segment",
+            ]
         ]
-    ].sort_values("user_id").reset_index(drop=True)
+        .sort_values("user_id")
+        .reset_index(drop=True)
+    )
 
     rfm_summary = (
         rfm_users.groupby("segment", as_index=False)
@@ -277,9 +281,8 @@ def compute_cohort_retention(
     merged = od.merge(u[["user_id", "cohort_month"]], on="user_id", how="inner")
     merged["order_month"] = merged["order_date"].dt.to_period("M")
     merged["month_index"] = (
-        (merged["order_month"].dt.year - merged["cohort_month"].dt.year) * 12
-        + (merged["order_month"].dt.month - merged["cohort_month"].dt.month)
-    )
+        merged["order_month"].dt.year - merged["cohort_month"].dt.year
+    ) * 12 + (merged["order_month"].dt.month - merged["cohort_month"].dt.month)
     merged = merged[(merged["month_index"] >= 0) & (merged["month_index"] <= max_month)]
 
     cohort_sizes = u.groupby("cohort_month")["user_id"].nunique()
