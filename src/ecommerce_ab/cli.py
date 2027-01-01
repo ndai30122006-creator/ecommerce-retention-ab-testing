@@ -133,7 +133,7 @@ def _print_ab_report(res: dict) -> None:
     print(
         f"   Power={pm['observed_power']:.3f} | "
         f"MDE={pm['mde_abs'] * 100:.2f}pp ({pm['mde_rel_pct']:.1f}% rel) | "
-        f"Cluster Bootstrap 95% CI=[{cb_cvr['ci_low'] * 100:+.2f}%, {cb_cvr['ci_high'] * 100:+.2f}%]"
+        f"Cluster Boot 95% CI=[{cb_cvr['ci_low'] * 100:+.2f}%, {cb_cvr['ci_high'] * 100:+.2f}%]"
     )
 
     aov_msg = {
@@ -157,9 +157,12 @@ def _print_ab_report(res: dict) -> None:
     print("7. Device Subgroups (Bonferroni-adjusted):")
     for s in res["device_subgroups"]:
         status = "SIGNIFICANT" if s["significant"] else "NOT SIGNIFICANT"
+        p_c = s["p_control"] * 100
+        p_t = s["p_treatment"] * 100
+        lift_pp = s["abs_lift"] * 100
         print(
-            f"   - {s['subgroup']:7s}: {s['p_control'] * 100:.2f}% -> {s['p_treatment'] * 100:.2f}% "
-            f"(lift={s['abs_lift'] * 100:+.2f}pp, p={s['p_value']:.4f}, alpha_adj={s['alpha']:.3f}, "
+            f"   - {s['subgroup']:7s}: {p_c:.2f}% -> {p_t:.2f}% "
+            f"(lift={lift_pp:+.2f}pp, p={s['p_value']:.4f}, alpha_adj={s['alpha']:.3f}, "
             f"power={s['observed_power']:.2f}) => {status}"
         )
 
