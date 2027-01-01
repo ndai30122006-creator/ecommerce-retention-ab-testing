@@ -55,7 +55,10 @@ def _build_parser() -> argparse.ArgumentParser:
     sub.add_parser("ab-test", help="Run A/B hypothesis testing, Power/MDE & cluster bootstrap.")
     sub.add_parser("charts", help="Export all 4 analytics charts to images/.")
 
-    p_all = sub.add_parser("run-all", help="Run full pipeline (clean -> retention -> ab-test -> charts).")
+    p_all = sub.add_parser(
+        "run-all",
+        help="Run full pipeline (clean -> retention -> ab-test -> charts).",
+    )
     p_all.add_argument(
         "--regenerate",
         action="store_true",
@@ -77,7 +80,8 @@ def _print_cleaning_report(audit: dict[str, dict[str, int | str]]) -> None:
     print("\n=== DATA CLEANING AUDIT ===")
     print(
         f"- users:          {u['raw_rows']:,} -> {u['clean_rows']:,} "
-        f"(filled {u['missing_city_filled']:,} missing city -> 'Unknown', dropped {u['dropped_rows']:,})"
+        f"(filled {u['missing_city_filled']:,} missing city -> 'Unknown', "
+        f"dropped {u['dropped_rows']:,})"
     )
     print(
         f"- orders (all):   {o['raw_rows']:,} -> {o['clean_all_rows']:,} "
@@ -127,7 +131,8 @@ def _print_ab_report(res: dict) -> None:
         f"95% CI=[{cvr['ci_low']*100:+.2f}%, {cvr['ci_high']*100:+.2f}%])"
     )
     print(
-        f"   Power={pm['observed_power']:.3f} | MDE={pm['mde_abs']*100:.2f}pp ({pm['mde_rel_pct']:.1f}% rel) | "
+        f"   Power={pm['observed_power']:.3f} | "
+        f"MDE={pm['mde_abs']*100:.2f}pp ({pm['mde_rel_pct']:.1f}% rel) | "
         f"Cluster Bootstrap 95% CI=[{cb_cvr['ci_low']*100:+.2f}%, {cb_cvr['ci_high']*100:+.2f}%]"
     )
 
@@ -139,7 +144,8 @@ def _print_ab_report(res: dict) -> None:
     print(
         f"5. AOV: {aov['control_mean']:,.0f} -> {aov['treatment_mean']:,.0f} VND "
         f"({aov['rel_lift_pct']:+.2f}%, p_welch={aov['welch_p']:.4f}, p_mwu={aov['mwu_p']:.4f}, "
-        f"Boot 95% CI=[{aov['bootstrap_ci_low']:+,.0f}, {aov['bootstrap_ci_high']:+,.0f}]) => {aov_msg}"
+        f"Boot 95% CI=[{aov['bootstrap_ci_low']:+,.0f}, {aov['bootstrap_ci_high']:+,.0f}]) "
+        f"=> {aov_msg}"
     )
     cb_rps = rps["cluster_bootstrap"]
     print(

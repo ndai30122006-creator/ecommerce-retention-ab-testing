@@ -8,14 +8,14 @@ from typing import Any
 import matplotlib
 
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt
-import numpy as np
-import pandas as pd
-import seaborn as sns
+import matplotlib.pyplot as plt  # noqa: E402
+import numpy as np  # noqa: E402
+import pandas as pd  # noqa: E402
+import seaborn as sns  # noqa: E402
 
-from ecommerce_ab.ab_testing import run_ab_analysis
-from ecommerce_ab.io import DataStore
-from ecommerce_ab.retention import RetentionResult, run_retention
+from ecommerce_ab.ab_testing import run_ab_analysis  # noqa: E402
+from ecommerce_ab.io import DataStore  # noqa: E402
+from ecommerce_ab.retention import RetentionResult, run_retention  # noqa: E402
 
 CONTROL_COLOR = "#64748b"
 TREATMENT_COLOR = "#2563eb"
@@ -142,7 +142,13 @@ def plot_ab_aov_distribution(ab_df: pd.DataFrame, output_dir: Path) -> Path:
     )
     for grp, col in [("control", "#334155"), ("treatment", "#1d4ed8")]:
         mean_val = conv_df.loc[conv_df["ab_group"] == grp, "order_value_k"].mean()
-        ax.axvline(mean_val, color=col, linestyle="--", linewidth=1.8, label=f"Mean {grp}: {mean_val:.0f}k")
+        ax.axvline(
+            mean_val,
+            color=col,
+            linestyle="--",
+            linewidth=1.8,
+            label=f"Mean {grp}: {mean_val:.0f}k",
+        )
     ax.set_xlabel("Order Value (thousand VND)")
     ax.set_ylabel("Density")
     ax.set_title("AOV Distribution (Right-Skewed) — Control vs Treatment")

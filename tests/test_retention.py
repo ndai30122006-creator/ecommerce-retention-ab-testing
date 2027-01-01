@@ -37,7 +37,8 @@ def test_rfm_uses_monetary_tiebreaker_for_frequency() -> None:
     rfm_users, rfm_summary = compute_rfm(orders, snapshot_date="2026-12-29")
     f_scores = dict(zip(rfm_users["user_id"], rfm_users["f_score"]))
 
-    # Tie-breaker on frequency is monetary ASC -> U1(100)=1, U4(200)=2, U3(300)=3, U5(400)=4, U2(500)=5
+    # Tie-breaker on frequency is monetary ASC:
+    # U1(100)=1, U4(200)=2, U3(300)=3, U5(400)=4, U2(500)=5
     assert f_scores == {"U1": 1, "U4": 2, "U3": 3, "U5": 4, "U2": 5}
     assert rfm_summary["customer_count"].sum() == 5
     assert np.isclose(rfm_summary["gmv_pct"].sum(), 100.0, atol=0.1)
@@ -48,7 +49,7 @@ def test_detect_slowdown_puts_null_overdue_ratio_last() -> None:
         {
             "order_id": ["O1", "O2", "O3", "O4", "O5", "O6"],
             "user_id": ["U_ZERO", "U_ZERO", "U_ZERO", "U_SLOW", "U_SLOW", "U_SLOW"],
-            # U_ZERO bought 3 times on same day -> avg_purchase_cycle_days = 0 -> overdue_ratio = NaN
+            # U_ZERO bought 3 times on same day -> avg_purchase_cycle_days = 0 -> NaN ratio
             # U_SLOW bought every 10 days, last order 50 days before snapshot -> overdue_ratio = 5.0
             "order_date": [
                 "2026-10-01",

@@ -57,7 +57,15 @@ def test_clean_orders_separates_drop_reasons_and_splits_completed() -> None:
             ],
             "category": ["Fashion"] * 7,
             "amount_vnd": [100000, 100000, -5000, 200000, 150000, 120000, 300000],
-            "status": ["completed", "completed", "completed", "bad_status", "completed", "completed", "cancelled"],
+            "status": [
+                "completed",
+                "completed",
+                "completed",
+                "bad_status",
+                "completed",
+                "completed",
+                "cancelled",
+            ],
         }
     )
 

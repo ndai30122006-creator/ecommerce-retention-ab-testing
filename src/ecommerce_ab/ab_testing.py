@@ -111,7 +111,7 @@ def compute_power_and_mde(
     alpha: float = 0.05,
     target_power: float = 0.80,
 ) -> dict[str, float]:
-    """Compute observed statistical power and Minimum Detectable Effect (MDE) for two proportions."""
+    """Compute observed statistical power and MDE for two proportions."""
     if n_control <= 0 or n_treatment <= 0:
         raise ValueError("Sample sizes n_control and n_treatment must be positive.")
 
@@ -119,7 +119,9 @@ def compute_power_and_mde(
     z_beta = float(stats.norm.ppf(target_power))
 
     # MDE (two-sided, baseline variance under p_control)
-    se_baseline = float(np.sqrt(p_control * (1.0 - p_control) * (1.0 / n_control + 1.0 / n_treatment)))
+    se_baseline = float(
+        np.sqrt(p_control * (1.0 - p_control) * (1.0 / n_control + 1.0 / n_treatment))
+    )
     mde_abs = (z_alpha + z_beta) * se_baseline
     mde_rel_pct = (mde_abs / p_control * 100.0) if p_control > 0 else 0.0
 
