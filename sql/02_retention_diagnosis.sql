@@ -1,13 +1,11 @@
 -- ============================================================================
--- BƯỚC 2 (PostgreSQL Window Functions): ĐIỀU TRA "VÌ SAO KHÁCH HÀNG GIẢM?"
--- Chạy trên schema `clean` trong database `shopvn_da`
+-- 02. RETENTION DIAGNOSIS & RFM SEGMENTATION (PostgreSQL Window Functions)
+-- Synced 1:1 with `ecommerce_ab.retention` (tie-breakers & NULLS LAST).
 -- ============================================================================
 
 
 -- ----------------------------------------------------------------------------
--- BÀI 2.1 (ROW_NUMBER): Trải nghiệm đơn hàng ĐẦU TIÊN có làm khách bỏ đi không?
--- Mục tiêu: So sánh tỷ lệ quay lại mua tiếp (Repeat Rate) giữa nhóm khách có
--- đơn đầu tiên 'completed' và nhóm gặp 'cancelled' / 'returned'.
+-- 2.1 (ROW_NUMBER): First-order status vs repeat purchase rate
 -- ----------------------------------------------------------------------------
 WITH ranked_orders AS (
     SELECT
@@ -37,13 +35,11 @@ SELECT
     ROUND(AVG(has_repeat_order)::NUMERIC * 100, 2) AS repeat_rate_pct
 FROM first_order_per_user
 GROUP BY first_order_status
-ORDER BY repeat_rate_pct DESC;
+ORDER BY repeat_rate_pct DESC, first_order_status ASC;
 
 
 -- ----------------------------------------------------------------------------
--- BÀI 2.2 (LAG): Khoảng cách giữa các lần mua hàng (Inter-purchase Time)
--- Mục tiêu: Khách quay lại mua đơn thứ 2, thứ 3 sau bao nhiêu ngày?
--- Nếu quá số ngày này mà chưa mua -> nguy cơ rời bỏ cao.
+-- 2.2 (LAG + PERCENTILE_CONT): Inter-purchase time between consecutive orders
 -- ----------------------------------------------------------------------------
 WITH order_gaps AS (
     SELECT
@@ -69,13 +65,12 @@ FROM order_gaps
 WHERE prev_order_date IS NOT NULL
   AND completed_seq <= 5
 GROUP BY completed_seq
-ORDER BY completed_seq;
+ORDER BY completed_seq ASC;
 
 
 -- ----------------------------------------------------------------------------
--- BÀI 2.3 (LAG + Window AVG): Phát hiện khách hàng đang "nguội dần" (Slowdown)
--- Mục tiêu: So sánh số ngày chờ gần nhất đến ngày mốc ('2026-12-29') với
--- nhịp mua trung bình của chính khách đó trước đây.
+-- 2.3 (LAG + Window AVG): Customer slowdown detection (overdue ratio)
+-- Synced with `detect_slowdown`: NULLS LAST + deterministic `user_id ASC`.
 -- ----------------------------------------------------------------------------
 WITH order_intervals AS (
     SELECT
@@ -109,13 +104,13 @@ SELECT
     ROUND((days_since_last_order / NULLIF(avg_purchase_cycle_days, 0))::NUMERIC, 2) AS overdue_ratio
 FROM user_rhythm
 WHERE days_since_last_order > avg_purchase_cycle_days * 2
-ORDER BY overdue_ratio DESC
+ORDER BY overdue_ratio DESC NULLS LAST, user_id ASC
 LIMIT 20;
 
 
 -- ----------------------------------------------------------------------------
--- BÀI 2.4 (NTILE + SUM() OVER ()): Phân khúc RFM & Tỷ trọng đóng góp GMV
--- Mục tiêu: Xem nhóm khách hàng nào đang rời bỏ (At Risk) và họ chiếm bao nhiêu % doanh thu.
+-- 2.4 (NTILE(5) + SUM() OVER ()): Deterministic RFM segmentation & GMV share
+-- Synced 1:1 with `compute_rfm` tie-breakers (`user_id ASC`).
 -- ----------------------------------------------------------------------------
 WITH rfm_raw AS (
     SELECT
@@ -129,10 +124,9 @@ WITH rfm_raw AS (
 rfm_scores AS (
     SELECT
         *,
-        -- Recency nhỏ -> điểm cao (5), nên ORDER BY recency_days DESC
-        NTILE(5) OVER (ORDER BY recency_days DESC) AS r_score,
-        NTILE(5) OVER (ORDER BY frequency ASC, monetary ASC) AS f_score,
-        NTILE(5) OVER (ORDER BY monetary ASC) AS m_score
+        NTILE(5) OVER (ORDER BY recency_days DESC, user_id ASC) AS r_score,
+        NTILE(5) OVER (ORDER BY frequency ASC, monetary ASC, user_id ASC) AS f_score,
+        NTILE(5) OVER (ORDER BY monetary ASC, user_id ASC) AS m_score
     FROM rfm_raw
 ),
 rfm_segments AS (
